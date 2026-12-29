@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://brya51eg3jcgl"
+path="res://.godot/imported/helm_cap.png-0ff975e0d7fe3176c10bc7749b228440.image"
+
+[deps]
+
+source_file="res://assets/hero/crosier/helm_cap.png"
+dest_files=["res://.godot/imported/helm_cap.png-0ff975e0d7fe3176c10bc7749b228440.image"]
+
+[params]
+

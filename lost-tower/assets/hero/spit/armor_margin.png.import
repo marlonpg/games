@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://182ojauloc40"
+path="res://.godot/imported/armor_margin.png-a4dc643cec5e92d00e342b43cc0f9c1a.image"
+
+[deps]
+
+source_file="res://assets/hero/spit/armor_margin.png"
+dest_files=["res://.godot/imported/armor_margin.png-a4dc643cec5e92d00e342b43cc0f9c1a.image"]
+
+[params]
+

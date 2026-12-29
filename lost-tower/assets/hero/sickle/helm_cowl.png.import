@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cl8k2tfxugxre"
+path="res://.godot/imported/helm_cowl.png-a1e1eff89cabfd533ec45b3bba5600c4.image"
+
+[deps]
+
+source_file="res://assets/hero/sickle/helm_cowl.png"
+dest_files=["res://.godot/imported/helm_cowl.png-a1e1eff89cabfd533ec45b3bba5600c4.image"]
+
+[params]
+

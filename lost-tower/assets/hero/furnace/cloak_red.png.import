@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://c8p6vwv0ys47f"
+path="res://.godot/imported/cloak_red.png-940c5982affd56ddc97ddc72dcf51319.image"
+
+[deps]
+
+source_file="res://assets/hero/furnace/cloak_red.png"
+dest_files=["res://.godot/imported/cloak_red.png-940c5982affd56ddc97ddc72dcf51319.image"]
+
+[params]
+

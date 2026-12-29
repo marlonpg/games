@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bid1maogdg86u"
+path="res://.godot/imported/weapon.png-e68a5184d503e800a324018981e36264.image"
+
+[deps]
+
+source_file="res://assets/hero/regent/weapon.png"
+dest_files=["res://.godot/imported/weapon.png-e68a5184d503e800a324018981e36264.image"]
+
+[params]
+

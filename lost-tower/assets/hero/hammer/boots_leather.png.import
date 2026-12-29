@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://ng1cgao3yhto"
+path="res://.godot/imported/boots_leather.png-938e21aa11dc5981d0a295610c0efb1c.image"
+
+[deps]
+
+source_file="res://assets/hero/hammer/boots_leather.png"
+dest_files=["res://.godot/imported/boots_leather.png-938e21aa11dc5981d0a295610c0efb1c.image"]
+
+[params]
+

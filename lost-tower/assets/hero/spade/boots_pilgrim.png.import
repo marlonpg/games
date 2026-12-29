@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bsfat4ca4cvce"
+path="res://.godot/imported/boots_pilgrim.png-a2f7dd3984ac1c92c06a193768bcbf3e.image"
+
+[deps]
+
+source_file="res://assets/hero/spade/boots_pilgrim.png"
+dest_files=["res://.godot/imported/boots_pilgrim.png-a2f7dd3984ac1c92c06a193768bcbf3e.image"]
+
+[params]
+

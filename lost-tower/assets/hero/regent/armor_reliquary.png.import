@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://b6sp4k2yin3ef"
+path="res://.godot/imported/armor_reliquary.png-a3a6b802305638e9a0a8e2af5bb5e1f4.image"
+
+[deps]
+
+source_file="res://assets/hero/regent/armor_reliquary.png"
+dest_files=["res://.godot/imported/armor_reliquary.png-a3a6b802305638e9a0a8e2af5bb5e1f4.image"]
+
+[params]
+

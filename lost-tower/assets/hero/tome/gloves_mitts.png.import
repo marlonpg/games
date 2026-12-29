@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://djmch4e33ahed"
+path="res://.godot/imported/gloves_mitts.png-3a61673bc9cc3fa8413f051dd009a00b.image"
+
+[deps]
+
+source_file="res://assets/hero/tome/gloves_mitts.png"
+dest_files=["res://.godot/imported/gloves_mitts.png-3a61673bc9cc3fa8413f051dd009a00b.image"]
+
+[params]
+

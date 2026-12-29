@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://b5be7dexrm1qd"
+path="res://.godot/imported/boots_iron.png-8c20276411634a1387279ef9b0b0886e.image"
+
+[deps]
+
+source_file="res://assets/hero/splitter/boots_iron.png"
+dest_files=["res://.godot/imported/boots_iron.png-8c20276411634a1387279ef9b0b0886e.image"]
+
+[params]
+

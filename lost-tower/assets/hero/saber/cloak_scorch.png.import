@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://ct4y4f02hpaea"
+path="res://.godot/imported/cloak_scorch.png-64e4d96717ee856e68727984c653166c.image"
+
+[deps]
+
+source_file="res://assets/hero/saber/cloak_scorch.png"
+dest_files=["res://.godot/imported/cloak_scorch.png-64e4d96717ee856e68727984c653166c.image"]
+
+[params]
+

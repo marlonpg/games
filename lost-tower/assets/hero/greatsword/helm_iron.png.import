@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://d2osltgdsh8vt"
+path="res://.godot/imported/helm_iron.png-92373b8e680ac1331967fdccb24430f6.image"
+
+[deps]
+
+source_file="res://assets/hero/greatsword/helm_iron.png"
+dest_files=["res://.godot/imported/helm_iron.png-92373b8e680ac1331967fdccb24430f6.image"]
+
+[params]
+

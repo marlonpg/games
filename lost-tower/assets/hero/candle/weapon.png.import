@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dqxyrqljnsq5f"
+path="res://.godot/imported/weapon.png-459b29a479ac9b9cdcb2ff57dfe9518e.image"
+
+[deps]
+
+source_file="res://assets/hero/candle/weapon.png"
+dest_files=["res://.godot/imported/weapon.png-459b29a479ac9b9cdcb2ff57dfe9518e.image"]
+
+[params]
+

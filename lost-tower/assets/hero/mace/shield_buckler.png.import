@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://u4chj2g7pjwk"
+path="res://.godot/imported/shield_buckler.png-2472438989b5f5c774920dea9ddc7878.image"
+
+[deps]
+
+source_file="res://assets/hero/mace/shield_buckler.png"
+dest_files=["res://.godot/imported/shield_buckler.png-2472438989b5f5c774920dea9ddc7878.image"]
+
+[params]
+

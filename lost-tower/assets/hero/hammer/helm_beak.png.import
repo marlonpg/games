@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dtevb1imvfh2g"
+path="res://.godot/imported/helm_beak.png-f43655262d3eab390fb316e6d2fed455.image"
+
+[deps]
+
+source_file="res://assets/hero/hammer/helm_beak.png"
+dest_files=["res://.godot/imported/helm_beak.png-f43655262d3eab390fb316e6d2fed455.image"]
+
+[params]
+

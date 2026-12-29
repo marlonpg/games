@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bxuywhrtaecyv"
+path="res://.godot/imported/cloak_red.png-965e449e0bb027a912db51881d6ca5a3.image"
+
+[deps]
+
+source_file="res://assets/hero/splitter/cloak_red.png"
+dest_files=["res://.godot/imported/cloak_red.png-965e449e0bb027a912db51881d6ca5a3.image"]
+
+[params]
+

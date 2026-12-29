@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://exepxqpmbnfe"
+path="res://.godot/imported/helm_cone.png-d193a79ceb5fb75f305d6d9735f9f2d4.image"
+
+[deps]
+
+source_file="res://assets/hero/regent/helm_cone.png"
+dest_files=["res://.godot/imported/helm_cone.png-d193a79ceb5fb75f305d6d9735f9f2d4.image"]
+
+[params]
+

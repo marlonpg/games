@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://csimho7dycxv3"
+path="res://.godot/imported/shield_rose.png-38cf4e2e9ec80ff36d8aff4efbbded0c.image"
+
+[deps]
+
+source_file="res://assets/hero/marrow/shield_rose.png"
+dest_files=["res://.godot/imported/shield_rose.png-38cf4e2e9ec80ff36d8aff4efbbded0c.image"]
+
+[params]
+

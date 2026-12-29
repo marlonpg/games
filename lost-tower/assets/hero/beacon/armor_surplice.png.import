@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://re4dsjjs6bsn"
+path="res://.godot/imported/armor_surplice.png-a39f7233c71d0e0df784bd479deeda03.image"
+
+[deps]
+
+source_file="res://assets/hero/beacon/armor_surplice.png"
+dest_files=["res://.godot/imported/armor_surplice.png-a39f7233c71d0e0df784bd479deeda03.image"]
+
+[params]
+

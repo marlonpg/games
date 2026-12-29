@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bwyt0a3ea8p5f"
+path="res://.godot/imported/armor_vestment.png-7d1264baa168627e3edf9c6798df2fb9.image"
+
+[deps]
+
+source_file="res://assets/hero/marrow/armor_vestment.png"
+dest_files=["res://.godot/imported/armor_vestment.png-7d1264baa168627e3edf9c6798df2fb9.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://be8dvf3sthut5"
+path="res://.godot/imported/boots_tower.png-9ebb6f16363c8f5e97786d1ac666599b.image"
+
+[deps]
+
+source_file="res://assets/hero/cleaver/boots_tower.png"
+dest_files=["res://.godot/imported/boots_tower.png-9ebb6f16363c8f5e97786d1ac666599b.image"]
+
+[params]
+

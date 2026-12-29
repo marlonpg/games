@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cyrtism5trwml"
+path="res://.godot/imported/armor_brigand.png-ed7ab943460bf426bf780183c2ef5924.image"
+
+[deps]
+
+source_file="res://assets/hero/sword/armor_brigand.png"
+dest_files=["res://.godot/imported/armor_brigand.png-ed7ab943460bf426bf780183c2ef5924.image"]
+
+[params]
+

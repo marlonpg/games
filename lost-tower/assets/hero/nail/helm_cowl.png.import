@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://pd4bwejoory1"
+path="res://.godot/imported/helm_cowl.png-f8a77c7e806d26ae88523e190bdcdeb3.image"
+
+[deps]
+
+source_file="res://assets/hero/nail/helm_cowl.png"
+dest_files=["res://.godot/imported/helm_cowl.png-f8a77c7e806d26ae88523e190bdcdeb3.image"]
+
+[params]
+

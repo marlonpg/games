@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://ensty5jpghcg"
+path="res://.godot/imported/cloak_altar.png-aa119e5d1858771c5c9f2a2f8b5a70af.image"
+
+[deps]
+
+source_file="res://assets/hero/back/cloak_altar.png"
+dest_files=["res://.godot/imported/cloak_altar.png-aa119e5d1858771c5c9f2a2f8b5a70af.image"]
+
+[params]
+

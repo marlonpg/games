@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://d1iv4mlc0k5yx"
+path="res://.godot/imported/gloves_pierced.png-d0f4e0183f19f128dbb751042eafd63f.image"
+
+[deps]
+
+source_file="res://assets/hero/crucible/gloves_pierced.png"
+dest_files=["res://.godot/imported/gloves_pierced.png-d0f4e0183f19f128dbb751042eafd63f.image"]
+
+[params]
+

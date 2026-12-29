@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://buhpk1hm0veuh"
+path="res://.godot/imported/gloves_mailed.png-68cacd23bcf2c9967eeb31715563f22b.image"
+
+[deps]
+
+source_file="res://assets/hero/dagger/gloves_mailed.png"
+dest_files=["res://.godot/imported/gloves_mailed.png-68cacd23bcf2c9967eeb31715563f22b.image"]
+
+[params]
+

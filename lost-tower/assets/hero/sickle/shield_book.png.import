@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://87xockcfdbs0"
+path="res://.godot/imported/shield_book.png-cbf3d216ab8195d9a75dd35a821cf6ad.image"
+
+[deps]
+
+source_file="res://assets/hero/sickle/shield_book.png"
+dest_files=["res://.godot/imported/shield_book.png-cbf3d216ab8195d9a75dd35a821cf6ad.image"]
+
+[params]
+

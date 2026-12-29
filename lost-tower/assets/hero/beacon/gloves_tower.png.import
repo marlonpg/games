@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://b7eggq25l1l4e"
+path="res://.godot/imported/gloves_tower.png-dead17720f597eedf7e495c30c470e45.image"
+
+[deps]
+
+source_file="res://assets/hero/beacon/gloves_tower.png"
+dest_files=["res://.godot/imported/gloves_tower.png-dead17720f597eedf7e495c30c470e45.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dvabk47j46uc6"
+path="res://.godot/imported/helm_diadem.png-d45349f193570a1ce1e91c7fa7d63821.image"
+
+[deps]
+
+source_file="res://assets/hero/gravelamp/helm_diadem.png"
+dest_files=["res://.godot/imported/helm_diadem.png-d45349f193570a1ce1e91c7fa7d63821.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cj70vumd8nycb"
+path="res://.godot/imported/armor_surplice.png-562577542e00705e7f555b156ac688f2.image"
+
+[deps]
+
+source_file="res://assets/hero/crucible/armor_surplice.png"
+dest_files=["res://.godot/imported/armor_surplice.png-562577542e00705e7f555b156ac688f2.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cx2xv22nedhbf"
+path="res://.godot/imported/shield_rose.png-5b61ef853df2c957c74fd2b188e7e5c1.image"
+
+[deps]
+
+source_file="res://assets/hero/cross/shield_rose.png"
+dest_files=["res://.godot/imported/shield_rose.png-5b61ef853df2c957c74fd2b188e7e5c1.image"]
+
+[params]
+

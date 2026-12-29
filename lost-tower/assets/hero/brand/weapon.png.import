@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://biy50yjls44dk"
+path="res://.godot/imported/weapon.png-2959e6eddf351d266b54bad1bd9374ef.image"
+
+[deps]
+
+source_file="res://assets/hero/brand/weapon.png"
+dest_files=["res://.godot/imported/weapon.png-2959e6eddf351d266b54bad1bd9374ef.image"]
+
+[params]
+

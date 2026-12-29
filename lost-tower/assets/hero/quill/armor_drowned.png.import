@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dh2rfpaop4si2"
+path="res://.godot/imported/armor_drowned.png-266c743f595d7dc5225180777533b9f9.image"
+
+[deps]
+
+source_file="res://assets/hero/quill/armor_drowned.png"
+dest_files=["res://.godot/imported/armor_drowned.png-266c743f595d7dc5225180777533b9f9.image"]
+
+[params]
+

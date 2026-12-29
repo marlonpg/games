@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cnxji1m8jrn6s"
+path="res://.godot/imported/cloak_moth.png-38db970df6af3b46c00d6c31551caaa8.image"
+
+[deps]
+
+source_file="res://assets/hero/beacon/cloak_moth.png"
+dest_files=["res://.godot/imported/cloak_moth.png-38db970df6af3b46c00d6c31551caaa8.image"]
+
+[params]
+

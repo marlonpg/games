@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cfnw1dqrdecwy"
+path="res://.godot/imported/shield_door.png-5631d410f329c70eca2f61e4e0fd73d3.image"
+
+[deps]
+
+source_file="res://assets/hero/dagger/shield_door.png"
+dest_files=["res://.godot/imported/shield_door.png-5631d410f329c70eca2f61e4e0fd73d3.image"]
+
+[params]
+

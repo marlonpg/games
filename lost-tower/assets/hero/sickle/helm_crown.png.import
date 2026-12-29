@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://k6r6lil1s3o6"
+path="res://.godot/imported/helm_crown.png-9b8e20f27fdcc75358cb9ff9dea2647a.image"
+
+[deps]
+
+source_file="res://assets/hero/sickle/helm_crown.png"
+dest_files=["res://.godot/imported/helm_crown.png-9b8e20f27fdcc75358cb9ff9dea2647a.image"]
+
+[params]
+

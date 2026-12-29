@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://qkll4po8fed"
+path="res://.godot/imported/boots_tower.png-8f650c57bfb68b25cd3e13161be2c65b.image"
+
+[deps]
+
+source_file="res://assets/hero/back/boots_tower.png"
+dest_files=["res://.godot/imported/boots_tower.png-8f650c57bfb68b25cd3e13161be2c65b.image"]
+
+[params]
+

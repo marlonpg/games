@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://ci20ywsjtnfda"
+path="res://.godot/imported/cloak_pages.png-f72779d37173a6b6e3e38055ab475b5c.image"
+
+[deps]
+
+source_file="res://assets/hero/shard/cloak_pages.png"
+dest_files=["res://.godot/imported/cloak_pages.png-f72779d37173a6b6e3e38055ab475b5c.image"]
+
+[params]
+

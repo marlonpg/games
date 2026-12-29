@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dix7dy6q8pti8"
+path="res://.godot/imported/boots_leather.png-d849a95593d44c4852a3d91c1322b623.image"
+
+[deps]
+
+source_file="res://assets/hero/cross/boots_leather.png"
+dest_files=["res://.godot/imported/boots_leather.png-d849a95593d44c4852a3d91c1322b623.image"]
+
+[params]
+

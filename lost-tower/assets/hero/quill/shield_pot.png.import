@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dt02tlnvy1so4"
+path="res://.godot/imported/shield_pot.png-3ab6b170bd1430fa77e4ca26b9ff780d.image"
+
+[deps]
+
+source_file="res://assets/hero/quill/shield_pot.png"
+dest_files=["res://.godot/imported/shield_pot.png-3ab6b170bd1430fa77e4ca26b9ff780d.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://c1hna3dxwnkol"
+path="res://.godot/imported/boots_cinder.png-0b2f88b17a266076139192a57711c73e.image"
+
+[deps]
+
+source_file="res://assets/hero/rapier/boots_cinder.png"
+dest_files=["res://.godot/imported/boots_cinder.png-0b2f88b17a266076139192a57711c73e.image"]
+
+[params]
+

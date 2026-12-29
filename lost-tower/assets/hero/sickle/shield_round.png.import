@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://qr7bp4xt52ml"
+path="res://.godot/imported/shield_round.png-2622f7479b316b712a9fba115ad806f9.image"
+
+[deps]
+
+source_file="res://assets/hero/sickle/shield_round.png"
+dest_files=["res://.godot/imported/shield_round.png-2622f7479b316b712a9fba115ad806f9.image"]
+
+[params]
+

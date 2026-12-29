@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bhom21xftdkmh"
+path="res://.godot/imported/armor_surplice.png-db573964412c24bf33ec2dd6cf46dd6c.image"
+
+[deps]
+
+source_file="res://assets/hero/shard/armor_surplice.png"
+dest_files=["res://.godot/imported/armor_surplice.png-db573964412c24bf33ec2dd6cf46dd6c.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bp0w6umixqx5j"
+path="res://.godot/imported/helm_cone.png-f6f60b47b58ef16012a49e919e315913.image"
+
+[deps]
+
+source_file="res://assets/hero/inkwell/helm_cone.png"
+dest_files=["res://.godot/imported/helm_cone.png-f6f60b47b58ef16012a49e919e315913.image"]
+
+[params]
+

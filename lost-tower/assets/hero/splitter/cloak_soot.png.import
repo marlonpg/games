@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://b7k7spck6exqg"
+path="res://.godot/imported/cloak_soot.png-2d10f70afe9bb4e99b02912c72c15dd2.image"
+
+[deps]
+
+source_file="res://assets/hero/splitter/cloak_soot.png"
+dest_files=["res://.godot/imported/cloak_soot.png-2d10f70afe9bb4e99b02912c72c15dd2.image"]
+
+[params]
+

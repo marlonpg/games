@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bgiegc5pl053l"
+path="res://.godot/imported/armor_robe.png-6c40807d0ada43149bba74851065455d.image"
+
+[deps]
+
+source_file="res://assets/hero/mirror/armor_robe.png"
+dest_files=["res://.godot/imported/armor_robe.png-6c40807d0ada43149bba74851065455d.image"]
+
+[params]
+

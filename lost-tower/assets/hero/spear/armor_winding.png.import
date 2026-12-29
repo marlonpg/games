@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://c612jwtsacdgo"
+path="res://.godot/imported/armor_winding.png-d6aa180464da70acbbb2c8c1e65b0c64.image"
+
+[deps]
+
+source_file="res://assets/hero/spear/armor_winding.png"
+dest_files=["res://.godot/imported/armor_winding.png-d6aa180464da70acbbb2c8c1e65b0c64.image"]
+
+[params]
+

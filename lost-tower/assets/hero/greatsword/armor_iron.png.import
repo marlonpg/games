@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://jnjskh8hdm1f"
+path="res://.godot/imported/armor_iron.png-e49f68e99365fe1f11d79b82405a4fdc.image"
+
+[deps]
+
+source_file="res://assets/hero/greatsword/armor_iron.png"
+dest_files=["res://.godot/imported/armor_iron.png-e49f68e99365fe1f11d79b82405a4fdc.image"]
+
+[params]
+

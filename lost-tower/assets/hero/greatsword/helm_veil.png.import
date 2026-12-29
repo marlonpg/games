@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://c0sw0x60ipvgh"
+path="res://.godot/imported/helm_veil.png-3510481c57da8bc0e93ec762425def74.image"
+
+[deps]
+
+source_file="res://assets/hero/greatsword/helm_veil.png"
+dest_files=["res://.godot/imported/helm_veil.png-3510481c57da8bc0e93ec762425def74.image"]
+
+[params]
+

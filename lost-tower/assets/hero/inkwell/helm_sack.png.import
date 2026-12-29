@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://iitqhld0acsh"
+path="res://.godot/imported/helm_sack.png-fda79c351c262ab3525e369a8ee4e621.image"
+
+[deps]
+
+source_file="res://assets/hero/inkwell/helm_sack.png"
+dest_files=["res://.godot/imported/helm_sack.png-fda79c351c262ab3525e369a8ee4e621.image"]
+
+[params]
+

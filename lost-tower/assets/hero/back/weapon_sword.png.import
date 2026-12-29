@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cha3bkuimlxbw"
+path="res://.godot/imported/weapon_sword.png-3e45ce4f61cad64af8de782a93ba93b3.image"
+
+[deps]
+
+source_file="res://assets/hero/back/weapon_sword.png"
+dest_files=["res://.godot/imported/weapon_sword.png-3e45ce4f61cad64af8de782a93ba93b3.image"]
+
+[params]
+

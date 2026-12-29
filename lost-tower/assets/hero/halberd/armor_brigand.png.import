@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cm3atrhvuyhct"
+path="res://.godot/imported/armor_brigand.png-9a7b6210072914576900ea9ef0ee1f00.image"
+
+[deps]
+
+source_file="res://assets/hero/halberd/armor_brigand.png"
+dest_files=["res://.godot/imported/armor_brigand.png-9a7b6210072914576900ea9ef0ee1f00.image"]
+
+[params]
+

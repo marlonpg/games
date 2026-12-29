@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://p7wglvmg6s0n"
+path="res://.godot/imported/armor_apron.png-da5e58907bb3517bae2587fb4e0b3d66.image"
+
+[deps]
+
+source_file="res://assets/hero/candle/armor_apron.png"
+dest_files=["res://.godot/imported/armor_apron.png-da5e58907bb3517bae2587fb4e0b3d66.image"]
+
+[params]
+

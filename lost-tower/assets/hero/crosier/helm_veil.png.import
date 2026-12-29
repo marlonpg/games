@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://d3b4gava4pdb"
+path="res://.godot/imported/helm_veil.png-6206289854e90683c79b6070a5c85eff.image"
+
+[deps]
+
+source_file="res://assets/hero/crosier/helm_veil.png"
+dest_files=["res://.godot/imported/helm_veil.png-6206289854e90683c79b6070a5c85eff.image"]
+
+[params]
+

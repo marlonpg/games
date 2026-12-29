@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bcbh6c0p2qjjo"
+path="res://.godot/imported/helm_reader.png-bd8cefe5bf12d96292ec3775103dc3ba.image"
+
+[deps]
+
+source_file="res://assets/hero/sword/helm_reader.png"
+dest_files=["res://.godot/imported/helm_reader.png-bd8cefe5bf12d96292ec3775103dc3ba.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bbkqixc1hplwj"
+path="res://.godot/imported/gloves_hide.png-f9ec7492506da05b8cf69f4fba75ff17.image"
+
+[deps]
+
+source_file="res://assets/hero/dagger/gloves_hide.png"
+dest_files=["res://.godot/imported/gloves_hide.png-f9ec7492506da05b8cf69f4fba75ff17.image"]
+
+[params]
+

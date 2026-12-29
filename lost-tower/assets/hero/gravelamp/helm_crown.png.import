@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://btir1mojvwfxu"
+path="res://.godot/imported/helm_crown.png-dd3e102d5e33ab93e2c24e176cd6d8c7.image"
+
+[deps]
+
+source_file="res://assets/hero/gravelamp/helm_crown.png"
+dest_files=["res://.godot/imported/helm_crown.png-dd3e102d5e33ab93e2c24e176cd6d8c7.image"]
+
+[params]
+

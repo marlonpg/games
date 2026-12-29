@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://d1eioyh8a36eo"
+path="res://.godot/imported/boots_eelskin.png-c81ba90552059855be7d717ada3b5dae.image"
+
+[deps]
+
+source_file="res://assets/hero/lance/boots_eelskin.png"
+dest_files=["res://.godot/imported/boots_eelskin.png-c81ba90552059855be7d717ada3b5dae.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bqib6tmepd4cn"
+path="res://.godot/imported/cloak_silk.png-a18bc5a4e6ca6ed539f400e5061db639.image"
+
+[deps]
+
+source_file="res://assets/hero/headsman/cloak_silk.png"
+dest_files=["res://.godot/imported/cloak_silk.png-a18bc5a4e6ca6ed539f400e5061db639.image"]
+
+[params]
+

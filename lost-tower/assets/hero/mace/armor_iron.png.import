@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bbf5ihjixqvnm"
+path="res://.godot/imported/armor_iron.png-f04db59e3e535cfc73e9e673eca790b9.image"
+
+[deps]
+
+source_file="res://assets/hero/mace/armor_iron.png"
+dest_files=["res://.godot/imported/armor_iron.png-f04db59e3e535cfc73e9e673eca790b9.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://jghtgrsvhau7"
+path="res://.godot/imported/armor_rags.png-f0dd5842ce16092da5c2cbeb3ecaf908.image"
+
+[deps]
+
+source_file="res://assets/hero/beacon/armor_rags.png"
+dest_files=["res://.godot/imported/armor_rags.png-f0dd5842ce16092da5c2cbeb3ecaf908.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dk20qyrjcqm5x"
+path="res://.godot/imported/weapon_shovel.png-e3bdf2186179e1d64e93082f6f2c5876.image"
+
+[deps]
+
+source_file="res://assets/hero/back/weapon_shovel.png"
+dest_files=["res://.godot/imported/weapon_shovel.png-e3bdf2186179e1d64e93082f6f2c5876.image"]
+
+[params]
+

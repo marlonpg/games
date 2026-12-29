@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bdvjdp14auo8b"
+path="res://.godot/imported/helm_veil.png-ef1d2d87cf829bf8b9eb05cc88fc623c.image"
+
+[deps]
+
+source_file="res://assets/hero/cleaver/helm_veil.png"
+dest_files=["res://.godot/imported/helm_veil.png-ef1d2d87cf829bf8b9eb05cc88fc623c.image"]
+
+[params]
+

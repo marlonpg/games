@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dsse3nx01gxyi"
+path="res://.godot/imported/shield_buckler.png-0bf50521f605ebd7dca97107968de3af.image"
+
+[deps]
+
+source_file="res://assets/hero/crucible/shield_buckler.png"
+dest_files=["res://.godot/imported/shield_buckler.png-0bf50521f605ebd7dca97107968de3af.image"]
+
+[params]
+

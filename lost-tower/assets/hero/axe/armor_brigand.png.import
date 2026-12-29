@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://c061ac44tywp"
+path="res://.godot/imported/armor_brigand.png-ae18faaca8404ba31504f1b74629cdfd.image"
+
+[deps]
+
+source_file="res://assets/hero/axe/armor_brigand.png"
+dest_files=["res://.godot/imported/armor_brigand.png-ae18faaca8404ba31504f1b74629cdfd.image"]
+
+[params]
+

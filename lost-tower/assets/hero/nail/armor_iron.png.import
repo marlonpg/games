@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bhs765uhnvoiy"
+path="res://.godot/imported/armor_iron.png-c5df22cae99a73385121ef86acd9f1e4.image"
+
+[deps]
+
+source_file="res://assets/hero/nail/armor_iron.png"
+dest_files=["res://.godot/imported/armor_iron.png-c5df22cae99a73385121ef86acd9f1e4.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://m260mie23kce"
+path="res://.godot/imported/cloak_silk.png-ecfc7381b071302241b4beaaa5a759a8.image"
+
+[deps]
+
+source_file="res://assets/hero/mirror/cloak_silk.png"
+dest_files=["res://.godot/imported/cloak_silk.png-ecfc7381b071302241b4beaaa5a759a8.image"]
+
+[params]
+

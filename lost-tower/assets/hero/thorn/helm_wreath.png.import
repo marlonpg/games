@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bd763ta8yatnr"
+path="res://.godot/imported/helm_wreath.png-4d84fecd19572dbcee016cd18ed46ae9.image"
+
+[deps]
+
+source_file="res://assets/hero/thorn/helm_wreath.png"
+dest_files=["res://.godot/imported/helm_wreath.png-4d84fecd19572dbcee016cd18ed46ae9.image"]
+
+[params]
+

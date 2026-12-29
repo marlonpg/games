@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://6fqsun7aossy"
+path="res://.godot/imported/armor_tower.png-a7ce3d966c5610260402b4c8c9a42938.image"
+
+[deps]
+
+source_file="res://assets/hero/crucible/armor_tower.png"
+dest_files=["res://.godot/imported/armor_tower.png-a7ce3d966c5610260402b4c8c9a42938.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cweoaiqri6rwa"
+path="res://.godot/imported/shield_round.png-6aa6a3f2263b32222abed8313f4c6a0f.image"
+
+[deps]
+
+source_file="res://assets/hero/crosier/shield_round.png"
+dest_files=["res://.godot/imported/shield_round.png-6aa6a3f2263b32222abed8313f4c6a0f.image"]
+
+[params]
+

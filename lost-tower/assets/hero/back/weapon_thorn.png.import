@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://121h7wxkylfa"
+path="res://.godot/imported/weapon_thorn.png-a4c56efa4f302c6813879d6eba91fe9f.image"
+
+[deps]
+
+source_file="res://assets/hero/back/weapon_thorn.png"
+dest_files=["res://.godot/imported/weapon_thorn.png-a4c56efa4f302c6813879d6eba91fe9f.image"]
+
+[params]
+

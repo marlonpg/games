@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://d1d75dycc1438"
+path="res://.godot/imported/armor_apron.png-b7f4179fbfa71a4b04d031a4a1acf14d.image"
+
+[deps]
+
+source_file="res://assets/hero/sickle/armor_apron.png"
+dest_files=["res://.godot/imported/armor_apron.png-b7f4179fbfa71a4b04d031a4a1acf14d.image"]
+
+[params]
+

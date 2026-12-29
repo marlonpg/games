@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://ojk2etnlpjga"
+path="res://.godot/imported/shield_buckler.png-70a782197b3cabd4328269c2f4f2e9cc.image"
+
+[deps]
+
+source_file="res://assets/hero/sickle/shield_buckler.png"
+dest_files=["res://.godot/imported/shield_buckler.png-70a782197b3cabd4328269c2f4f2e9cc.image"]
+
+[params]
+

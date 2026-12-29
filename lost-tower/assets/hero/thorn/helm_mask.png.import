@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://co8jk7qu26uss"
+path="res://.godot/imported/helm_mask.png-e5133a61c60ae28f4241df3e0ad53d85.image"
+
+[deps]
+
+source_file="res://assets/hero/thorn/helm_mask.png"
+dest_files=["res://.godot/imported/helm_mask.png-e5133a61c60ae28f4241df3e0ad53d85.image"]
+
+[params]
+

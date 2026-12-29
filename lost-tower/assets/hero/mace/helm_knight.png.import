@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bqoqwtxnffwtl"
+path="res://.godot/imported/helm_knight.png-929a03fc6ae4f93614ef92d77d9ef9d7.image"
+
+[deps]
+
+source_file="res://assets/hero/mace/helm_knight.png"
+dest_files=["res://.godot/imported/helm_knight.png-929a03fc6ae4f93614ef92d77d9ef9d7.image"]
+
+[params]
+

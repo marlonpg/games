@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bakkw7a7kl1ke"
+path="res://.godot/imported/helm_fold.png-54d36161a7db77ae55fcd1ef86f25706.image"
+
+[deps]
+
+source_file="res://assets/hero/furnace/helm_fold.png"
+dest_files=["res://.godot/imported/helm_fold.png-54d36161a7db77ae55fcd1ef86f25706.image"]
+
+[params]
+

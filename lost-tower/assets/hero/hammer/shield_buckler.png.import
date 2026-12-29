@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://gsri4q72tyfy"
+path="res://.godot/imported/shield_buckler.png-9a8c7638b165646a46ab01044918c5a0.image"
+
+[deps]
+
+source_file="res://assets/hero/hammer/shield_buckler.png"
+dest_files=["res://.godot/imported/shield_buckler.png-9a8c7638b165646a46ab01044918c5a0.image"]
+
+[params]
+

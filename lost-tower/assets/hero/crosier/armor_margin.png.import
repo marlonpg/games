@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dm0847b7j2jwp"
+path="res://.godot/imported/armor_margin.png-024f4da044cf70a514fab5350e3c4b92.image"
+
+[deps]
+
+source_file="res://assets/hero/crosier/armor_margin.png"
+dest_files=["res://.godot/imported/armor_margin.png-024f4da044cf70a514fab5350e3c4b92.image"]
+
+[params]
+

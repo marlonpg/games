@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://c6copaetj67xq"
+path="res://.godot/imported/armor_sower.png-2c4575b07b9722c32a8d4e24c1b86a48.image"
+
+[deps]
+
+source_file="res://assets/hero/halberd/armor_sower.png"
+dest_files=["res://.godot/imported/armor_sower.png-2c4575b07b9722c32a8d4e24c1b86a48.image"]
+
+[params]
+

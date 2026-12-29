@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://v6avfchptwqb"
+path="res://.godot/imported/weapon.png-704b8c8409395a26b538212a0b5acbe5.image"
+
+[deps]
+
+source_file="res://assets/hero/headsman/weapon.png"
+dest_files=["res://.godot/imported/weapon.png-704b8c8409395a26b538212a0b5acbe5.image"]
+
+[params]
+

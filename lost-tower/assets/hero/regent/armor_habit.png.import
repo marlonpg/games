@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bjr8k7iwyrbeo"
+path="res://.godot/imported/armor_habit.png-2f7d06508dd8d5deb6b5e6a81ecb174a.image"
+
+[deps]
+
+source_file="res://assets/hero/regent/armor_habit.png"
+dest_files=["res://.godot/imported/armor_habit.png-2f7d06508dd8d5deb6b5e6a81ecb174a.image"]
+
+[params]
+

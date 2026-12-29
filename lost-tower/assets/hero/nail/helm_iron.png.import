@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://be5yi8d54myex"
+path="res://.godot/imported/helm_iron.png-7f3c69e25648e0bd88b3ef2aacc12c0c.image"
+
+[deps]
+
+source_file="res://assets/hero/nail/helm_iron.png"
+dest_files=["res://.godot/imported/helm_iron.png-7f3c69e25648e0bd88b3ef2aacc12c0c.image"]
+
+[params]
+

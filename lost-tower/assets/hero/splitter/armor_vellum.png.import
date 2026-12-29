@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bdekip1trbuii"
+path="res://.godot/imported/armor_vellum.png-24f6293e9e0ffa20e04a635e794ffae5.image"
+
+[deps]
+
+source_file="res://assets/hero/splitter/armor_vellum.png"
+dest_files=["res://.godot/imported/armor_vellum.png-24f6293e9e0ffa20e04a635e794ffae5.image"]
+
+[params]
+

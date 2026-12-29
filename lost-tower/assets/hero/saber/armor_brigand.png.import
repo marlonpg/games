@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dpijcr5ggfi4e"
+path="res://.godot/imported/armor_brigand.png-3428c6c53a33fde2f23481b6db35eef9.image"
+
+[deps]
+
+source_file="res://assets/hero/saber/armor_brigand.png"
+dest_files=["res://.godot/imported/armor_brigand.png-3428c6c53a33fde2f23481b6db35eef9.image"]
+
+[params]
+

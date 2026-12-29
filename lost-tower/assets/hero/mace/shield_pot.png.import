@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://chinm72qb7cnf"
+path="res://.godot/imported/shield_pot.png-9e543e78c47ca009ccdffdc46a61feaf.image"
+
+[deps]
+
+source_file="res://assets/hero/mace/shield_pot.png"
+dest_files=["res://.godot/imported/shield_pot.png-9e543e78c47ca009ccdffdc46a61feaf.image"]
+
+[params]
+

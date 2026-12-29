@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://b31st8yij0b4r"
+path="res://.godot/imported/gloves_tower.png-e3606e7beb189d01a707daf6ad2dde2b.image"
+
+[deps]
+
+source_file="res://assets/hero/crucible/gloves_tower.png"
+dest_files=["res://.godot/imported/gloves_tower.png-e3606e7beb189d01a707daf6ad2dde2b.image"]
+
+[params]
+

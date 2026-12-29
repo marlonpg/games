@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://crpxkjskdkn83"
+path="res://.godot/imported/armor_gown.png-33aed1691e46e64033b573bbdd2f0076.image"
+
+[deps]
+
+source_file="res://assets/hero/mace/armor_gown.png"
+dest_files=["res://.godot/imported/armor_gown.png-33aed1691e46e64033b573bbdd2f0076.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://ch02dihrcuf0"
+path="res://.godot/imported/armor_sower.png-3e308d9d3b17f712aab890707a8a4357.image"
+
+[deps]
+
+source_file="res://assets/hero/inkwell/armor_sower.png"
+dest_files=["res://.godot/imported/armor_sower.png-3e308d9d3b17f712aab890707a8a4357.image"]
+
+[params]
+

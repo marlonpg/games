@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://biond2ytfritv"
+path="res://.godot/imported/armor_plate.png-f8b3a642918ddbb04c94aeba3390ea1f.image"
+
+[deps]
+
+source_file="res://assets/hero/branch/armor_plate.png"
+dest_files=["res://.godot/imported/armor_plate.png-f8b3a642918ddbb04c94aeba3390ea1f.image"]
+
+[params]
+

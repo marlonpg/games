@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://b8ipjmi7o4vc3"
+path="res://.godot/imported/helm_cap.png-4fef802d3ef331df6346d1fe168f1c4d.image"
+
+[deps]
+
+source_file="res://assets/hero/spear/helm_cap.png"
+dest_files=["res://.godot/imported/helm_cap.png-4fef802d3ef331df6346d1fe168f1c4d.image"]
+
+[params]
+

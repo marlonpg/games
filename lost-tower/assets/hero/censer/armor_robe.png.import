@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cvkhdrwgaciht"
+path="res://.godot/imported/armor_robe.png-b8d2c3b41abcb43e1e48a790bcd9cdda.image"
+
+[deps]
+
+source_file="res://assets/hero/censer/armor_robe.png"
+dest_files=["res://.godot/imported/armor_robe.png-b8d2c3b41abcb43e1e48a790bcd9cdda.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cgocf30jbhwgx"
+path="res://.godot/imported/cloak_pall.png-98027497b7b1bed0d2384b1617c1e6c8.image"
+
+[deps]
+
+source_file="res://assets/hero/rapier/cloak_pall.png"
+dest_files=["res://.godot/imported/cloak_pall.png-98027497b7b1bed0d2384b1617c1e6c8.image"]
+
+[params]
+

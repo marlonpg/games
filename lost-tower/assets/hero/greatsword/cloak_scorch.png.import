@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dgww0nmo2k1x1"
+path="res://.godot/imported/cloak_scorch.png-4b4462086a215e63d300f3c5888dd60b.image"
+
+[deps]
+
+source_file="res://assets/hero/greatsword/cloak_scorch.png"
+dest_files=["res://.godot/imported/cloak_scorch.png-4b4462086a215e63d300f3c5888dd60b.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bytb2avlhr8i6"
+path="res://.godot/imported/armor_apron.png-cd928b46bd97c6d7d7c173a2b2d1b616.image"
+
+[deps]
+
+source_file="res://assets/hero/crucible/armor_apron.png"
+dest_files=["res://.godot/imported/armor_apron.png-cd928b46bd97c6d7d7c173a2b2d1b616.image"]
+
+[params]
+

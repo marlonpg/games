@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bg1sja4627tm5"
+path="res://.godot/imported/boots_rags.png-f6b3ab4a93ecd4dca3cc00158a4a24f1.image"
+
+[deps]
+
+source_file="res://assets/hero/candle/boots_rags.png"
+dest_files=["res://.godot/imported/boots_rags.png-f6b3ab4a93ecd4dca3cc00158a4a24f1.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bx70e44xtfajm"
+path="res://.godot/imported/cloak_scorch.png-60e5c9776a062ce48514f0dda7477b09.image"
+
+[deps]
+
+source_file="res://assets/hero/quill/cloak_scorch.png"
+dest_files=["res://.godot/imported/cloak_scorch.png-60e5c9776a062ce48514f0dda7477b09.image"]
+
+[params]
+

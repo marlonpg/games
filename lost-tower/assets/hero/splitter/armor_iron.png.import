@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bsm8neikkgadh"
+path="res://.godot/imported/armor_iron.png-49c6d9b074d4dfb3b0b94e1e6fd2ad7b.image"
+
+[deps]
+
+source_file="res://assets/hero/splitter/armor_iron.png"
+dest_files=["res://.godot/imported/armor_iron.png-49c6d9b074d4dfb3b0b94e1e6fd2ad7b.image"]
+
+[params]
+

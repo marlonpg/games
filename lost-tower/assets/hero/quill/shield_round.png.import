@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://b0xfvyro260ab"
+path="res://.godot/imported/shield_round.png-e5eace856966033d4925d64b0df63e7e.image"
+
+[deps]
+
+source_file="res://assets/hero/quill/shield_round.png"
+dest_files=["res://.godot/imported/shield_round.png-e5eace856966033d4925d64b0df63e7e.image"]
+
+[params]
+

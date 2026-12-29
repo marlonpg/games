@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bquipcech06r4"
+path="res://.godot/imported/helm_cap.png-cf660c3071351b0615db05248e14663e.image"
+
+[deps]
+
+source_file="res://assets/hero/axe/helm_cap.png"
+dest_files=["res://.godot/imported/helm_cap.png-cf660c3071351b0615db05248e14663e.image"]
+
+[params]
+

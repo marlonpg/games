@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://d03q2wibeenhy"
+path="res://.godot/imported/armor_chaplain.png-3552e564d4fd3d0ac29419c6d32e66f5.image"
+
+[deps]
+
+source_file="res://assets/hero/splitter/armor_chaplain.png"
+dest_files=["res://.godot/imported/armor_chaplain.png-3552e564d4fd3d0ac29419c6d32e66f5.image"]
+
+[params]
+

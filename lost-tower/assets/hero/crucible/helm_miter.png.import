@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://mohrr33lcp8p"
+path="res://.godot/imported/helm_miter.png-5dc971ec92e998f763b8f303ec157eed.image"
+
+[deps]
+
+source_file="res://assets/hero/crucible/helm_miter.png"
+dest_files=["res://.godot/imported/helm_miter.png-5dc971ec92e998f763b8f303ec157eed.image"]
+
+[params]
+

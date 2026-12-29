@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cqg4dj48ob6cs"
+path="res://.godot/imported/helm_halo.png-abc5b0daaf29fd9ee1586b81932189b9.image"
+
+[deps]
+
+source_file="res://assets/hero/lance/helm_halo.png"
+dest_files=["res://.godot/imported/helm_halo.png-abc5b0daaf29fd9ee1586b81932189b9.image"]
+
+[params]
+

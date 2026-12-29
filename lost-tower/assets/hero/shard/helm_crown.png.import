@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dkr7a85yubanu"
+path="res://.godot/imported/helm_crown.png-18f21f2717fb9078427b7e843c182eb2.image"
+
+[deps]
+
+source_file="res://assets/hero/shard/helm_crown.png"
+dest_files=["res://.godot/imported/helm_crown.png-18f21f2717fb9078427b7e843c182eb2.image"]
+
+[params]
+

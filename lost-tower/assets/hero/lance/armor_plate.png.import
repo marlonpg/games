@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://ct67x0ln1p32o"
+path="res://.godot/imported/armor_plate.png-defc68234e276468ca5e509ea350440d.image"
+
+[deps]
+
+source_file="res://assets/hero/lance/armor_plate.png"
+dest_files=["res://.godot/imported/armor_plate.png-defc68234e276468ca5e509ea350440d.image"]
+
+[params]
+

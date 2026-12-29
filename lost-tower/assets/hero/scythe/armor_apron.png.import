@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://b6sixm1647703"
+path="res://.godot/imported/armor_apron.png-3a4f44a5570d67ed775fec6decc204e6.image"
+
+[deps]
+
+source_file="res://assets/hero/scythe/armor_apron.png"
+dest_files=["res://.godot/imported/armor_apron.png-3a4f44a5570d67ed775fec6decc204e6.image"]
+
+[params]
+

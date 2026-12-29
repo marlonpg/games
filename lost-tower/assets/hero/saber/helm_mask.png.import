@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://w3g5n1xkfaf"
+path="res://.godot/imported/helm_mask.png-37e3ca39ae3f1e3bbd0fe7a794ec573f.image"
+
+[deps]
+
+source_file="res://assets/hero/saber/helm_mask.png"
+dest_files=["res://.godot/imported/helm_mask.png-37e3ca39ae3f1e3bbd0fe7a794ec573f.image"]
+
+[params]
+

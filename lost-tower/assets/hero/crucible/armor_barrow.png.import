@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://b4yuxcbthy85j"
+path="res://.godot/imported/armor_barrow.png-44528ea05e37d57acf697b4c70dc17b2.image"
+
+[deps]
+
+source_file="res://assets/hero/crucible/armor_barrow.png"
+dest_files=["res://.godot/imported/armor_barrow.png-44528ea05e37d57acf697b4c70dc17b2.image"]
+
+[params]
+

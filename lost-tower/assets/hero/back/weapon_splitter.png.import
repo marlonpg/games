@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://c0ruh8mt0fsgp"
+path="res://.godot/imported/weapon_splitter.png-468a99ab1705caa51cbbf8e20e3920d0.image"
+
+[deps]
+
+source_file="res://assets/hero/back/weapon_splitter.png"
+dest_files=["res://.godot/imported/weapon_splitter.png-468a99ab1705caa51cbbf8e20e3920d0.image"]
+
+[params]
+

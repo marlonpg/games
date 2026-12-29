@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://eo6vu73k81o1"
+path="res://.godot/imported/helm_reader.png-e4f86b64bfc6941c95d931a41ecebd86.image"
+
+[deps]
+
+source_file="res://assets/hero/dagger/helm_reader.png"
+dest_files=["res://.godot/imported/helm_reader.png-e4f86b64bfc6941c95d931a41ecebd86.image"]
+
+[params]
+

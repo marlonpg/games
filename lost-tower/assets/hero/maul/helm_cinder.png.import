@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bo56mqoslifsa"
+path="res://.godot/imported/helm_cinder.png-eb8028850a5ad7a994d29ac52366d64b.image"
+
+[deps]
+
+source_file="res://assets/hero/maul/helm_cinder.png"
+dest_files=["res://.godot/imported/helm_cinder.png-eb8028850a5ad7a994d29ac52366d64b.image"]
+
+[params]
+

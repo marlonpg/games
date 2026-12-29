@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://b82tglyr4h0ia"
+path="res://.godot/imported/shield_kite.png-a4b18ca729b37b2df52faa9cf352af2f.image"
+
+[deps]
+
+source_file="res://assets/hero/gravelamp/shield_kite.png"
+dest_files=["res://.godot/imported/shield_kite.png-a4b18ca729b37b2df52faa9cf352af2f.image"]
+
+[params]
+

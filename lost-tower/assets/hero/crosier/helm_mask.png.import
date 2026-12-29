@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://db32u57hf0nya"
+path="res://.godot/imported/helm_mask.png-92f46dbe07bb07d4d1db5fa38f8e5756.image"
+
+[deps]
+
+source_file="res://assets/hero/crosier/helm_mask.png"
+dest_files=["res://.godot/imported/helm_mask.png-92f46dbe07bb07d4d1db5fa38f8e5756.image"]
+
+[params]
+

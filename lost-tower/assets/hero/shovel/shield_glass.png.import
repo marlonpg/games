@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bg7jl0nv6o42b"
+path="res://.godot/imported/shield_glass.png-511b8550d83db94dbf2645731a6b913f.image"
+
+[deps]
+
+source_file="res://assets/hero/shovel/shield_glass.png"
+dest_files=["res://.godot/imported/shield_glass.png-511b8550d83db94dbf2645731a6b913f.image"]
+
+[params]
+

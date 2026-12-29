@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://c1q1q73l3i4hv"
+path="res://.godot/imported/helm_digger.png-a4ebce134ce4e422dfbd4253336b4ea0.image"
+
+[deps]
+
+source_file="res://assets/hero/saber/helm_digger.png"
+dest_files=["res://.godot/imported/helm_digger.png-a4ebce134ce4e422dfbd4253336b4ea0.image"]
+
+[params]
+

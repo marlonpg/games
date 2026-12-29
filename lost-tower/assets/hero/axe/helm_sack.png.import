@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bagqhgqhdp8om"
+path="res://.godot/imported/helm_sack.png-27599fb1bf5e16a13a7882520c30553e.image"
+
+[deps]
+
+source_file="res://assets/hero/axe/helm_sack.png"
+dest_files=["res://.godot/imported/helm_sack.png-27599fb1bf5e16a13a7882520c30553e.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bvfqet8psvov1"
+path="res://.godot/imported/cloak_red.png-b1f5e72c11070d9d11d377b2d219f16d.image"
+
+[deps]
+
+source_file="res://assets/hero/headsman/cloak_red.png"
+dest_files=["res://.godot/imported/cloak_red.png-b1f5e72c11070d9d11d377b2d219f16d.image"]
+
+[params]
+

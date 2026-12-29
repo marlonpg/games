@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://7xbw5k0cnh5o"
+path="res://.godot/imported/armor_brigand.png-346e69c1ce8c7675c98d0d5aeef9e7ee.image"
+
+[deps]
+
+source_file="res://assets/hero/crucible/armor_brigand.png"
+dest_files=["res://.godot/imported/armor_brigand.png-346e69c1ce8c7675c98d0d5aeef9e7ee.image"]
+
+[params]
+

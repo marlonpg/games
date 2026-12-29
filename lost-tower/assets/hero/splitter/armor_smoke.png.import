@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://jbqcu57qqmq0"
+path="res://.godot/imported/armor_smoke.png-903520e814cde6b478fe7aadd95e160c.image"
+
+[deps]
+
+source_file="res://assets/hero/splitter/armor_smoke.png"
+dest_files=["res://.godot/imported/armor_smoke.png-903520e814cde6b478fe7aadd95e160c.image"]
+
+[params]
+

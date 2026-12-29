@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bayqomu4pw1rm"
+path="res://.godot/imported/armor_plate.png-838ccbea5e1306d38997b81a3b3d3645.image"
+
+[deps]
+
+source_file="res://assets/hero/mirror/armor_plate.png"
+dest_files=["res://.godot/imported/armor_plate.png-838ccbea5e1306d38997b81a3b3d3645.image"]
+
+[params]
+

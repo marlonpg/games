@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bdr7eichluxcj"
+path="res://.godot/imported/helm_iron.png-2d1693860b88cc2922590feaf8d8330b.image"
+
+[deps]
+
+source_file="res://assets/hero/regent/helm_iron.png"
+dest_files=["res://.godot/imported/helm_iron.png-2d1693860b88cc2922590feaf8d8330b.image"]
+
+[params]
+

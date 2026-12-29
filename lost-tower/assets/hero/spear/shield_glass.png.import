@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://b3a4d36ece6fw"
+path="res://.godot/imported/shield_glass.png-bcb672aa3b2dfdecd8fcb472ccedb7d1.image"
+
+[deps]
+
+source_file="res://assets/hero/spear/shield_glass.png"
+dest_files=["res://.godot/imported/shield_glass.png-bcb672aa3b2dfdecd8fcb472ccedb7d1.image"]
+
+[params]
+

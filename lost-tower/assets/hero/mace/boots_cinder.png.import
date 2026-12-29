@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://gouldcnawgq7"
+path="res://.godot/imported/boots_cinder.png-a06de9d6e6ec07b17292fe25b541e3c3.image"
+
+[deps]
+
+source_file="res://assets/hero/mace/boots_cinder.png"
+dest_files=["res://.godot/imported/boots_cinder.png-a06de9d6e6ec07b17292fe25b541e3c3.image"]
+
+[params]
+

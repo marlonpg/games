@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://c70p3megkkryn"
+path="res://.godot/imported/boots_leather.png-aa893d14be366ad07b639ce00afc95b6.image"
+
+[deps]
+
+source_file="res://assets/hero/cleaver/boots_leather.png"
+dest_files=["res://.godot/imported/boots_leather.png-aa893d14be366ad07b639ce00afc95b6.image"]
+
+[params]
+

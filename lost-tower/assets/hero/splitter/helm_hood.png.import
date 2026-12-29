@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://c2io6blqdpd"
+path="res://.godot/imported/helm_hood.png-28b41a895757a42c693d8add87b2f032.image"
+
+[deps]
+
+source_file="res://assets/hero/splitter/helm_hood.png"
+dest_files=["res://.godot/imported/helm_hood.png-28b41a895757a42c693d8add87b2f032.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dbcjyrotb1crl"
+path="res://.godot/imported/shield_round.png-21e8c917c484be87105a530ee9a62a32.image"
+
+[deps]
+
+source_file="res://assets/hero/tome/shield_round.png"
+dest_files=["res://.godot/imported/shield_round.png-21e8c917c484be87105a530ee9a62a32.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://rpkjhwbxnu5k"
+path="res://.godot/imported/armor_apron.png-9c8819e091a0360d752ae1bf5d8018bb.image"
+
+[deps]
+
+source_file="res://assets/hero/dagger/armor_apron.png"
+dest_files=["res://.godot/imported/armor_apron.png-9c8819e091a0360d752ae1bf5d8018bb.image"]
+
+[params]
+

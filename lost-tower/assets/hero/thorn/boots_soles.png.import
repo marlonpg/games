@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://xf6av054gw48"
+path="res://.godot/imported/boots_soles.png-588fcdf9fc3f55c5a0aad6762e13dced.image"
+
+[deps]
+
+source_file="res://assets/hero/thorn/boots_soles.png"
+dest_files=["res://.godot/imported/boots_soles.png-588fcdf9fc3f55c5a0aad6762e13dced.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dpvgs3kekrmtd"
+path="res://.godot/imported/shield_glass.png-5b7652891b56e0a872834c57407aef55.image"
+
+[deps]
+
+source_file="res://assets/hero/censer/shield_glass.png"
+dest_files=["res://.godot/imported/shield_glass.png-5b7652891b56e0a872834c57407aef55.image"]
+
+[params]
+

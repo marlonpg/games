@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://ckk2i55pcgbw1"
+path="res://.godot/imported/shield_glass.png-7622659619ef192494eed85caa83ddaa.image"
+
+[deps]
+
+source_file="res://assets/hero/halberd/shield_glass.png"
+dest_files=["res://.godot/imported/shield_glass.png-7622659619ef192494eed85caa83ddaa.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bcin8175ltuq7"
+path="res://.godot/imported/helm_beak.png-90d8191e4dc0efff42c8522c2ccafbdf.image"
+
+[deps]
+
+source_file="res://assets/hero/greatsword/helm_beak.png"
+dest_files=["res://.godot/imported/helm_beak.png-90d8191e4dc0efff42c8522c2ccafbdf.image"]
+
+[params]
+

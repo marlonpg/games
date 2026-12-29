@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://b4nrlyjhhvgkv"
+path="res://.godot/imported/boots_rags.png-d82ef6f6038f4909456b7379f7a650fd.image"
+
+[deps]
+
+source_file="res://assets/hero/cross/boots_rags.png"
+dest_files=["res://.godot/imported/boots_rags.png-d82ef6f6038f4909456b7379f7a650fd.image"]
+
+[params]
+

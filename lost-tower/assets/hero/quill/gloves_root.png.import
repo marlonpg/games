@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cujcwyfqgrolg"
+path="res://.godot/imported/gloves_root.png-769b4da7dc343c3c17d0572a1078ffab.image"
+
+[deps]
+
+source_file="res://assets/hero/quill/gloves_root.png"
+dest_files=["res://.godot/imported/gloves_root.png-769b4da7dc343c3c17d0572a1078ffab.image"]
+
+[params]
+

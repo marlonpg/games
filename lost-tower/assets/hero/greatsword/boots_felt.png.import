@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dfkfmcqgfnh3h"
+path="res://.godot/imported/boots_felt.png-a5b5640d58a4e7ab79f2a3caa61b1d91.image"
+
+[deps]
+
+source_file="res://assets/hero/greatsword/boots_felt.png"
+dest_files=["res://.godot/imported/boots_felt.png-a5b5640d58a4e7ab79f2a3caa61b1d91.image"]
+
+[params]
+

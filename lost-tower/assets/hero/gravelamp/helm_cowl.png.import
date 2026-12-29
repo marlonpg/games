@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://capapydytvguq"
+path="res://.godot/imported/helm_cowl.png-ad8288f308e3a4ee4007a7c3c03696af.image"
+
+[deps]
+
+source_file="res://assets/hero/gravelamp/helm_cowl.png"
+dest_files=["res://.godot/imported/helm_cowl.png-ad8288f308e3a4ee4007a7c3c03696af.image"]
+
+[params]
+

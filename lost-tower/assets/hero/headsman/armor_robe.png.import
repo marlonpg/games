@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cxern46mcyenh"
+path="res://.godot/imported/armor_robe.png-cc4dfc07f2ea77a39164b80a850bd92e.image"
+
+[deps]
+
+source_file="res://assets/hero/headsman/armor_robe.png"
+dest_files=["res://.godot/imported/armor_robe.png-cc4dfc07f2ea77a39164b80a850bd92e.image"]
+
+[params]
+

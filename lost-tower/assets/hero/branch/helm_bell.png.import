@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://3t6x00nv8fuu"
+path="res://.godot/imported/helm_bell.png-070473a00d80f3a069aabbc908b5ce9d.image"
+
+[deps]
+
+source_file="res://assets/hero/branch/helm_bell.png"
+dest_files=["res://.godot/imported/helm_bell.png-070473a00d80f3a069aabbc908b5ce9d.image"]
+
+[params]
+

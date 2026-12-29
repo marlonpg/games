@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cqcpoalkxqjwf"
+path="res://.godot/imported/shield_tower.png-ec763fe62eed8b8db20fe324b0924226.image"
+
+[deps]
+
+source_file="res://assets/hero/thorn/shield_tower.png"
+dest_files=["res://.godot/imported/shield_tower.png-ec763fe62eed8b8db20fe324b0924226.image"]
+
+[params]
+

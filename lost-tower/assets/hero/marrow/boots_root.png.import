@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dw7ljowinxx43"
+path="res://.godot/imported/boots_root.png-b896ad2a79105f316912a1b1d4a54bd0.image"
+
+[deps]
+
+source_file="res://assets/hero/marrow/boots_root.png"
+dest_files=["res://.godot/imported/boots_root.png-b896ad2a79105f316912a1b1d4a54bd0.image"]
+
+[params]
+

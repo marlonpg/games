@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bsvc76uvgjsfm"
+path="res://.godot/imported/helm_fold.png-7b430243097ef469a56165f609730d0c.image"
+
+[deps]
+
+source_file="res://assets/hero/shovel/helm_fold.png"
+dest_files=["res://.godot/imported/helm_fold.png-7b430243097ef469a56165f609730d0c.image"]
+
+[params]
+

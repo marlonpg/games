@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://b8gyq07ckke4k"
+path="res://.godot/imported/shield_pavise.png-e4044223b64ca7385e860c43f41ec8ea.image"
+
+[deps]
+
+source_file="res://assets/hero/scythe/shield_pavise.png"
+dest_files=["res://.godot/imported/shield_pavise.png-e4044223b64ca7385e860c43f41ec8ea.image"]
+
+[params]
+

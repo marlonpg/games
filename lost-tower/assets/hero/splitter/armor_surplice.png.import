@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bfmwsu02pvpl"
+path="res://.godot/imported/armor_surplice.png-821b7f688a685ba4fe20c674e6cdc08f.image"
+
+[deps]
+
+source_file="res://assets/hero/splitter/armor_surplice.png"
+dest_files=["res://.godot/imported/armor_surplice.png-821b7f688a685ba4fe20c674e6cdc08f.image"]
+
+[params]
+

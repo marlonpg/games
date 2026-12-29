@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://ds5cf23ehe1kr"
+path="res://.godot/imported/weapon_branch.png-42d47c28a34d3a0348c12f954b1741e9.image"
+
+[deps]
+
+source_file="res://assets/hero/back/weapon_branch.png"
+dest_files=["res://.godot/imported/weapon_branch.png-42d47c28a34d3a0348c12f954b1741e9.image"]
+
+[params]
+

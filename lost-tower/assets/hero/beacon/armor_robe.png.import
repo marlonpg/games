@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://5lwre2h5uh2i"
+path="res://.godot/imported/armor_robe.png-c535f51bee6ee7c481c49ac58f763088.image"
+
+[deps]
+
+source_file="res://assets/hero/beacon/armor_robe.png"
+dest_files=["res://.godot/imported/armor_robe.png-c535f51bee6ee7c481c49ac58f763088.image"]
+
+[params]
+

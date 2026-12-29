@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bom1v7bgd8vho"
+path="res://.godot/imported/helm_digger.png-29a4f01865066a93194808479c5f2b65.image"
+
+[deps]
+
+source_file="res://assets/hero/shovel/helm_digger.png"
+dest_files=["res://.godot/imported/helm_digger.png-29a4f01865066a93194808479c5f2b65.image"]
+
+[params]
+

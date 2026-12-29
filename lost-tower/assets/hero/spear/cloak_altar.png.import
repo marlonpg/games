@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://d0os1g03f7648"
+path="res://.godot/imported/cloak_altar.png-79e48d3ff2a1c53ffb78c268fe5c2ae2.image"
+
+[deps]
+
+source_file="res://assets/hero/spear/cloak_altar.png"
+dest_files=["res://.godot/imported/cloak_altar.png-79e48d3ff2a1c53ffb78c268fe5c2ae2.image"]
+
+[params]
+

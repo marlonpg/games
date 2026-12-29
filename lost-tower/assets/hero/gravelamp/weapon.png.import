@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://daxw7ticsnxko"
+path="res://.godot/imported/weapon.png-0d799bcef5c75f6e444d10796522f23f.image"
+
+[deps]
+
+source_file="res://assets/hero/gravelamp/weapon.png"
+dest_files=["res://.godot/imported/weapon.png-0d799bcef5c75f6e444d10796522f23f.image"]
+
+[params]
+

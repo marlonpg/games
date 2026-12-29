@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://daruyqucjjtni"
+path="res://.godot/imported/shield_pot.png-3919036e5d52ee3f8b0e47cf4f309ad3.image"
+
+[deps]
+
+source_file="res://assets/hero/inkwell/shield_pot.png"
+dest_files=["res://.godot/imported/shield_pot.png-3919036e5d52ee3f8b0e47cf4f309ad3.image"]
+
+[params]
+

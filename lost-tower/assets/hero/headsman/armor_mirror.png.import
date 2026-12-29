@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://chp53s5l434x2"
+path="res://.godot/imported/armor_mirror.png-120a7d92c2f945237dfb94a455c01f15.image"
+
+[deps]
+
+source_file="res://assets/hero/headsman/armor_mirror.png"
+dest_files=["res://.godot/imported/armor_mirror.png-120a7d92c2f945237dfb94a455c01f15.image"]
+
+[params]
+

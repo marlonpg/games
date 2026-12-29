@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://csl00nthlu38j"
+path="res://.godot/imported/gloves_leather.png-cf32dbe154cc5665f70adedec8c837dd.image"
+
+[deps]
+
+source_file="res://assets/hero/headsman/gloves_leather.png"
+dest_files=["res://.godot/imported/gloves_leather.png-cf32dbe154cc5665f70adedec8c837dd.image"]
+
+[params]
+

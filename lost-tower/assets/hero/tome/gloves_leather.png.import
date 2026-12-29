@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://pyq7sg67jdeb"
+path="res://.godot/imported/gloves_leather.png-955a1cd4d73a11eb568da0e7c158158a.image"
+
+[deps]
+
+source_file="res://assets/hero/tome/gloves_leather.png"
+dest_files=["res://.godot/imported/gloves_leather.png-955a1cd4d73a11eb568da0e7c158158a.image"]
+
+[params]
+

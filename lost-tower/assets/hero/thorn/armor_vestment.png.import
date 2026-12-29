@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://75eh1ah50e5x"
+path="res://.godot/imported/armor_vestment.png-18111261af8d93ec159460f1e3e28c9a.image"
+
+[deps]
+
+source_file="res://assets/hero/thorn/armor_vestment.png"
+dest_files=["res://.godot/imported/armor_vestment.png-18111261af8d93ec159460f1e3e28c9a.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://603wfwqmlm6h"
+path="res://.godot/imported/boots_silver.png-55c74e4f2742d24f501c6ebac6446b9d.image"
+
+[deps]
+
+source_file="res://assets/hero/spade/boots_silver.png"
+dest_files=["res://.godot/imported/boots_silver.png-55c74e4f2742d24f501c6ebac6446b9d.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://c4fm7dh4omr4m"
+path="res://.godot/imported/shield_headstone.png-972e4a8725c0cd3bf4997b71aeee1e29.image"
+
+[deps]
+
+source_file="res://assets/hero/regent/shield_headstone.png"
+dest_files=["res://.godot/imported/shield_headstone.png-972e4a8725c0cd3bf4997b71aeee1e29.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://doiqyy4uc604n"
+path="res://.godot/imported/shield_tower.png-1dca0b992fb6cf1baf817330de66f885.image"
+
+[deps]
+
+source_file="res://assets/hero/cleaver/shield_tower.png"
+dest_files=["res://.godot/imported/shield_tower.png-1dca0b992fb6cf1baf817330de66f885.image"]
+
+[params]
+

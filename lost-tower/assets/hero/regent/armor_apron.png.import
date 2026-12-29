@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://d1kkcdx1bakts"
+path="res://.godot/imported/armor_apron.png-1d78f7b4e7adeb0a01c339fcb51e8450.image"
+
+[deps]
+
+source_file="res://assets/hero/regent/armor_apron.png"
+dest_files=["res://.godot/imported/armor_apron.png-1d78f7b4e7adeb0a01c339fcb51e8450.image"]
+
+[params]
+

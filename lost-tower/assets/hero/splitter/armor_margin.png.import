@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cni78v72ipfus"
+path="res://.godot/imported/armor_margin.png-971862937a204f21344dcee5402cac6f.image"
+
+[deps]
+
+source_file="res://assets/hero/splitter/armor_margin.png"
+dest_files=["res://.godot/imported/armor_margin.png-971862937a204f21344dcee5402cac6f.image"]
+
+[params]
+

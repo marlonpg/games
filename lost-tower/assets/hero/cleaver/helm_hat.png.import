@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bq4hhg3g64jrb"
+path="res://.godot/imported/helm_hat.png-25e6faaf94fe5687453b056e3a96c1ac.image"
+
+[deps]
+
+source_file="res://assets/hero/cleaver/helm_hat.png"
+dest_files=["res://.godot/imported/helm_hat.png-25e6faaf94fe5687453b056e3a96c1ac.image"]
+
+[params]
+

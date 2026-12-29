@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dp80he6roub7f"
+path="res://.godot/imported/armor_winding.png-c7ee6673724d5e2609aea36f3de645f5.image"
+
+[deps]
+
+source_file="res://assets/hero/crucible/armor_winding.png"
+dest_files=["res://.godot/imported/armor_winding.png-c7ee6673724d5e2609aea36f3de645f5.image"]
+
+[params]
+

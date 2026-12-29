@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bg8mko2nr1wji"
+path="res://.godot/imported/cloak_banner.png-3720ce91bab4b523e96e8bb16dc399fb.image"
+
+[deps]
+
+source_file="res://assets/hero/beacon/cloak_banner.png"
+dest_files=["res://.godot/imported/cloak_banner.png-3720ce91bab4b523e96e8bb16dc399fb.image"]
+
+[params]
+

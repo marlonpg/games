@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://d4nx7h7tplxlr"
+path="res://.godot/imported/shield_coffin.png-18d1d9e73b8124aa49c71cc1dd48300e.image"
+
+[deps]
+
+source_file="res://assets/hero/maul/shield_coffin.png"
+dest_files=["res://.godot/imported/shield_coffin.png-18d1d9e73b8124aa49c71cc1dd48300e.image"]
+
+[params]
+

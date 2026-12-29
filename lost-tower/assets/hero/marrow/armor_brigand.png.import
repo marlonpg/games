@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dfusgnhp10cn3"
+path="res://.godot/imported/armor_brigand.png-1afde83804188c284b5f7c75099cb83e.image"
+
+[deps]
+
+source_file="res://assets/hero/marrow/armor_brigand.png"
+dest_files=["res://.godot/imported/armor_brigand.png-1afde83804188c284b5f7c75099cb83e.image"]
+
+[params]
+

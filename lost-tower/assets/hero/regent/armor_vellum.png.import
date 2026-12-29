@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://c1gkc1e4yn1ny"
+path="res://.godot/imported/armor_vellum.png-9aad212053f764d44d9e142bc7f8c7b3.image"
+
+[deps]
+
+source_file="res://assets/hero/regent/armor_vellum.png"
+dest_files=["res://.godot/imported/armor_vellum.png-9aad212053f764d44d9e142bc7f8c7b3.image"]
+
+[params]
+

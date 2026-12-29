@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bkvsd0s3dhcx5"
+path="res://.godot/imported/shield_tower.png-62a209f23ee4f8163398a5e04c96ac0b.image"
+
+[deps]
+
+source_file="res://assets/hero/headsman/shield_tower.png"
+dest_files=["res://.godot/imported/shield_tower.png-62a209f23ee4f8163398a5e04c96ac0b.image"]
+
+[params]
+

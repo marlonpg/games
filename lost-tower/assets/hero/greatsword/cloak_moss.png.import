@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bh6n0b4s652an"
+path="res://.godot/imported/cloak_moss.png-93b772c11700f5a5aca7ae574eb01a1f.image"
+
+[deps]
+
+source_file="res://assets/hero/greatsword/cloak_moss.png"
+dest_files=["res://.godot/imported/cloak_moss.png-93b772c11700f5a5aca7ae574eb01a1f.image"]
+
+[params]
+

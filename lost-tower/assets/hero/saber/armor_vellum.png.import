@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bjuxdpgp6boay"
+path="res://.godot/imported/armor_vellum.png-2308197ab201cdd33dde5eeadd8f43a8.image"
+
+[deps]
+
+source_file="res://assets/hero/saber/armor_vellum.png"
+dest_files=["res://.godot/imported/armor_vellum.png-2308197ab201cdd33dde5eeadd8f43a8.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://crw68lrx8lybs"
+path="res://.godot/imported/armor_surplice.png-c198c180d7ccc60365900852bf8b2c4d.image"
+
+[deps]
+
+source_file="res://assets/hero/greatsword/armor_surplice.png"
+dest_files=["res://.godot/imported/armor_surplice.png-c198c180d7ccc60365900852bf8b2c4d.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bdyte2e3u03pb"
+path="res://.godot/imported/armor_surplice.png-cab34b2ce93fe9215180ba3bef8fe637.image"
+
+[deps]
+
+source_file="res://assets/hero/inkwell/armor_surplice.png"
+dest_files=["res://.godot/imported/armor_surplice.png-cab34b2ce93fe9215180ba3bef8fe637.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bkwa4kmi5jp0c"
+path="res://.godot/imported/armor_tower.png-230b1bfa9de66fbee4509f98539dd2af.image"
+
+[deps]
+
+source_file="res://assets/hero/axe/armor_tower.png"
+dest_files=["res://.godot/imported/armor_tower.png-230b1bfa9de66fbee4509f98539dd2af.image"]
+
+[params]
+

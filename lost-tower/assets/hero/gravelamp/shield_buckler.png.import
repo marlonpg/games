@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://w8bfkj1ej7j0"
+path="res://.godot/imported/shield_buckler.png-00ee394f11f175c9061fa4f26e960138.image"
+
+[deps]
+
+source_file="res://assets/hero/gravelamp/shield_buckler.png"
+dest_files=["res://.godot/imported/shield_buckler.png-00ee394f11f175c9061fa4f26e960138.image"]
+
+[params]
+

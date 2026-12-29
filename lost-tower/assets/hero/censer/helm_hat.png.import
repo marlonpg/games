@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://csetqmcnbo76b"
+path="res://.godot/imported/helm_hat.png-73e64b5c73102050da315ae1f5e5d962.image"
+
+[deps]
+
+source_file="res://assets/hero/censer/helm_hat.png"
+dest_files=["res://.godot/imported/helm_hat.png-73e64b5c73102050da315ae1f5e5d962.image"]
+
+[params]
+

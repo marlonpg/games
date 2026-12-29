@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://jfolibrw3vpx"
+path="res://.godot/imported/helm_fold.png-2abe2b8704da70270929faf313d10273.image"
+
+[deps]
+
+source_file="res://assets/hero/crucible/helm_fold.png"
+dest_files=["res://.godot/imported/helm_fold.png-2abe2b8704da70270929faf313d10273.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bwf5b860d15rt"
+path="res://.godot/imported/helm_hat.png-faee28e66b7964e42fb9eec2ac5d0e7d.image"
+
+[deps]
+
+source_file="res://assets/hero/crucible/helm_hat.png"
+dest_files=["res://.godot/imported/helm_hat.png-faee28e66b7964e42fb9eec2ac5d0e7d.image"]
+
+[params]
+

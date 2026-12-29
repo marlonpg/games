@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://qx2o8v7uvwbl"
+path="res://.godot/imported/helm_crown.png-ef60be159b1779ff05fc4f088da2620a.image"
+
+[deps]
+
+source_file="res://assets/hero/maul/helm_crown.png"
+dest_files=["res://.godot/imported/helm_crown.png-ef60be159b1779ff05fc4f088da2620a.image"]
+
+[params]
+

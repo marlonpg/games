@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cc5lj8nf3r7uw"
+path="res://.godot/imported/armor_tower.png-9296f9549dfbce5926e9ecd3eb3f5afc.image"
+
+[deps]
+
+source_file="res://assets/hero/spear/armor_tower.png"
+dest_files=["res://.godot/imported/armor_tower.png-9296f9549dfbce5926e9ecd3eb3f5afc.image"]
+
+[params]
+

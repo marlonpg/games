@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://8qurs8mgefiu"
+path="res://.godot/imported/armor_sower.png-3e9b5f19d439a8ed2113fcb952c5894f.image"
+
+[deps]
+
+source_file="res://assets/hero/spade/armor_sower.png"
+dest_files=["res://.godot/imported/armor_sower.png-3e9b5f19d439a8ed2113fcb952c5894f.image"]
+
+[params]
+

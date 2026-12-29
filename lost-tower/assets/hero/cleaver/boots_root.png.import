@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dc8ghr6mjngat"
+path="res://.godot/imported/boots_root.png-d7517c752f599d6b609963b8f18f0da5.image"
+
+[deps]
+
+source_file="res://assets/hero/cleaver/boots_root.png"
+dest_files=["res://.godot/imported/boots_root.png-d7517c752f599d6b609963b8f18f0da5.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cupnc05h618xw"
+path="res://.godot/imported/shield_hedge.png-d2c64beee90fc869761336e7d2bd45b3.image"
+
+[deps]
+
+source_file="res://assets/hero/cleaver/shield_hedge.png"
+dest_files=["res://.godot/imported/shield_hedge.png-d2c64beee90fc869761336e7d2bd45b3.image"]
+
+[params]
+

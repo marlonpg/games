@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://c4w1sjupgoh62"
+path="res://.godot/imported/armor_plate.png-042a5a4418cfe2aa7d4d0d1362f945eb.image"
+
+[deps]
+
+source_file="res://assets/hero/marrow/armor_plate.png"
+dest_files=["res://.godot/imported/armor_plate.png-042a5a4418cfe2aa7d4d0d1362f945eb.image"]
+
+[params]
+

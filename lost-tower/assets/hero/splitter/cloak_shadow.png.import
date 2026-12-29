@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://rqgtbvifqjwv"
+path="res://.godot/imported/cloak_shadow.png-41eedea7a0f7d3c7d59f9e81cf83cbba.image"
+
+[deps]
+
+source_file="res://assets/hero/splitter/cloak_shadow.png"
+dest_files=["res://.godot/imported/cloak_shadow.png-41eedea7a0f7d3c7d59f9e81cf83cbba.image"]
+
+[params]
+

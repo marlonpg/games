@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cdqq53o4jp0s5"
+path="res://.godot/imported/shield_book.png-9ed69e807c2796a3ee8a0516e6bfcfa0.image"
+
+[deps]
+
+source_file="res://assets/hero/dagger/shield_book.png"
+dest_files=["res://.godot/imported/shield_book.png-9ed69e807c2796a3ee8a0516e6bfcfa0.image"]
+
+[params]
+

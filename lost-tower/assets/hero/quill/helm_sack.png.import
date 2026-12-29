@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cynqyfbss8og"
+path="res://.godot/imported/helm_sack.png-ec853f3503f6b4c69156add33c8110a8.image"
+
+[deps]
+
+source_file="res://assets/hero/quill/helm_sack.png"
+dest_files=["res://.godot/imported/helm_sack.png-ec853f3503f6b4c69156add33c8110a8.image"]
+
+[params]
+

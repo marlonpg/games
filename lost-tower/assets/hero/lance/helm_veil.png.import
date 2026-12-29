@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://4hg8epbnplkc"
+path="res://.godot/imported/helm_veil.png-58ec22f21d2c007bd64fb8dfe17485dd.image"
+
+[deps]
+
+source_file="res://assets/hero/lance/helm_veil.png"
+dest_files=["res://.godot/imported/helm_veil.png-58ec22f21d2c007bd64fb8dfe17485dd.image"]
+
+[params]
+

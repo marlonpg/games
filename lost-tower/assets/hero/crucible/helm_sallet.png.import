@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dsn60o4go3i6"
+path="res://.godot/imported/helm_sallet.png-dcc1d1607f2fdef0b81bfef8920ec0f6.image"
+
+[deps]
+
+source_file="res://assets/hero/crucible/helm_sallet.png"
+dest_files=["res://.godot/imported/helm_sallet.png-dcc1d1607f2fdef0b81bfef8920ec0f6.image"]
+
+[params]
+

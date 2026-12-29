@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dc7xu4qe8307s"
+path="res://.godot/imported/helm_digger.png-0cd712d4ca858b2b5e40c22827e33ca7.image"
+
+[deps]
+
+source_file="res://assets/hero/marrow/helm_digger.png"
+dest_files=["res://.godot/imported/helm_digger.png-0cd712d4ca858b2b5e40c22827e33ca7.image"]
+
+[params]
+

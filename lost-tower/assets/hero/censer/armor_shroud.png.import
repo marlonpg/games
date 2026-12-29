@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bdw66gsu2gp51"
+path="res://.godot/imported/armor_shroud.png-260c7619232f425eb1857a1f430867f5.image"
+
+[deps]
+
+source_file="res://assets/hero/censer/armor_shroud.png"
+dest_files=["res://.godot/imported/armor_shroud.png-260c7619232f425eb1857a1f430867f5.image"]
+
+[params]
+

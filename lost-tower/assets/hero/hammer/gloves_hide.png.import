@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dg3wuq22nrp1l"
+path="res://.godot/imported/gloves_hide.png-1bce3a22c5c7d3eb6b7b86f90ab9e2bf.image"
+
+[deps]
+
+source_file="res://assets/hero/hammer/gloves_hide.png"
+dest_files=["res://.godot/imported/gloves_hide.png-1bce3a22c5c7d3eb6b7b86f90ab9e2bf.image"]
+
+[params]
+

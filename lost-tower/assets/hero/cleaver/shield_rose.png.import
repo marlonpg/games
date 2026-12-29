@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cwa8stmhyakfr"
+path="res://.godot/imported/shield_rose.png-218a38bc246561dced079f7e009f8e3e.image"
+
+[deps]
+
+source_file="res://assets/hero/cleaver/shield_rose.png"
+dest_files=["res://.godot/imported/shield_rose.png-218a38bc246561dced079f7e009f8e3e.image"]
+
+[params]
+

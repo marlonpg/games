@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cl1mpkgwmxxbw"
+path="res://.godot/imported/boots_iron.png-5d33a48fbfe496a9bca43671acb80b9d.image"
+
+[deps]
+
+source_file="res://assets/hero/furnace/boots_iron.png"
+dest_files=["res://.godot/imported/boots_iron.png-5d33a48fbfe496a9bca43671acb80b9d.image"]
+
+[params]
+

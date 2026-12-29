@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dr5s3hs3l21an"
+path="res://.godot/imported/armor_sower.png-f60f1999d1b0e63b5322dbf9221477be.image"
+
+[deps]
+
+source_file="res://assets/hero/dagger/armor_sower.png"
+dest_files=["res://.godot/imported/armor_sower.png-f60f1999d1b0e63b5322dbf9221477be.image"]
+
+[params]
+

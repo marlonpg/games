@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://d4kcr42byjebb"
+path="res://.godot/imported/shield_pavise.png-17dfd25469a72ccd0bd9c025c0b5c919.image"
+
+[deps]
+
+source_file="res://assets/hero/sickle/shield_pavise.png"
+dest_files=["res://.godot/imported/shield_pavise.png-17dfd25469a72ccd0bd9c025c0b5c919.image"]
+
+[params]
+

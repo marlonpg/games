@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dah6bq2nmq1gs"
+path="res://.godot/imported/cloak_shadow.png-48c2eebc004134a4025533cefd02d149.image"
+
+[deps]
+
+source_file="res://assets/hero/scythe/cloak_shadow.png"
+dest_files=["res://.godot/imported/cloak_shadow.png-48c2eebc004134a4025533cefd02d149.image"]
+
+[params]
+

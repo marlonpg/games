@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bkhij7l6kmmss"
+path="res://.godot/imported/armor_sower.png-64d3da49d7f2e43f50688d3743332453.image"
+
+[deps]
+
+source_file="res://assets/hero/quill/armor_sower.png"
+dest_files=["res://.godot/imported/armor_sower.png-64d3da49d7f2e43f50688d3743332453.image"]
+
+[params]
+

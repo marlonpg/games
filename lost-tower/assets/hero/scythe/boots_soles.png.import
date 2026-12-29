@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dqr6u7otqv0k4"
+path="res://.godot/imported/boots_soles.png-0ed11f40fd80b42556b4f3328c267f4f.image"
+
+[deps]
+
+source_file="res://assets/hero/scythe/boots_soles.png"
+dest_files=["res://.godot/imported/boots_soles.png-0ed11f40fd80b42556b4f3328c267f4f.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://ncf2b0glcdop"
+path="res://.godot/imported/shield_rose.png-8658be2c517f57773b8cda0bc0284985.image"
+
+[deps]
+
+source_file="res://assets/hero/mace/shield_rose.png"
+dest_files=["res://.godot/imported/shield_rose.png-8658be2c517f57773b8cda0bc0284985.image"]
+
+[params]
+

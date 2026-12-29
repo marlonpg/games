@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cwr0ipdtsa4ni"
+path="res://.godot/imported/helm_iron.png-18cef5a9912916e1b82f246df3b53318.image"
+
+[deps]
+
+source_file="res://assets/hero/beacon/helm_iron.png"
+dest_files=["res://.godot/imported/helm_iron.png-18cef5a9912916e1b82f246df3b53318.image"]
+
+[params]
+

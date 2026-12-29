@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://b74d8b5v6o1dr"
+path="res://.godot/imported/shield_pot.png-7c4e380dae8453fc72ef180bdf898e9a.image"
+
+[deps]
+
+source_file="res://assets/hero/sickle/shield_pot.png"
+dest_files=["res://.godot/imported/shield_pot.png-7c4e380dae8453fc72ef180bdf898e9a.image"]
+
+[params]
+

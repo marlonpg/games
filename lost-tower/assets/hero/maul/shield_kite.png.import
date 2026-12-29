@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bhp1xcdvbshse"
+path="res://.godot/imported/shield_kite.png-93c2f56349582c38c7c18f9f8d15d9fc.image"
+
+[deps]
+
+source_file="res://assets/hero/maul/shield_kite.png"
+dest_files=["res://.godot/imported/shield_kite.png-93c2f56349582c38c7c18f9f8d15d9fc.image"]
+
+[params]
+

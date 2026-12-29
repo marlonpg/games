@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://btvppoqeqtd4a"
+path="res://.godot/imported/cloak_shadow.png-da06a53e96043ec9b30304f8270cd69c.image"
+
+[deps]
+
+source_file="res://assets/hero/spade/cloak_shadow.png"
+dest_files=["res://.godot/imported/cloak_shadow.png-da06a53e96043ec9b30304f8270cd69c.image"]
+
+[params]
+

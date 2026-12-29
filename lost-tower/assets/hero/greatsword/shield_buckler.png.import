@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://co6digjpivks"
+path="res://.godot/imported/shield_buckler.png-315fa73ea1dc72e5b91f44accf51b7e2.image"
+
+[deps]
+
+source_file="res://assets/hero/greatsword/shield_buckler.png"
+dest_files=["res://.godot/imported/shield_buckler.png-315fa73ea1dc72e5b91f44accf51b7e2.image"]
+
+[params]
+

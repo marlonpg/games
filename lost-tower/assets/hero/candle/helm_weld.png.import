@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dvjlmek416rqf"
+path="res://.godot/imported/helm_weld.png-047d873bd5cdffe9d2ee2a78e84af7ba.image"
+
+[deps]
+
+source_file="res://assets/hero/candle/helm_weld.png"
+dest_files=["res://.godot/imported/helm_weld.png-047d873bd5cdffe9d2ee2a78e84af7ba.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://b1o4j64sva2vc"
+path="res://.godot/imported/armor_mirror.png-4b30f1e3fca2c77ac8c58003799ab551.image"
+
+[deps]
+
+source_file="res://assets/hero/furnace/armor_mirror.png"
+dest_files=["res://.godot/imported/armor_mirror.png-4b30f1e3fca2c77ac8c58003799ab551.image"]
+
+[params]
+

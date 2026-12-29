@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://7afm0w6twpgw"
+path="res://.godot/imported/shield_kite.png-22000170014cd533f87abbad84cba766.image"
+
+[deps]
+
+source_file="res://assets/hero/dagger/shield_kite.png"
+dest_files=["res://.godot/imported/shield_kite.png-22000170014cd533f87abbad84cba766.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://c4dkmmq4ivxxs"
+path="res://.godot/imported/weapon.png-784e7d934c0763d5143c2b167465a271.image"
+
+[deps]
+
+source_file="res://assets/hero/beacon/weapon.png"
+dest_files=["res://.godot/imported/weapon.png-784e7d934c0763d5143c2b167465a271.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://7wlmby5c7yhg"
+path="res://.godot/imported/cloak_silk.png-7faa90073be8884b6e774e20e214193e.image"
+
+[deps]
+
+source_file="res://assets/hero/spear/cloak_silk.png"
+dest_files=["res://.godot/imported/cloak_silk.png-7faa90073be8884b6e774e20e214193e.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dj851r26wsucd"
+path="res://.godot/imported/armor_reliquary.png-c8179460dda41f6138382d5697cad54c.image"
+
+[deps]
+
+source_file="res://assets/hero/dagger/armor_reliquary.png"
+dest_files=["res://.godot/imported/armor_reliquary.png-c8179460dda41f6138382d5697cad54c.image"]
+
+[params]
+

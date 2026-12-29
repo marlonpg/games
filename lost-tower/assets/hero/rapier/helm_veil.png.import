@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://b4duckvuif3yh"
+path="res://.godot/imported/helm_veil.png-375b9d7b6d28e1a39662d395dd201ba9.image"
+
+[deps]
+
+source_file="res://assets/hero/rapier/helm_veil.png"
+dest_files=["res://.godot/imported/helm_veil.png-375b9d7b6d28e1a39662d395dd201ba9.image"]
+
+[params]
+

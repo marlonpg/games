@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bi7hci3ptek5k"
+path="res://.godot/imported/armor_barrow.png-4628c37bfb532a4edc9016015363eae9.image"
+
+[deps]
+
+source_file="res://assets/hero/sickle/armor_barrow.png"
+dest_files=["res://.godot/imported/armor_barrow.png-4628c37bfb532a4edc9016015363eae9.image"]
+
+[params]
+

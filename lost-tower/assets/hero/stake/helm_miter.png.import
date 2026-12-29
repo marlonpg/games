@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://85hwt5w63ros"
+path="res://.godot/imported/helm_miter.png-bad403ed66eed6e6c3d6a75b51c41f9b.image"
+
+[deps]
+
+source_file="res://assets/hero/stake/helm_miter.png"
+dest_files=["res://.godot/imported/helm_miter.png-bad403ed66eed6e6c3d6a75b51c41f9b.image"]
+
+[params]
+

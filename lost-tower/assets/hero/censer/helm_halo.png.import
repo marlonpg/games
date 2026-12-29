@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://c28ttnmrlhgip"
+path="res://.godot/imported/helm_halo.png-e3f807e674c7196c3c01f20866c4636d.image"
+
+[deps]
+
+source_file="res://assets/hero/censer/helm_halo.png"
+dest_files=["res://.godot/imported/helm_halo.png-e3f807e674c7196c3c01f20866c4636d.image"]
+
+[params]
+

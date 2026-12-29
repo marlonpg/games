@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dt6fkuipxup38"
+path="res://.godot/imported/armor_surplice.png-23b66caac4237c91680c2e9e217153e1.image"
+
+[deps]
+
+source_file="res://assets/hero/headsman/armor_surplice.png"
+dest_files=["res://.godot/imported/armor_surplice.png-23b66caac4237c91680c2e9e217153e1.image"]
+
+[params]
+

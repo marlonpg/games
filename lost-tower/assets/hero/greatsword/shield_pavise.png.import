@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://b3ajvnvh3vgey"
+path="res://.godot/imported/shield_pavise.png-eaffd6f6ae2e27a924a777f3af87bb49.image"
+
+[deps]
+
+source_file="res://assets/hero/greatsword/shield_pavise.png"
+dest_files=["res://.godot/imported/shield_pavise.png-eaffd6f6ae2e27a924a777f3af87bb49.image"]
+
+[params]
+

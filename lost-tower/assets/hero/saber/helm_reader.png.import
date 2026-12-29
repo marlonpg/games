@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dsmi87gyu2042"
+path="res://.godot/imported/helm_reader.png-f13bd5f311d7136270671ce59c24ba23.image"
+
+[deps]
+
+source_file="res://assets/hero/saber/helm_reader.png"
+dest_files=["res://.godot/imported/helm_reader.png-f13bd5f311d7136270671ce59c24ba23.image"]
+
+[params]
+

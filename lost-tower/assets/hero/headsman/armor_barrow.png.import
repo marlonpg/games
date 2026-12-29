@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dcohx8v1r7pm4"
+path="res://.godot/imported/armor_barrow.png-d30e613b2114f28262bf1a4deee0bd0b.image"
+
+[deps]
+
+source_file="res://assets/hero/headsman/armor_barrow.png"
+dest_files=["res://.godot/imported/armor_barrow.png-d30e613b2114f28262bf1a4deee0bd0b.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://7u2xp8tpetp0"
+path="res://.godot/imported/gloves_cinder.png-0cc62f1566871b88f8a5d753e019860e.image"
+
+[deps]
+
+source_file="res://assets/hero/cross/gloves_cinder.png"
+dest_files=["res://.godot/imported/gloves_cinder.png-0cc62f1566871b88f8a5d753e019860e.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cp5815voqt6pi"
+path="res://.godot/imported/armor_vestment.png-1a33585950c1f66ba98a2c4ac709e258.image"
+
+[deps]
+
+source_file="res://assets/hero/spear/armor_vestment.png"
+dest_files=["res://.godot/imported/armor_vestment.png-1a33585950c1f66ba98a2c4ac709e258.image"]
+
+[params]
+

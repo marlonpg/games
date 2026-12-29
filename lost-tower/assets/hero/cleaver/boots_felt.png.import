@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://clg6cpql1cubw"
+path="res://.godot/imported/boots_felt.png-3ddb7d84aa87eeda29ce5a155a36d30f.image"
+
+[deps]
+
+source_file="res://assets/hero/cleaver/boots_felt.png"
+dest_files=["res://.godot/imported/boots_felt.png-3ddb7d84aa87eeda29ce5a155a36d30f.image"]
+
+[params]
+

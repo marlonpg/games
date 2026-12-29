@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://80ocyy8klujj"
+path="res://.godot/imported/gloves_mailed.png-d01b033b3b6cb291264c038cb822e7be.image"
+
+[deps]
+
+source_file="res://assets/hero/cleaver/gloves_mailed.png"
+dest_files=["res://.godot/imported/gloves_mailed.png-d01b033b3b6cb291264c038cb822e7be.image"]
+
+[params]
+

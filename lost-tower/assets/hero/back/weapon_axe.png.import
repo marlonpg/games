@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://ckdcqlkit2a5y"
+path="res://.godot/imported/weapon_axe.png-c528251ec6a371debf6f06f5d290221d.image"
+
+[deps]
+
+source_file="res://assets/hero/back/weapon_axe.png"
+dest_files=["res://.godot/imported/weapon_axe.png-c528251ec6a371debf6f06f5d290221d.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://ghq5m6sa40f"
+path="res://.godot/imported/shield_headstone.png-0cefa39c6d7634774fed19bf9ae68b3b.image"
+
+[deps]
+
+source_file="res://assets/hero/halberd/shield_headstone.png"
+dest_files=["res://.godot/imported/shield_headstone.png-0cefa39c6d7634774fed19bf9ae68b3b.image"]
+
+[params]
+

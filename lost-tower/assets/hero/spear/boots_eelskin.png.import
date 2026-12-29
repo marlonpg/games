@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://6jshqwmabmkb"
+path="res://.godot/imported/boots_eelskin.png-6fdafecbad3bc2e7b271f8560b929928.image"
+
+[deps]
+
+source_file="res://assets/hero/spear/boots_eelskin.png"
+dest_files=["res://.godot/imported/boots_eelskin.png-6fdafecbad3bc2e7b271f8560b929928.image"]
+
+[params]
+

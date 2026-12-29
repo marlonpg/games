@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://lpu3j0gv2dah"
+path="res://.godot/imported/armor_plate.png-01d04e6c098d5b9d564a0a27609bb9fc.image"
+
+[deps]
+
+source_file="res://assets/hero/shovel/armor_plate.png"
+dest_files=["res://.godot/imported/armor_plate.png-01d04e6c098d5b9d564a0a27609bb9fc.image"]
+
+[params]
+

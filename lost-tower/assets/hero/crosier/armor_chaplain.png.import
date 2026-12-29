@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://2yxy7iii0du4"
+path="res://.godot/imported/armor_chaplain.png-d37c9ac843b911318aa642bccad083b9.image"
+
+[deps]
+
+source_file="res://assets/hero/crosier/armor_chaplain.png"
+dest_files=["res://.godot/imported/armor_chaplain.png-d37c9ac843b911318aa642bccad083b9.image"]
+
+[params]
+

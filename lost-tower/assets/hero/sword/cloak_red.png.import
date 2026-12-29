@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bg5mdu1t3nua8"
+path="res://.godot/imported/cloak_red.png-fd30a3356ac64660e106a436ab1856af.image"
+
+[deps]
+
+source_file="res://assets/hero/sword/cloak_red.png"
+dest_files=["res://.godot/imported/cloak_red.png-fd30a3356ac64660e106a436ab1856af.image"]
+
+[params]
+

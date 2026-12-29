@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://b506l7c615vt4"
+path="res://.godot/imported/armor_tower.png-3c623e7b1cd8ee0e0cd64d7d457ad3d9.image"
+
+[deps]
+
+source_file="res://assets/hero/mace/armor_tower.png"
+dest_files=["res://.godot/imported/armor_tower.png-3c623e7b1cd8ee0e0cd64d7d457ad3d9.image"]
+
+[params]
+

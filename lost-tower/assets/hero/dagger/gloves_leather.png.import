@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bvowctwky4yxj"
+path="res://.godot/imported/gloves_leather.png-35b1de95538bc9c7e90c6b229812719b.image"
+
+[deps]
+
+source_file="res://assets/hero/dagger/gloves_leather.png"
+dest_files=["res://.godot/imported/gloves_leather.png-35b1de95538bc9c7e90c6b229812719b.image"]
+
+[params]
+

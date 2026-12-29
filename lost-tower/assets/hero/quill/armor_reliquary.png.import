@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://rlr8s0l0ssuw"
+path="res://.godot/imported/armor_reliquary.png-f3948865a4b693917c8538dbc6127a52.image"
+
+[deps]
+
+source_file="res://assets/hero/quill/armor_reliquary.png"
+dest_files=["res://.godot/imported/armor_reliquary.png-f3948865a4b693917c8538dbc6127a52.image"]
+
+[params]
+

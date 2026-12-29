@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://gdm7h2gkseui"
+path="res://.godot/imported/gloves_pierced.png-8ceee5483b1b21c231a3400010689d4d.image"
+
+[deps]
+
+source_file="res://assets/hero/beacon/gloves_pierced.png"
+dest_files=["res://.godot/imported/gloves_pierced.png-8ceee5483b1b21c231a3400010689d4d.image"]
+
+[params]
+

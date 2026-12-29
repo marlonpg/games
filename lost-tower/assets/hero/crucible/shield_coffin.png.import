@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://d1k7q80sii175"
+path="res://.godot/imported/shield_coffin.png-675cbf5140c6daa7304de6f32f9097f1.image"
+
+[deps]
+
+source_file="res://assets/hero/crucible/shield_coffin.png"
+dest_files=["res://.godot/imported/shield_coffin.png-675cbf5140c6daa7304de6f32f9097f1.image"]
+
+[params]
+

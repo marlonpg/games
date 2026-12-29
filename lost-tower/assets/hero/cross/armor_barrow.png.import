@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dcvgquxr3hvap"
+path="res://.godot/imported/armor_barrow.png-ad776985fec131fc2130f707340d997a.image"
+
+[deps]
+
+source_file="res://assets/hero/cross/armor_barrow.png"
+dest_files=["res://.godot/imported/armor_barrow.png-ad776985fec131fc2130f707340d997a.image"]
+
+[params]
+

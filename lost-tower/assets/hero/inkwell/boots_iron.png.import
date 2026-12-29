@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://s6quivn5o0js"
+path="res://.godot/imported/boots_iron.png-2f4e92b8d8a4da0a6f383be153128ae5.image"
+
+[deps]
+
+source_file="res://assets/hero/inkwell/boots_iron.png"
+dest_files=["res://.godot/imported/boots_iron.png-2f4e92b8d8a4da0a6f383be153128ae5.image"]
+
+[params]
+

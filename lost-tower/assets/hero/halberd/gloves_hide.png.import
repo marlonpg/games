@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://kres3lwi2arb"
+path="res://.godot/imported/gloves_hide.png-e7a7d04c2d53dd6267fee8ae32879f9b.image"
+
+[deps]
+
+source_file="res://assets/hero/halberd/gloves_hide.png"
+dest_files=["res://.godot/imported/gloves_hide.png-e7a7d04c2d53dd6267fee8ae32879f9b.image"]
+
+[params]
+

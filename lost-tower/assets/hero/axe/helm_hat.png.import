@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://mxpf0chki120"
+path="res://.godot/imported/helm_hat.png-1ccc5a5f7ae59cf8e7bac74121cb9e60.image"
+
+[deps]
+
+source_file="res://assets/hero/axe/helm_hat.png"
+dest_files=["res://.godot/imported/helm_hat.png-1ccc5a5f7ae59cf8e7bac74121cb9e60.image"]
+
+[params]
+

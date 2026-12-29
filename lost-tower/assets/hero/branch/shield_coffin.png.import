@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://btxfomrindje8"
+path="res://.godot/imported/shield_coffin.png-fe28bf7a437eff0c6e0f4dc571a34f3e.image"
+
+[deps]
+
+source_file="res://assets/hero/branch/shield_coffin.png"
+dest_files=["res://.godot/imported/shield_coffin.png-fe28bf7a437eff0c6e0f4dc571a34f3e.image"]
+
+[params]
+

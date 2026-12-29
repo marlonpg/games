@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://c35ugbi71crdw"
+path="res://.godot/imported/gloves_drowned.png-fa6227ec78d362813668a8b2a0160946.image"
+
+[deps]
+
+source_file="res://assets/hero/headsman/gloves_drowned.png"
+dest_files=["res://.godot/imported/gloves_drowned.png-fa6227ec78d362813668a8b2a0160946.image"]
+
+[params]
+

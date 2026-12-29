@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bk7og55dl7c8y"
+path="res://.godot/imported/shield_book.png-ddff3d160877a9605523d74e5f05eb57.image"
+
+[deps]
+
+source_file="res://assets/hero/greatsword/shield_book.png"
+dest_files=["res://.godot/imported/shield_book.png-ddff3d160877a9605523d74e5f05eb57.image"]
+
+[params]
+

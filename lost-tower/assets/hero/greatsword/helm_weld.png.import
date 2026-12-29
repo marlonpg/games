@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://brbd1wdu6gcra"
+path="res://.godot/imported/helm_weld.png-3adf7efdbe0567723d228d7be02e6cdc.image"
+
+[deps]
+
+source_file="res://assets/hero/greatsword/helm_weld.png"
+dest_files=["res://.godot/imported/helm_weld.png-3adf7efdbe0567723d228d7be02e6cdc.image"]
+
+[params]
+

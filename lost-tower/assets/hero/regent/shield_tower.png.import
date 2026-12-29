@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cbs0qmi0p344m"
+path="res://.godot/imported/shield_tower.png-b6bbe3a679fc0035c9a830bd7df926f6.image"
+
+[deps]
+
+source_file="res://assets/hero/regent/shield_tower.png"
+dest_files=["res://.godot/imported/shield_tower.png-b6bbe3a679fc0035c9a830bd7df926f6.image"]
+
+[params]
+

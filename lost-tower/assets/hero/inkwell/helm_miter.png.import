@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cgfucp78xdoag"
+path="res://.godot/imported/helm_miter.png-cbd12ee316c96932ff38e6bec8ebe601.image"
+
+[deps]
+
+source_file="res://assets/hero/inkwell/helm_miter.png"
+dest_files=["res://.godot/imported/helm_miter.png-cbd12ee316c96932ff38e6bec8ebe601.image"]
+
+[params]
+

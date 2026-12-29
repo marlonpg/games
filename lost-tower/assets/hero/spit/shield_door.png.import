@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cje5t2r1pya52"
+path="res://.godot/imported/shield_door.png-1d89703da1d0df4e283d1cfd7da44187.image"
+
+[deps]
+
+source_file="res://assets/hero/spit/shield_door.png"
+dest_files=["res://.godot/imported/shield_door.png-1d89703da1d0df4e283d1cfd7da44187.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://df8mjhcvo5o43"
+path="res://.godot/imported/cloak_silk.png-91a05acad76e2dd8ae1d7c1eff90f6d3.image"
+
+[deps]
+
+source_file="res://assets/hero/saber/cloak_silk.png"
+dest_files=["res://.godot/imported/cloak_silk.png-91a05acad76e2dd8ae1d7c1eff90f6d3.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://co20b58n8ros0"
+path="res://.godot/imported/cloak_silk.png-e92f57683631a52f6e32f72bf892342a.image"
+
+[deps]
+
+source_file="res://assets/hero/mace/cloak_silk.png"
+dest_files=["res://.godot/imported/cloak_silk.png-e92f57683631a52f6e32f72bf892342a.image"]
+
+[params]
+

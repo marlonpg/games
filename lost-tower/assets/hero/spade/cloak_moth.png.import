@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cnuhtcwjatej8"
+path="res://.godot/imported/cloak_moth.png-719bcabc5c4a2c9da0ec8f8d9dd45af1.image"
+
+[deps]
+
+source_file="res://assets/hero/spade/cloak_moth.png"
+dest_files=["res://.godot/imported/cloak_moth.png-719bcabc5c4a2c9da0ec8f8d9dd45af1.image"]
+
+[params]
+

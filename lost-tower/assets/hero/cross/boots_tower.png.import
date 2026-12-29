@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dxehp6vvcjiqw"
+path="res://.godot/imported/boots_tower.png-db547f10165d9a918fb2865afbccbbba.image"
+
+[deps]
+
+source_file="res://assets/hero/cross/boots_tower.png"
+dest_files=["res://.godot/imported/boots_tower.png-db547f10165d9a918fb2865afbccbbba.image"]
+
+[params]
+

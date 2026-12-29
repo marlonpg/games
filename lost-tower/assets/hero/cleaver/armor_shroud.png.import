@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dyrqqqt6hw5xi"
+path="res://.godot/imported/armor_shroud.png-e0ba85417b513e97d99b5c612164b902.image"
+
+[deps]
+
+source_file="res://assets/hero/cleaver/armor_shroud.png"
+dest_files=["res://.godot/imported/armor_shroud.png-e0ba85417b513e97d99b5c612164b902.image"]
+
+[params]
+

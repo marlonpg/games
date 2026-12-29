@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://do3m2u2cl8425"
+path="res://.godot/imported/armor_rags.png-64e24fe340519f4e9f518e0c3b929fd4.image"
+
+[deps]
+
+source_file="res://assets/hero/crosier/armor_rags.png"
+dest_files=["res://.godot/imported/armor_rags.png-64e24fe340519f4e9f518e0c3b929fd4.image"]
+
+[params]
+

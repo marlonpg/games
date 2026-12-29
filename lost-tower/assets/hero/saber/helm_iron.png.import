@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cyoqrnn510o1y"
+path="res://.godot/imported/helm_iron.png-f24812b7ae4443dc7e7fc136bc9fec3c.image"
+
+[deps]
+
+source_file="res://assets/hero/saber/helm_iron.png"
+dest_files=["res://.godot/imported/helm_iron.png-f24812b7ae4443dc7e7fc136bc9fec3c.image"]
+
+[params]
+

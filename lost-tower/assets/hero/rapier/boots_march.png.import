@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://b7ev6clhwwrtd"
+path="res://.godot/imported/boots_march.png-b333d05703e9c275f7d578002f749dbb.image"
+
+[deps]
+
+source_file="res://assets/hero/rapier/boots_march.png"
+dest_files=["res://.godot/imported/boots_march.png-b333d05703e9c275f7d578002f749dbb.image"]
+
+[params]
+

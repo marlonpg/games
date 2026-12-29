@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cdsf5isnfwvsj"
+path="res://.godot/imported/cloak_altar.png-cf961d26bfcbf579ad6cdb47cf7695cc.image"
+
+[deps]
+
+source_file="res://assets/hero/splitter/cloak_altar.png"
+dest_files=["res://.godot/imported/cloak_altar.png-cf961d26bfcbf579ad6cdb47cf7695cc.image"]
+
+[params]
+

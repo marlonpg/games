@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cvx3tl5mke0so"
+path="res://.godot/imported/armor_drowned.png-26f49e05996069ecb310409e597637d5.image"
+
+[deps]
+
+source_file="res://assets/hero/beacon/armor_drowned.png"
+dest_files=["res://.godot/imported/armor_drowned.png-26f49e05996069ecb310409e597637d5.image"]
+
+[params]
+

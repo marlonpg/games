@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://y3ijtgoud2lh"
+path="res://.godot/imported/gloves_iron.png-aa864252e1747f675c29c07172556309.image"
+
+[deps]
+
+source_file="res://assets/hero/greatsword/gloves_iron.png"
+dest_files=["res://.godot/imported/gloves_iron.png-aa864252e1747f675c29c07172556309.image"]
+
+[params]
+

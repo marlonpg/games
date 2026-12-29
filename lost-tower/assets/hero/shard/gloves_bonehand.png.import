@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://c5oyldhdd1wcv"
+path="res://.godot/imported/gloves_bonehand.png-bff5e2fc03018e460a029053198ef960.image"
+
+[deps]
+
+source_file="res://assets/hero/shard/gloves_bonehand.png"
+dest_files=["res://.godot/imported/gloves_bonehand.png-bff5e2fc03018e460a029053198ef960.image"]
+
+[params]
+

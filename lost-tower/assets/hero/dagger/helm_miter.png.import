@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bm2iuhvobfgp7"
+path="res://.godot/imported/helm_miter.png-cdf34f08043f92126252305f1fd5c3bf.image"
+
+[deps]
+
+source_file="res://assets/hero/dagger/helm_miter.png"
+dest_files=["res://.godot/imported/helm_miter.png-cdf34f08043f92126252305f1fd5c3bf.image"]
+
+[params]
+

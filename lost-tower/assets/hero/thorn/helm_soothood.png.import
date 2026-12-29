@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://b1dbo23amtbjd"
+path="res://.godot/imported/helm_soothood.png-f64cb14d4b96ae16e139a1754726efed.image"
+
+[deps]
+
+source_file="res://assets/hero/thorn/helm_soothood.png"
+dest_files=["res://.godot/imported/helm_soothood.png-f64cb14d4b96ae16e139a1754726efed.image"]
+
+[params]
+

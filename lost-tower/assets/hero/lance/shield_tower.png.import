@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cy1et7im73etn"
+path="res://.godot/imported/shield_tower.png-860ab22cdf12d501fd8530439b3ed949.image"
+
+[deps]
+
+source_file="res://assets/hero/lance/shield_tower.png"
+dest_files=["res://.godot/imported/shield_tower.png-860ab22cdf12d501fd8530439b3ed949.image"]
+
+[params]
+

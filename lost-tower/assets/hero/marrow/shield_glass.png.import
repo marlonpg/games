@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://camj4tx5p7d8v"
+path="res://.godot/imported/shield_glass.png-c568931ecd48e323e38bb4e25e203483.image"
+
+[deps]
+
+source_file="res://assets/hero/marrow/shield_glass.png"
+dest_files=["res://.godot/imported/shield_glass.png-c568931ecd48e323e38bb4e25e203483.image"]
+
+[params]
+

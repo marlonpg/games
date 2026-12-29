@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://3r8ah7wn40l1"
+path="res://.godot/imported/weapon.png-11f8c76f4876f5c4707c851dfd250423.image"
+
+[deps]
+
+source_file="res://assets/hero/furnace/weapon.png"
+dest_files=["res://.godot/imported/weapon.png-11f8c76f4876f5c4707c851dfd250423.image"]
+
+[params]
+

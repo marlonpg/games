@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://b6x1ifadc0whm"
+path="res://.godot/imported/gloves_tower.png-0806d45cec4a5ea400a2c6c66017a339.image"
+
+[deps]
+
+source_file="res://assets/hero/scythe/gloves_tower.png"
+dest_files=["res://.godot/imported/gloves_tower.png-0806d45cec4a5ea400a2c6c66017a339.image"]
+
+[params]
+

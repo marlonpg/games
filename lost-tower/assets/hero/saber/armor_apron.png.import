@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bp5uufbwu4pie"
+path="res://.godot/imported/armor_apron.png-68f6109cd81881736cb7308d9a899670.image"
+
+[deps]
+
+source_file="res://assets/hero/saber/armor_apron.png"
+dest_files=["res://.godot/imported/armor_apron.png-68f6109cd81881736cb7308d9a899670.image"]
+
+[params]
+

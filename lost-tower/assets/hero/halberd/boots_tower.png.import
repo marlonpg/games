@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bt0mp7n5ef6gy"
+path="res://.godot/imported/boots_tower.png-0bfda9a3345ff23481b671e797fbadc8.image"
+
+[deps]
+
+source_file="res://assets/hero/halberd/boots_tower.png"
+dest_files=["res://.godot/imported/boots_tower.png-0bfda9a3345ff23481b671e797fbadc8.image"]
+
+[params]
+

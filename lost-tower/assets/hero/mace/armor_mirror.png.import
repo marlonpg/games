@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://c5aj34mksgjud"
+path="res://.godot/imported/armor_mirror.png-e8e8cd811b17f32980b436bd9974d81b.image"
+
+[deps]
+
+source_file="res://assets/hero/mace/armor_mirror.png"
+dest_files=["res://.godot/imported/armor_mirror.png-e8e8cd811b17f32980b436bd9974d81b.image"]
+
+[params]
+

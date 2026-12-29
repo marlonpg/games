@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dqe4wdtt0kakg"
+path="res://.godot/imported/armor_reliquary.png-3de55f73e6168fa47ef88d5f168e1f8d.image"
+
+[deps]
+
+source_file="res://assets/hero/maul/armor_reliquary.png"
+dest_files=["res://.godot/imported/armor_reliquary.png-3de55f73e6168fa47ef88d5f168e1f8d.image"]
+
+[params]
+

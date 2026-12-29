@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://v068pflmuq0s"
+path="res://.godot/imported/cloak_moss.png-5f1cd986bbc9a03d392ae9c8b37ef16e.image"
+
+[deps]
+
+source_file="res://assets/hero/headsman/cloak_moss.png"
+dest_files=["res://.godot/imported/cloak_moss.png-5f1cd986bbc9a03d392ae9c8b37ef16e.image"]
+
+[params]
+

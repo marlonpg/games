@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cxuc4ft3ss1gw"
+path="res://.godot/imported/gloves_cinder.png-9492db15fc4efdc48c5aaac8e71179f5.image"
+
+[deps]
+
+source_file="res://assets/hero/maul/gloves_cinder.png"
+dest_files=["res://.godot/imported/gloves_cinder.png-9492db15fc4efdc48c5aaac8e71179f5.image"]
+
+[params]
+

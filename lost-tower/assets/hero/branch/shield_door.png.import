@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://vp2aasrxpugf"
+path="res://.godot/imported/shield_door.png-ad231c7d446744b9b2cf5cf47d586b97.image"
+
+[deps]
+
+source_file="res://assets/hero/branch/shield_door.png"
+dest_files=["res://.godot/imported/shield_door.png-ad231c7d446744b9b2cf5cf47d586b97.image"]
+
+[params]
+

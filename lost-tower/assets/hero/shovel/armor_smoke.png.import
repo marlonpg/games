@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cnfnqsj0phqai"
+path="res://.godot/imported/armor_smoke.png-6215fd7532c210b652abb76b825fc0a4.image"
+
+[deps]
+
+source_file="res://assets/hero/shovel/armor_smoke.png"
+dest_files=["res://.godot/imported/armor_smoke.png-6215fd7532c210b652abb76b825fc0a4.image"]
+
+[params]
+

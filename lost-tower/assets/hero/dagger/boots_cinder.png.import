@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cfdvfevhble6y"
+path="res://.godot/imported/boots_cinder.png-ebc01188e506b6efa8e9dce05746b0cc.image"
+
+[deps]
+
+source_file="res://assets/hero/dagger/boots_cinder.png"
+dest_files=["res://.godot/imported/boots_cinder.png-ebc01188e506b6efa8e9dce05746b0cc.image"]
+
+[params]
+

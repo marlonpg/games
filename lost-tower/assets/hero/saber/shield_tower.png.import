@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cchps4t3eoo5a"
+path="res://.godot/imported/shield_tower.png-f1dd7863f443daed91428784734296e3.image"
+
+[deps]
+
+source_file="res://assets/hero/saber/shield_tower.png"
+dest_files=["res://.godot/imported/shield_tower.png-f1dd7863f443daed91428784734296e3.image"]
+
+[params]
+

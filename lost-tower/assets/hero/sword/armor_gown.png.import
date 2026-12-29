@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://ctxvmcvp0y6su"
+path="res://.godot/imported/armor_gown.png-c105c861ffe18fb170c1ea66af1cc61b.image"
+
+[deps]
+
+source_file="res://assets/hero/sword/armor_gown.png"
+dest_files=["res://.godot/imported/armor_gown.png-c105c861ffe18fb170c1ea66af1cc61b.image"]
+
+[params]
+

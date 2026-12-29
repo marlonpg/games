@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dpa4l8suybwdk"
+path="res://.godot/imported/shield_buckler.png-bb03d31aa7a94ad9a2ccba9d11885e3f.image"
+
+[deps]
+
+source_file="res://assets/hero/regent/shield_buckler.png"
+dest_files=["res://.godot/imported/shield_buckler.png-bb03d31aa7a94ad9a2ccba9d11885e3f.image"]
+
+[params]
+

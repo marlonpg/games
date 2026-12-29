@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://2ay1fpnsdrwx"
+path="res://.godot/imported/armor_drowned.png-3a070a2db4a0d8867e933002c0e702c7.image"
+
+[deps]
+
+source_file="res://assets/hero/axe/armor_drowned.png"
+dest_files=["res://.godot/imported/armor_drowned.png-3a070a2db4a0d8867e933002c0e702c7.image"]
+
+[params]
+

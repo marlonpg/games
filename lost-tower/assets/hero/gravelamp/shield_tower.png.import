@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://qbhi3nawbl15"
+path="res://.godot/imported/shield_tower.png-8124f2654a545a5fdb64d13062c0a6bc.image"
+
+[deps]
+
+source_file="res://assets/hero/gravelamp/shield_tower.png"
+dest_files=["res://.godot/imported/shield_tower.png-8124f2654a545a5fdb64d13062c0a6bc.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://pbxh6kswjejm"
+path="res://.godot/imported/boots_pilgrim.png-7777f143b6bf8b1abef8bc17cf51b02a.image"
+
+[deps]
+
+source_file="res://assets/hero/crosier/boots_pilgrim.png"
+dest_files=["res://.godot/imported/boots_pilgrim.png-7777f143b6bf8b1abef8bc17cf51b02a.image"]
+
+[params]
+

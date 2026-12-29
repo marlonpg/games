@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://demji3i8htijv"
+path="res://.godot/imported/helm_diadem.png-a86a4f33f71cc08c0b4a1e8d6b92b510.image"
+
+[deps]
+
+source_file="res://assets/hero/axe/helm_diadem.png"
+dest_files=["res://.godot/imported/helm_diadem.png-a86a4f33f71cc08c0b4a1e8d6b92b510.image"]
+
+[params]
+

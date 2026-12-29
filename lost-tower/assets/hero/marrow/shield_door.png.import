@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://ckmjc0dek60h"
+path="res://.godot/imported/shield_door.png-bf5a3eda5155fc1dee2867aab1c322bd.image"
+
+[deps]
+
+source_file="res://assets/hero/marrow/shield_door.png"
+dest_files=["res://.godot/imported/shield_door.png-bf5a3eda5155fc1dee2867aab1c322bd.image"]
+
+[params]
+

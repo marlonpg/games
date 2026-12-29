@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bo6xkgxfa5b7y"
+path="res://.godot/imported/helm_digger.png-68a7db3bb04ba56af7ed9a84a343e3c9.image"
+
+[deps]
+
+source_file="res://assets/hero/beacon/helm_digger.png"
+dest_files=["res://.godot/imported/helm_digger.png-68a7db3bb04ba56af7ed9a84a343e3c9.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://d147upl4qaxj3"
+path="res://.godot/imported/weapon.png-34f0ac62691515a0293ab811a30c01ae.image"
+
+[deps]
+
+source_file="res://assets/hero/spit/weapon.png"
+dest_files=["res://.godot/imported/weapon.png-34f0ac62691515a0293ab811a30c01ae.image"]
+
+[params]
+

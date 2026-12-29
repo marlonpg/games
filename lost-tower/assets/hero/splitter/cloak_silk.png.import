@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://defp2rdoeup2q"
+path="res://.godot/imported/cloak_silk.png-c4a340130645cd6a06e67418afbfb19d.image"
+
+[deps]
+
+source_file="res://assets/hero/splitter/cloak_silk.png"
+dest_files=["res://.godot/imported/cloak_silk.png-c4a340130645cd6a06e67418afbfb19d.image"]
+
+[params]
+

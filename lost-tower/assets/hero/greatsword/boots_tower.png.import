@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://b4o63rhi7sk08"
+path="res://.godot/imported/boots_tower.png-f9ca5fe2e4dde915d6ef254b27acd81d.image"
+
+[deps]
+
+source_file="res://assets/hero/greatsword/boots_tower.png"
+dest_files=["res://.godot/imported/boots_tower.png-f9ca5fe2e4dde915d6ef254b27acd81d.image"]
+
+[params]
+

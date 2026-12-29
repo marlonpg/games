@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cg74b102s8ac3"
+path="res://.godot/imported/cloak_altar.png-cda7765dbbd3a19170c2305410f1f0b7.image"
+
+[deps]
+
+source_file="res://assets/hero/regent/cloak_altar.png"
+dest_files=["res://.godot/imported/cloak_altar.png-cda7765dbbd3a19170c2305410f1f0b7.image"]
+
+[params]
+

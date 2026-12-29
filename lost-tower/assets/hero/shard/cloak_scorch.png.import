@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dyaiicv6e1xvc"
+path="res://.godot/imported/cloak_scorch.png-7dd86aef2b0e9ca605761793ad920c0a.image"
+
+[deps]
+
+source_file="res://assets/hero/shard/cloak_scorch.png"
+dest_files=["res://.godot/imported/cloak_scorch.png-7dd86aef2b0e9ca605761793ad920c0a.image"]
+
+[params]
+

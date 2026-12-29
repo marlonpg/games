@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dtmm27blwrei8"
+path="res://.godot/imported/armor_robe.png-4bd6b2d0269ac8a7124fd78b200cdba6.image"
+
+[deps]
+
+source_file="res://assets/hero/furnace/armor_robe.png"
+dest_files=["res://.godot/imported/armor_robe.png-4bd6b2d0269ac8a7124fd78b200cdba6.image"]
+
+[params]
+

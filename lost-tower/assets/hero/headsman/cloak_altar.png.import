@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cetiypolmy0de"
+path="res://.godot/imported/cloak_altar.png-d7057c10770f6a1d2668cddc5e91f63c.image"
+
+[deps]
+
+source_file="res://assets/hero/headsman/cloak_altar.png"
+dest_files=["res://.godot/imported/cloak_altar.png-d7057c10770f6a1d2668cddc5e91f63c.image"]
+
+[params]
+

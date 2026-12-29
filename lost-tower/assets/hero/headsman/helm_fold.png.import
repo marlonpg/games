@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://c0db572ba48xn"
+path="res://.godot/imported/helm_fold.png-62d5dab8f9671d1b8b1c81ec3ec58e4a.image"
+
+[deps]
+
+source_file="res://assets/hero/headsman/helm_fold.png"
+dest_files=["res://.godot/imported/helm_fold.png-62d5dab8f9671d1b8b1c81ec3ec58e4a.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cphqy1g0mpnq1"
+path="res://.godot/imported/armor_leather.png-8b7865bccf48b02cca70a75798b99af8.image"
+
+[deps]
+
+source_file="res://assets/hero/regent/armor_leather.png"
+dest_files=["res://.godot/imported/armor_leather.png-8b7865bccf48b02cca70a75798b99af8.image"]
+
+[params]
+

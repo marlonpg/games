@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cat2uacl72c67"
+path="res://.godot/imported/gloves_mitts.png-17bd661a5f5f574aef20a3e8b0f04aa0.image"
+
+[deps]
+
+source_file="res://assets/hero/brand/gloves_mitts.png"
+dest_files=["res://.godot/imported/gloves_mitts.png-17bd661a5f5f574aef20a3e8b0f04aa0.image"]
+
+[params]
+

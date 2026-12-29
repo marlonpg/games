@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dbcg7fx1wjgyj"
+path="res://.godot/imported/shield_tower.png-30dad25203afd9898bde36ae3cf5aa38.image"
+
+[deps]
+
+source_file="res://assets/hero/hammer/shield_tower.png"
+dest_files=["res://.godot/imported/shield_tower.png-30dad25203afd9898bde36ae3cf5aa38.image"]
+
+[params]
+

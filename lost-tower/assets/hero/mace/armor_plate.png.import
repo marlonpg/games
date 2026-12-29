@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://osnbq27apmj8"
+path="res://.godot/imported/armor_plate.png-1b4a7d055f91b1612a82fec709b2ad62.image"
+
+[deps]
+
+source_file="res://assets/hero/mace/armor_plate.png"
+dest_files=["res://.godot/imported/armor_plate.png-1b4a7d055f91b1612a82fec709b2ad62.image"]
+
+[params]
+

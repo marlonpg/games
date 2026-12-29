@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bdk52sh1mw24l"
+path="res://.godot/imported/helm_beak.png-3220d2d01be43d59c8b9f537143ce16b.image"
+
+[deps]
+
+source_file="res://assets/hero/crucible/helm_beak.png"
+dest_files=["res://.godot/imported/helm_beak.png-3220d2d01be43d59c8b9f537143ce16b.image"]
+
+[params]
+

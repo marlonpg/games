@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dc3lipxuwesc"
+path="res://.godot/imported/gloves_mitts.png-5a6499df55a0b717ce40c2f4c95954ac.image"
+
+[deps]
+
+source_file="res://assets/hero/scythe/gloves_mitts.png"
+dest_files=["res://.godot/imported/gloves_mitts.png-5a6499df55a0b717ce40c2f4c95954ac.image"]
+
+[params]
+

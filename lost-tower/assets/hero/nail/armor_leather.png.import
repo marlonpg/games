@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bmco6j7vt3wc7"
+path="res://.godot/imported/armor_leather.png-ac21cfea07bb6615e5156f3a7b42c65a.image"
+
+[deps]
+
+source_file="res://assets/hero/nail/armor_leather.png"
+dest_files=["res://.godot/imported/armor_leather.png-ac21cfea07bb6615e5156f3a7b42c65a.image"]
+
+[params]
+

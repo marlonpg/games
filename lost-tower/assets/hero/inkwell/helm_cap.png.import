@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cfbjoqlcd4r6a"
+path="res://.godot/imported/helm_cap.png-b346f8765cb70624e522539dd8ce9514.image"
+
+[deps]
+
+source_file="res://assets/hero/inkwell/helm_cap.png"
+dest_files=["res://.godot/imported/helm_cap.png-b346f8765cb70624e522539dd8ce9514.image"]
+
+[params]
+

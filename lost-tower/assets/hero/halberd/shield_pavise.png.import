@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dnc57i4h0yqqh"
+path="res://.godot/imported/shield_pavise.png-32ea35dcf9c480ab9fba23861c746056.image"
+
+[deps]
+
+source_file="res://assets/hero/halberd/shield_pavise.png"
+dest_files=["res://.godot/imported/shield_pavise.png-32ea35dcf9c480ab9fba23861c746056.image"]
+
+[params]
+

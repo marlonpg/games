@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://q7b2uulncrjr"
+path="res://.godot/imported/cloak_red.png-d29de358c63fe865ef5d6f1f1318d9ba.image"
+
+[deps]
+
+source_file="res://assets/hero/candle/cloak_red.png"
+dest_files=["res://.godot/imported/cloak_red.png-d29de358c63fe865ef5d6f1f1318d9ba.image"]
+
+[params]
+

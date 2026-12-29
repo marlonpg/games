@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dlwjlt3peo58o"
+path="res://.godot/imported/helm_veil.png-02a3e7beeb5cc5a4e9c8334ca9eabc26.image"
+
+[deps]
+
+source_file="res://assets/hero/axe/helm_veil.png"
+dest_files=["res://.godot/imported/helm_veil.png-02a3e7beeb5cc5a4e9c8334ca9eabc26.image"]
+
+[params]
+

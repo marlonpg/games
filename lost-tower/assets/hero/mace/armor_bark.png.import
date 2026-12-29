@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://6h5h2fispaob"
+path="res://.godot/imported/armor_bark.png-fb0ed2411d5c6f58d5964903590190b9.image"
+
+[deps]
+
+source_file="res://assets/hero/mace/armor_bark.png"
+dest_files=["res://.godot/imported/armor_bark.png-fb0ed2411d5c6f58d5964903590190b9.image"]
+
+[params]
+

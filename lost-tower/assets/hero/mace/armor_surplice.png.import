@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://crxne6c06s7ja"
+path="res://.godot/imported/armor_surplice.png-1067517c73d0e1409e40c0272f847251.image"
+
+[deps]
+
+source_file="res://assets/hero/mace/armor_surplice.png"
+dest_files=["res://.godot/imported/armor_surplice.png-1067517c73d0e1409e40c0272f847251.image"]
+
+[params]
+

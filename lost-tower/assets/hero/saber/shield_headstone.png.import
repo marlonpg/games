@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://c1d6nv0ed4ept"
+path="res://.godot/imported/shield_headstone.png-258bd8857ae402b3ee081838f5432265.image"
+
+[deps]
+
+source_file="res://assets/hero/saber/shield_headstone.png"
+dest_files=["res://.godot/imported/shield_headstone.png-258bd8857ae402b3ee081838f5432265.image"]
+
+[params]
+

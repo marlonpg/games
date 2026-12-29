@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://begiaqetiw36r"
+path="res://.godot/imported/armor_rags.png-cf301da2e389871cc0e8536567f5bbfd.image"
+
+[deps]
+
+source_file="res://assets/hero/lance/armor_rags.png"
+dest_files=["res://.godot/imported/armor_rags.png-cf301da2e389871cc0e8536567f5bbfd.image"]
+
+[params]
+

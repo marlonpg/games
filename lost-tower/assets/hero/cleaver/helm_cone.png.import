@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://d1a5ek0s8me88"
+path="res://.godot/imported/helm_cone.png-26b3611bf3c94fef23678b7443957128.image"
+
+[deps]
+
+source_file="res://assets/hero/cleaver/helm_cone.png"
+dest_files=["res://.godot/imported/helm_cone.png-26b3611bf3c94fef23678b7443957128.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://rinvfmptemu4"
+path="res://.godot/imported/armor_sower.png-1afd05d509fe4c7fb2466a8b55d32af3.image"
+
+[deps]
+
+source_file="res://assets/hero/crucible/armor_sower.png"
+dest_files=["res://.godot/imported/armor_sower.png-1afd05d509fe4c7fb2466a8b55d32af3.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cwytyckil5qj5"
+path="res://.godot/imported/helm_digger.png-827c09be32bf1fd62e02589f489cebcb.image"
+
+[deps]
+
+source_file="res://assets/hero/stake/helm_digger.png"
+dest_files=["res://.godot/imported/helm_digger.png-827c09be32bf1fd62e02589f489cebcb.image"]
+
+[params]
+

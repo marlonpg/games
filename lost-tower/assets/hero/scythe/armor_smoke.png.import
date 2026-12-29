@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://vylw7c16trvd"
+path="res://.godot/imported/armor_smoke.png-d4f8e127371aba281f0a7961071c39d0.image"
+
+[deps]
+
+source_file="res://assets/hero/scythe/armor_smoke.png"
+dest_files=["res://.godot/imported/armor_smoke.png-d4f8e127371aba281f0a7961071c39d0.image"]
+
+[params]
+

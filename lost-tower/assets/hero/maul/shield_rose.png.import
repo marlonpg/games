@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bf0cudxf05utr"
+path="res://.godot/imported/shield_rose.png-d9a3accc42e370fc0b8d8fced93f76fe.image"
+
+[deps]
+
+source_file="res://assets/hero/maul/shield_rose.png"
+dest_files=["res://.godot/imported/shield_rose.png-d9a3accc42e370fc0b8d8fced93f76fe.image"]
+
+[params]
+

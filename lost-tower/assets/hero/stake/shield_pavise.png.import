@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://d0ktq48pb6ael"
+path="res://.godot/imported/shield_pavise.png-cb994acd943c297be9350dc5afb6174e.image"
+
+[deps]
+
+source_file="res://assets/hero/stake/shield_pavise.png"
+dest_files=["res://.godot/imported/shield_pavise.png-cb994acd943c297be9350dc5afb6174e.image"]
+
+[params]
+

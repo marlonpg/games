@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cft57dki1q2l3"
+path="res://.godot/imported/armor_smoke.png-60f555a0fdd13b94f766a5f4234258b9.image"
+
+[deps]
+
+source_file="res://assets/hero/quill/armor_smoke.png"
+dest_files=["res://.godot/imported/armor_smoke.png-60f555a0fdd13b94f766a5f4234258b9.image"]
+
+[params]
+

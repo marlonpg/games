@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bhf50vq5jp60o"
+path="res://.godot/imported/boots_felt.png-c1f92b1c5bfc281ee5a53d047ff12089.image"
+
+[deps]
+
+source_file="res://assets/hero/regent/boots_felt.png"
+dest_files=["res://.godot/imported/boots_felt.png-c1f92b1c5bfc281ee5a53d047ff12089.image"]
+
+[params]
+

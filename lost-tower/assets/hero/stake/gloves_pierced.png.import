@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://b1ihrtgoi4p85"
+path="res://.godot/imported/gloves_pierced.png-60b3d7367b1855d9bb07fa24a3e84e26.image"
+
+[deps]
+
+source_file="res://assets/hero/stake/gloves_pierced.png"
+dest_files=["res://.godot/imported/gloves_pierced.png-60b3d7367b1855d9bb07fa24a3e84e26.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://d2o6x3gy8vjvw"
+path="res://.godot/imported/boots_tower.png-644446bdfdcc174ca69dd02f8ad27b42.image"
+
+[deps]
+
+source_file="res://assets/hero/scythe/boots_tower.png"
+dest_files=["res://.godot/imported/boots_tower.png-644446bdfdcc174ca69dd02f8ad27b42.image"]
+
+[params]
+

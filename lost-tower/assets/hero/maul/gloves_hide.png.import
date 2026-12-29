@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cme6gxxefn7hf"
+path="res://.godot/imported/gloves_hide.png-2fa8085893d8bea38771a31bf0a036cd.image"
+
+[deps]
+
+source_file="res://assets/hero/maul/gloves_hide.png"
+dest_files=["res://.godot/imported/gloves_hide.png-2fa8085893d8bea38771a31bf0a036cd.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bpm61jwkl5tbs"
+path="res://.godot/imported/shield_round.png-72f03eaba42d6f23964054c4f6a8cbd9.image"
+
+[deps]
+
+source_file="res://assets/hero/hammer/shield_round.png"
+dest_files=["res://.godot/imported/shield_round.png-72f03eaba42d6f23964054c4f6a8cbd9.image"]
+
+[params]
+

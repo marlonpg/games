@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dfwn6y13x8xpa"
+path="res://.godot/imported/boots_pilgrim.png-6f48bd86f21895aa9d3bc20dc3605ca4.image"
+
+[deps]
+
+source_file="res://assets/hero/headsman/boots_pilgrim.png"
+dest_files=["res://.godot/imported/boots_pilgrim.png-6f48bd86f21895aa9d3bc20dc3605ca4.image"]
+
+[params]
+

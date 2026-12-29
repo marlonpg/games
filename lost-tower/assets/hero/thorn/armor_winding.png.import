@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://wo3272huluoa"
+path="res://.godot/imported/armor_winding.png-66a8571f6f768d978ac046a59fa28a1d.image"
+
+[deps]
+
+source_file="res://assets/hero/thorn/armor_winding.png"
+dest_files=["res://.godot/imported/armor_winding.png-66a8571f6f768d978ac046a59fa28a1d.image"]
+
+[params]
+

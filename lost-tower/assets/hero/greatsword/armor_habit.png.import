@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dcm6l4uexdica"
+path="res://.godot/imported/armor_habit.png-d32d1b76435e3b19c49920c00ea4947c.image"
+
+[deps]
+
+source_file="res://assets/hero/greatsword/armor_habit.png"
+dest_files=["res://.godot/imported/armor_habit.png-d32d1b76435e3b19c49920c00ea4947c.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://b0gecvemhjaqf"
+path="res://.godot/imported/armor_iron.png-f63d5e48b27680db75b461aa71cf1ab6.image"
+
+[deps]
+
+source_file="res://assets/hero/maul/armor_iron.png"
+dest_files=["res://.godot/imported/armor_iron.png-f63d5e48b27680db75b461aa71cf1ab6.image"]
+
+[params]
+

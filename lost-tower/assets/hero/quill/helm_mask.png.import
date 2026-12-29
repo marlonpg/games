@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://clyj2yv283l14"
+path="res://.godot/imported/helm_mask.png-fcc7b2c8f2ae06f1510ba0a8bb502d08.image"
+
+[deps]
+
+source_file="res://assets/hero/quill/helm_mask.png"
+dest_files=["res://.godot/imported/helm_mask.png-fcc7b2c8f2ae06f1510ba0a8bb502d08.image"]
+
+[params]
+

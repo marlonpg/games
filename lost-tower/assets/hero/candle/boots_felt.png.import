@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://coerhl5ke01yo"
+path="res://.godot/imported/boots_felt.png-255a1fadb84fc3c9fac7f66cd90b8705.image"
+
+[deps]
+
+source_file="res://assets/hero/candle/boots_felt.png"
+dest_files=["res://.godot/imported/boots_felt.png-255a1fadb84fc3c9fac7f66cd90b8705.image"]
+
+[params]
+

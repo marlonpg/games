@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://txgmuowg5q7x"
+path="res://.godot/imported/helm_cowl.png-5645847a11f6e3c0dd110a416f9a3baa.image"
+
+[deps]
+
+source_file="res://assets/hero/spade/helm_cowl.png"
+dest_files=["res://.godot/imported/helm_cowl.png-5645847a11f6e3c0dd110a416f9a3baa.image"]
+
+[params]
+

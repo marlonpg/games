@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dpnw1yrobysp3"
+path="res://.godot/imported/boots_pilgrim.png-248c211e8f1635ab6335e416a53327cf.image"
+
+[deps]
+
+source_file="res://assets/hero/gravelamp/boots_pilgrim.png"
+dest_files=["res://.godot/imported/boots_pilgrim.png-248c211e8f1635ab6335e416a53327cf.image"]
+
+[params]
+

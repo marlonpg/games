@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://d2lrqph4vpds5"
+path="res://.godot/imported/armor_robe.png-3f5d54081024282b1d80a2fb42d3cfd8.image"
+
+[deps]
+
+source_file="res://assets/hero/thorn/armor_robe.png"
+dest_files=["res://.godot/imported/armor_robe.png-3f5d54081024282b1d80a2fb42d3cfd8.image"]
+
+[params]
+

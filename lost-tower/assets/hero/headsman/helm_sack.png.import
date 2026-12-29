@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://e0umvxlp1vsx"
+path="res://.godot/imported/helm_sack.png-4821bb42eb26b66af60060fecf15c17e.image"
+
+[deps]
+
+source_file="res://assets/hero/headsman/helm_sack.png"
+dest_files=["res://.godot/imported/helm_sack.png-4821bb42eb26b66af60060fecf15c17e.image"]
+
+[params]
+

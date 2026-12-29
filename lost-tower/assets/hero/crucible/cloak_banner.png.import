@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cx8p84hdxhmrb"
+path="res://.godot/imported/cloak_banner.png-c658ae57b090b7ca9294303777a0fda7.image"
+
+[deps]
+
+source_file="res://assets/hero/crucible/cloak_banner.png"
+dest_files=["res://.godot/imported/cloak_banner.png-c658ae57b090b7ca9294303777a0fda7.image"]
+
+[params]
+

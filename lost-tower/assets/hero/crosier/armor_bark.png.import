@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://d1xak56e4g631"
+path="res://.godot/imported/armor_bark.png-cab06a5a3d94a7b4c20470e41d0e2f42.image"
+
+[deps]
+
+source_file="res://assets/hero/crosier/armor_bark.png"
+dest_files=["res://.godot/imported/armor_bark.png-cab06a5a3d94a7b4c20470e41d0e2f42.image"]
+
+[params]
+

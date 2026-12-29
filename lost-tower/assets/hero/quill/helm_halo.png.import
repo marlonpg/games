@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cb6q4dt4a47nc"
+path="res://.godot/imported/helm_halo.png-c9fcdc6cd0c120b6da546c26cb5d8efc.image"
+
+[deps]
+
+source_file="res://assets/hero/quill/helm_halo.png"
+dest_files=["res://.godot/imported/helm_halo.png-c9fcdc6cd0c120b6da546c26cb5d8efc.image"]
+
+[params]
+

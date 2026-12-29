@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bi80768idcln8"
+path="res://.godot/imported/shield_rose.png-26a109fb40cc345959ca91729649f663.image"
+
+[deps]
+
+source_file="res://assets/hero/stake/shield_rose.png"
+dest_files=["res://.godot/imported/shield_rose.png-26a109fb40cc345959ca91729649f663.image"]
+
+[params]
+

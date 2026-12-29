@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://q505wv0nngfq"
+path="res://.godot/imported/helm_hood.png-b71bb9c528749432a8501fdc73c703a5.image"
+
+[deps]
+
+source_file="res://assets/hero/nail/helm_hood.png"
+dest_files=["res://.godot/imported/helm_hood.png-b71bb9c528749432a8501fdc73c703a5.image"]
+
+[params]
+

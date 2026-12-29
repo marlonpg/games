@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bvrk22qgvpyie"
+path="res://.godot/imported/armor_cinder.png-b3075b458153051551bf8c512cb7dbd8.image"
+
+[deps]
+
+source_file="res://assets/hero/headsman/armor_cinder.png"
+dest_files=["res://.godot/imported/armor_cinder.png-b3075b458153051551bf8c512cb7dbd8.image"]
+
+[params]
+

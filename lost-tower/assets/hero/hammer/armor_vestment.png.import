@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dl8vgpfw00y6w"
+path="res://.godot/imported/armor_vestment.png-70dfa28511e69768f64641183385af0e.image"
+
+[deps]
+
+source_file="res://assets/hero/hammer/armor_vestment.png"
+dest_files=["res://.godot/imported/armor_vestment.png-70dfa28511e69768f64641183385af0e.image"]
+
+[params]
+

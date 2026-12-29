@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bvi21bfhrurbk"
+path="res://.godot/imported/helm_veil.png-458d1b2d923b929196f1b85344d201a2.image"
+
+[deps]
+
+source_file="res://assets/hero/sickle/helm_veil.png"
+dest_files=["res://.godot/imported/helm_veil.png-458d1b2d923b929196f1b85344d201a2.image"]
+
+[params]
+

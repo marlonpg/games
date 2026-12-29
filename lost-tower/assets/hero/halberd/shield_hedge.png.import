@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bf281vvtrserb"
+path="res://.godot/imported/shield_hedge.png-592df95ea7af96a17b0de0c727910c49.image"
+
+[deps]
+
+source_file="res://assets/hero/halberd/shield_hedge.png"
+dest_files=["res://.godot/imported/shield_hedge.png-592df95ea7af96a17b0de0c727910c49.image"]
+
+[params]
+

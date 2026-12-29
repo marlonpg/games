@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://8p108xndfysm"
+path="res://.godot/imported/shield_coffin.png-d931e671707b8086b3d0aeb1d6bfb93b.image"
+
+[deps]
+
+source_file="res://assets/hero/regent/shield_coffin.png"
+dest_files=["res://.godot/imported/shield_coffin.png-d931e671707b8086b3d0aeb1d6bfb93b.image"]
+
+[params]
+

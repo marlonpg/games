@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://o2fr6ake8qd3"
+path="res://.godot/imported/shield_glass.png-d1d41141b54025398ca84e8058819aec.image"
+
+[deps]
+
+source_file="res://assets/hero/spit/shield_glass.png"
+dest_files=["res://.godot/imported/shield_glass.png-d1d41141b54025398ca84e8058819aec.image"]
+
+[params]
+

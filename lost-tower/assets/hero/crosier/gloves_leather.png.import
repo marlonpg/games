@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://f1ibpov2u5em"
+path="res://.godot/imported/gloves_leather.png-f7f93937a12cdc749cd84781bd98f6bb.image"
+
+[deps]
+
+source_file="res://assets/hero/crosier/gloves_leather.png"
+dest_files=["res://.godot/imported/gloves_leather.png-f7f93937a12cdc749cd84781bd98f6bb.image"]
+
+[params]
+

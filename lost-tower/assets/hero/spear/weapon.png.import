@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://oxsvwh42umqp"
+path="res://.godot/imported/weapon.png-345c4ea345a2ba0b696becbb56956035.image"
+
+[deps]
+
+source_file="res://assets/hero/spear/weapon.png"
+dest_files=["res://.godot/imported/weapon.png-345c4ea345a2ba0b696becbb56956035.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://d21v4la23wu6v"
+path="res://.godot/imported/weapon_sickle.png-ee0cb95e4a6f9427cd315b524a8c3a02.image"
+
+[deps]
+
+source_file="res://assets/hero/back/weapon_sickle.png"
+dest_files=["res://.godot/imported/weapon_sickle.png-ee0cb95e4a6f9427cd315b524a8c3a02.image"]
+
+[params]
+

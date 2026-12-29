@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://d2sn0wg4k3apq"
+path="res://.godot/imported/shield_pot.png-bb30ddceb416d47f4a7de97a9e60c19c.image"
+
+[deps]
+
+source_file="res://assets/hero/hammer/shield_pot.png"
+dest_files=["res://.godot/imported/shield_pot.png-bb30ddceb416d47f4a7de97a9e60c19c.image"]
+
+[params]
+

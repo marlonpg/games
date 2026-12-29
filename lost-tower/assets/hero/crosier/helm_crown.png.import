@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://btwp7f3yfp57a"
+path="res://.godot/imported/helm_crown.png-a5fb5f158d5f5d23459ea97d2b9436d3.image"
+
+[deps]
+
+source_file="res://assets/hero/crosier/helm_crown.png"
+dest_files=["res://.godot/imported/helm_crown.png-a5fb5f158d5f5d23459ea97d2b9436d3.image"]
+
+[params]
+

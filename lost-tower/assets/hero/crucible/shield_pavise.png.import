@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://crvdi0kjtaidu"
+path="res://.godot/imported/shield_pavise.png-2560b8194ce86c3e1b44ff9a581300d9.image"
+
+[deps]
+
+source_file="res://assets/hero/crucible/shield_pavise.png"
+dest_files=["res://.godot/imported/shield_pavise.png-2560b8194ce86c3e1b44ff9a581300d9.image"]
+
+[params]
+

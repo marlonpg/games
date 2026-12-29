@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://j5pnmubrmhac"
+path="res://.godot/imported/armor_vellum.png-41cae92f707b572e91d432aaa2831bef.image"
+
+[deps]
+
+source_file="res://assets/hero/lance/armor_vellum.png"
+dest_files=["res://.godot/imported/armor_vellum.png-41cae92f707b572e91d432aaa2831bef.image"]
+
+[params]
+

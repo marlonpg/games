@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cofk7ckow0bko"
+path="res://.godot/imported/boots_march.png-e77eb22a16a2c89d085ecb91c1f49fad.image"
+
+[deps]
+
+source_file="res://assets/hero/dagger/boots_march.png"
+dest_files=["res://.godot/imported/boots_march.png-e77eb22a16a2c89d085ecb91c1f49fad.image"]
+
+[params]
+

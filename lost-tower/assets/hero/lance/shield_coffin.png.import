@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://8es8dclidjcw"
+path="res://.godot/imported/shield_coffin.png-768923dbababf2072aed3bea290de4c6.image"
+
+[deps]
+
+source_file="res://assets/hero/lance/shield_coffin.png"
+dest_files=["res://.godot/imported/shield_coffin.png-768923dbababf2072aed3bea290de4c6.image"]
+
+[params]
+

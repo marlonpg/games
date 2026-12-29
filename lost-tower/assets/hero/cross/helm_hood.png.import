@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://fkeyj1suncc8"
+path="res://.godot/imported/helm_hood.png-9e4c6295e53f6c73d36b7b88b144f45b.image"
+
+[deps]
+
+source_file="res://assets/hero/cross/helm_hood.png"
+dest_files=["res://.godot/imported/helm_hood.png-9e4c6295e53f6c73d36b7b88b144f45b.image"]
+
+[params]
+

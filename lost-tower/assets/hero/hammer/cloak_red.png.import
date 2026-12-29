@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bdm7tilboq42j"
+path="res://.godot/imported/cloak_red.png-afb7b1d02b29c8d1e6330009a333e9eb.image"
+
+[deps]
+
+source_file="res://assets/hero/hammer/cloak_red.png"
+dest_files=["res://.godot/imported/cloak_red.png-afb7b1d02b29c8d1e6330009a333e9eb.image"]
+
+[params]
+

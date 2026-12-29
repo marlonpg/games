@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cqig4qlfj3vs2"
+path="res://.godot/imported/armor_drowned.png-7a31e0d08a256f7419f12ac7f9066727.image"
+
+[deps]
+
+source_file="res://assets/hero/splitter/armor_drowned.png"
+dest_files=["res://.godot/imported/armor_drowned.png-7a31e0d08a256f7419f12ac7f9066727.image"]
+
+[params]
+

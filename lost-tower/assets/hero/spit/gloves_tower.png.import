@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://mj27ki4xt8we"
+path="res://.godot/imported/gloves_tower.png-b06788fc2b9bfb561cface738045a41e.image"
+
+[deps]
+
+source_file="res://assets/hero/spit/gloves_tower.png"
+dest_files=["res://.godot/imported/gloves_tower.png-b06788fc2b9bfb561cface738045a41e.image"]
+
+[params]
+

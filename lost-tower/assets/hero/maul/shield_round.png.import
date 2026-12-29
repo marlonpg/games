@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://c8r2tu53hvxiy"
+path="res://.godot/imported/shield_round.png-06e81544c13bf4b2ae20c619b3caaa9b.image"
+
+[deps]
+
+source_file="res://assets/hero/maul/shield_round.png"
+dest_files=["res://.godot/imported/shield_round.png-06e81544c13bf4b2ae20c619b3caaa9b.image"]
+
+[params]
+

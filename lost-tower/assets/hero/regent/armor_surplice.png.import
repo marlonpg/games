@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bx3uii1281rmq"
+path="res://.godot/imported/armor_surplice.png-5c9c14d5a0a78c93cb2eaea3af9fbd6f.image"
+
+[deps]
+
+source_file="res://assets/hero/regent/armor_surplice.png"
+dest_files=["res://.godot/imported/armor_surplice.png-5c9c14d5a0a78c93cb2eaea3af9fbd6f.image"]
+
+[params]
+

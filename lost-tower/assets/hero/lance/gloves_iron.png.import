@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://buclo5w1td6ri"
+path="res://.godot/imported/gloves_iron.png-ebacd5d179497abc11b2993d07887f00.image"
+
+[deps]
+
+source_file="res://assets/hero/lance/gloves_iron.png"
+dest_files=["res://.godot/imported/gloves_iron.png-ebacd5d179497abc11b2993d07887f00.image"]
+
+[params]
+

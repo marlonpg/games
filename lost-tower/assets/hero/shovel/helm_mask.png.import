@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dv5kd38vs5yf7"
+path="res://.godot/imported/helm_mask.png-b5a10332b86477f890dc542d632c59d0.image"
+
+[deps]
+
+source_file="res://assets/hero/shovel/helm_mask.png"
+dest_files=["res://.godot/imported/helm_mask.png-b5a10332b86477f890dc542d632c59d0.image"]
+
+[params]
+

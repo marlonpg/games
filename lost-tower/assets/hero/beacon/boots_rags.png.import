@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://becifrhqrpcdj"
+path="res://.godot/imported/boots_rags.png-23a96e6523ac6a3355b2b141b3c210b9.image"
+
+[deps]
+
+source_file="res://assets/hero/beacon/boots_rags.png"
+dest_files=["res://.godot/imported/boots_rags.png-23a96e6523ac6a3355b2b141b3c210b9.image"]
+
+[params]
+

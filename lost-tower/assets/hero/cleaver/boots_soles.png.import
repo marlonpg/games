@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://gcc3bqsspfa0"
+path="res://.godot/imported/boots_soles.png-b2647958abe5b6ac0530ac49116174ba.image"
+
+[deps]
+
+source_file="res://assets/hero/cleaver/boots_soles.png"
+dest_files=["res://.godot/imported/boots_soles.png-b2647958abe5b6ac0530ac49116174ba.image"]
+
+[params]
+

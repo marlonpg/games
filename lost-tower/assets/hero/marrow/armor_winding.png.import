@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bugnris6v1366"
+path="res://.godot/imported/armor_winding.png-05c3f7f9b6c5b14938e71dd079180ec0.image"
+
+[deps]
+
+source_file="res://assets/hero/marrow/armor_winding.png"
+dest_files=["res://.godot/imported/armor_winding.png-05c3f7f9b6c5b14938e71dd079180ec0.image"]
+
+[params]
+

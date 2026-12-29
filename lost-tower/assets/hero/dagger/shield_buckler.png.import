@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://je4klb8vhujk"
+path="res://.godot/imported/shield_buckler.png-6808aa3d3dbd139538478775176b207f.image"
+
+[deps]
+
+source_file="res://assets/hero/dagger/shield_buckler.png"
+dest_files=["res://.godot/imported/shield_buckler.png-6808aa3d3dbd139538478775176b207f.image"]
+
+[params]
+

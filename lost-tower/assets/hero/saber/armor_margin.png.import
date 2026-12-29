@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cgpt4xnn2f52n"
+path="res://.godot/imported/armor_margin.png-7e62f2121e78886a6396fc99836f774f.image"
+
+[deps]
+
+source_file="res://assets/hero/saber/armor_margin.png"
+dest_files=["res://.godot/imported/armor_margin.png-7e62f2121e78886a6396fc99836f774f.image"]
+
+[params]
+

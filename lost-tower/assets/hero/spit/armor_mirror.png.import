@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://842acb2gbu7p"
+path="res://.godot/imported/armor_mirror.png-ddcf3335ab39e0c4d08aa843de0d4b6c.image"
+
+[deps]
+
+source_file="res://assets/hero/spit/armor_mirror.png"
+dest_files=["res://.godot/imported/armor_mirror.png-ddcf3335ab39e0c4d08aa843de0d4b6c.image"]
+
+[params]
+

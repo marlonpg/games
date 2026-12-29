@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bdttj0ra3hlto"
+path="res://.godot/imported/armor_vestment.png-706100d89d95d6326b75ac3876d8bf6a.image"
+
+[deps]
+
+source_file="res://assets/hero/saber/armor_vestment.png"
+dest_files=["res://.godot/imported/armor_vestment.png-706100d89d95d6326b75ac3876d8bf6a.image"]
+
+[params]
+

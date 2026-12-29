@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://c4t0jev3fq1vw"
+path="res://.godot/imported/shield_rose.png-e0557090a6c96b7b73db52bc79980ac0.image"
+
+[deps]
+
+source_file="res://assets/hero/spear/shield_rose.png"
+dest_files=["res://.godot/imported/shield_rose.png-e0557090a6c96b7b73db52bc79980ac0.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dd7lh2ydb6kvi"
+path="res://.godot/imported/shield_door.png-5a39eeab6a4a1f3844efbb0a9ff6d7b3.image"
+
+[deps]
+
+source_file="res://assets/hero/maul/shield_door.png"
+dest_files=["res://.godot/imported/shield_door.png-5a39eeab6a4a1f3844efbb0a9ff6d7b3.image"]
+
+[params]
+

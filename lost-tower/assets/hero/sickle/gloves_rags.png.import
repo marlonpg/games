@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://3fl0no3oiy7l"
+path="res://.godot/imported/gloves_rags.png-80d8c67290f9e5bd051f6a0ca733caca.image"
+
+[deps]
+
+source_file="res://assets/hero/sickle/gloves_rags.png"
+dest_files=["res://.godot/imported/gloves_rags.png-80d8c67290f9e5bd051f6a0ca733caca.image"]
+
+[params]
+

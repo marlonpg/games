@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://n3xg4p2yy6od"
+path="res://.godot/imported/shield_glass.png-283a1777ea1e816ed0c3a5b02ef9dc30.image"
+
+[deps]
+
+source_file="res://assets/hero/greatsword/shield_glass.png"
+dest_files=["res://.godot/imported/shield_glass.png-283a1777ea1e816ed0c3a5b02ef9dc30.image"]
+
+[params]
+

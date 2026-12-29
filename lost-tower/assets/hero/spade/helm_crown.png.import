@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cewftwey8lfhw"
+path="res://.godot/imported/helm_crown.png-9fd878011e15db54f081f741a3af45a2.image"
+
+[deps]
+
+source_file="res://assets/hero/spade/helm_crown.png"
+dest_files=["res://.godot/imported/helm_crown.png-9fd878011e15db54f081f741a3af45a2.image"]
+
+[params]
+

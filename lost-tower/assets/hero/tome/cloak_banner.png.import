@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://ca8av1hri6iyl"
+path="res://.godot/imported/cloak_banner.png-8fd02d73f19c286d0fbc78e3990e35c0.image"
+
+[deps]
+
+source_file="res://assets/hero/tome/cloak_banner.png"
+dest_files=["res://.godot/imported/cloak_banner.png-8fd02d73f19c286d0fbc78e3990e35c0.image"]
+
+[params]
+

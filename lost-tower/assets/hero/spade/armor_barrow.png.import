@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://kbmu70stlpq7"
+path="res://.godot/imported/armor_barrow.png-f4a7799ce898bc9a9e90e24d864f7e79.image"
+
+[deps]
+
+source_file="res://assets/hero/spade/armor_barrow.png"
+dest_files=["res://.godot/imported/armor_barrow.png-f4a7799ce898bc9a9e90e24d864f7e79.image"]
+
+[params]
+

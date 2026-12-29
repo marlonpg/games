@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://c50vs1e5fwkoq"
+path="res://.godot/imported/shield_round.png-362e38e80f4cb832eac4e88c32071b1b.image"
+
+[deps]
+
+source_file="res://assets/hero/candle/shield_round.png"
+dest_files=["res://.godot/imported/shield_round.png-362e38e80f4cb832eac4e88c32071b1b.image"]
+
+[params]
+

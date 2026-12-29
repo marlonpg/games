@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://d1gmtcgtjbppb"
+path="res://.godot/imported/boots_root.png-7bb8e8d6d4145b95b3106d5468a73b64.image"
+
+[deps]
+
+source_file="res://assets/hero/lance/boots_root.png"
+dest_files=["res://.godot/imported/boots_root.png-7bb8e8d6d4145b95b3106d5468a73b64.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dcr4plwmfkkxp"
+path="res://.godot/imported/helm_halo.png-a21f9bd8f89efb8cb3721fe335b081f3.image"
+
+[deps]
+
+source_file="res://assets/hero/crucible/helm_halo.png"
+dest_files=["res://.godot/imported/helm_halo.png-a21f9bd8f89efb8cb3721fe335b081f3.image"]
+
+[params]
+

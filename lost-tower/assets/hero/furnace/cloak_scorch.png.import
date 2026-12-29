@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://yco0r0sput01"
+path="res://.godot/imported/cloak_scorch.png-4352efe56285cfb863d5bb331bab037c.image"
+
+[deps]
+
+source_file="res://assets/hero/furnace/cloak_scorch.png"
+dest_files=["res://.godot/imported/cloak_scorch.png-4352efe56285cfb863d5bb331bab037c.image"]
+
+[params]
+

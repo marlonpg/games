@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://40d8abdex3w4"
+path="res://.godot/imported/armor_winding.png-a4eff670d8e509d189493ad4a4541a31.image"
+
+[deps]
+
+source_file="res://assets/hero/beacon/armor_winding.png"
+dest_files=["res://.godot/imported/armor_winding.png-a4eff670d8e509d189493ad4a4541a31.image"]
+
+[params]
+

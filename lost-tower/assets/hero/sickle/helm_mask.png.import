@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bykab64m4hb0d"
+path="res://.godot/imported/helm_mask.png-622005911b696064d0a8d8b8830d55b0.image"
+
+[deps]
+
+source_file="res://assets/hero/sickle/helm_mask.png"
+dest_files=["res://.godot/imported/helm_mask.png-622005911b696064d0a8d8b8830d55b0.image"]
+
+[params]
+

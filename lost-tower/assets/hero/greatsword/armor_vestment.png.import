@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://buoqc63342jws"
+path="res://.godot/imported/armor_vestment.png-34983eb9de66b3c59503b366b920d5cc.image"
+
+[deps]
+
+source_file="res://assets/hero/greatsword/armor_vestment.png"
+dest_files=["res://.godot/imported/armor_vestment.png-34983eb9de66b3c59503b366b920d5cc.image"]
+
+[params]
+

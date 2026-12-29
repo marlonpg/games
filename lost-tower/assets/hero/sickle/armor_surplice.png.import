@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dg4kb5w2xbw6u"
+path="res://.godot/imported/armor_surplice.png-c2804f859cf58d69433e38a8f00c5581.image"
+
+[deps]
+
+source_file="res://assets/hero/sickle/armor_surplice.png"
+dest_files=["res://.godot/imported/armor_surplice.png-c2804f859cf58d69433e38a8f00c5581.image"]
+
+[params]
+

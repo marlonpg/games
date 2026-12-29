@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dwebtnvy3pn2q"
+path="res://.godot/imported/helm_knight.png-33d1eb4af288324bcdde110cde2413ab.image"
+
+[deps]
+
+source_file="res://assets/hero/tome/helm_knight.png"
+dest_files=["res://.godot/imported/helm_knight.png-33d1eb4af288324bcdde110cde2413ab.image"]
+
+[params]
+

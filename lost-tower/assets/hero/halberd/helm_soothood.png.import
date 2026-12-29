@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bg2qrw3ki1ika"
+path="res://.godot/imported/helm_soothood.png-4a4c13ee404513f854d7a3b5d9586d38.image"
+
+[deps]
+
+source_file="res://assets/hero/halberd/helm_soothood.png"
+dest_files=["res://.godot/imported/helm_soothood.png-4a4c13ee404513f854d7a3b5d9586d38.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bjki8rrdqbddg"
+path="res://.godot/imported/gloves_rags.png-bd215aebc72e36e0404b52690d1b5f2c.image"
+
+[deps]
+
+source_file="res://assets/hero/halberd/gloves_rags.png"
+dest_files=["res://.godot/imported/gloves_rags.png-bd215aebc72e36e0404b52690d1b5f2c.image"]
+
+[params]
+

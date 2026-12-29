@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://b0il053nxbdgq"
+path="res://.godot/imported/armor_vestment.png-cc1358e5574cd7afe0d390c7bcedab3f.image"
+
+[deps]
+
+source_file="res://assets/hero/furnace/armor_vestment.png"
+dest_files=["res://.godot/imported/armor_vestment.png-cc1358e5574cd7afe0d390c7bcedab3f.image"]
+
+[params]
+

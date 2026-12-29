@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bmirwi8duw2jg"
+path="res://.godot/imported/cloak_altar.png-085c11b14b61a27e8bc597e95570a1e8.image"
+
+[deps]
+
+source_file="res://assets/hero/shard/cloak_altar.png"
+dest_files=["res://.godot/imported/cloak_altar.png-085c11b14b61a27e8bc597e95570a1e8.image"]
+
+[params]
+

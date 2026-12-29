@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://c6lch2fqov583"
+path="res://.godot/imported/shield_pot.png-e26f7e9ceee198113d29b4d66dab3f56.image"
+
+[deps]
+
+source_file="res://assets/hero/maul/shield_pot.png"
+dest_files=["res://.godot/imported/shield_pot.png-e26f7e9ceee198113d29b4d66dab3f56.image"]
+
+[params]
+

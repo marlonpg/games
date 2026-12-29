@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://basohqdskibqp"
+path="res://.godot/imported/cloak_scorch.png-4372dbf7fee95f44dd5d9d4dc3bb17c2.image"
+
+[deps]
+
+source_file="res://assets/hero/headsman/cloak_scorch.png"
+dest_files=["res://.godot/imported/cloak_scorch.png-4372dbf7fee95f44dd5d9d4dc3bb17c2.image"]
+
+[params]
+

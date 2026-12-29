@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://vun1ibndhue4"
+path="res://.godot/imported/shield_round.png-b51b732219a3b63d8ad6e551ae5cf3b7.image"
+
+[deps]
+
+source_file="res://assets/hero/saber/shield_round.png"
+dest_files=["res://.godot/imported/shield_round.png-b51b732219a3b63d8ad6e551ae5cf3b7.image"]
+
+[params]
+

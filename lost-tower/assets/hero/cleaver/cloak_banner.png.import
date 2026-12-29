@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dykv3q5gfclsm"
+path="res://.godot/imported/cloak_banner.png-e8b206ed872ab6bd1ef772b8d6cdb9c8.image"
+
+[deps]
+
+source_file="res://assets/hero/cleaver/cloak_banner.png"
+dest_files=["res://.godot/imported/cloak_banner.png-e8b206ed872ab6bd1ef772b8d6cdb9c8.image"]
+
+[params]
+

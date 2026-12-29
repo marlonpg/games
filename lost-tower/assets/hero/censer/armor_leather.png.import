@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://c84f8fbglr6fa"
+path="res://.godot/imported/armor_leather.png-2ac9ca87553e84eac8a96429f41ff810.image"
+
+[deps]
+
+source_file="res://assets/hero/censer/armor_leather.png"
+dest_files=["res://.godot/imported/armor_leather.png-2ac9ca87553e84eac8a96429f41ff810.image"]
+
+[params]
+

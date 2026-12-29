@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dw5nbgkhgboud"
+path="res://.godot/imported/armor_winding.png-06ee7e8022960131cb9b1eeeff23116f.image"
+
+[deps]
+
+source_file="res://assets/hero/tome/armor_winding.png"
+dest_files=["res://.godot/imported/armor_winding.png-06ee7e8022960131cb9b1eeeff23116f.image"]
+
+[params]
+

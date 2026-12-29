@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cp5a7hw7wkppc"
+path="res://.godot/imported/gloves_cinder.png-5998aaa6d0fd3e7c3969b797ed98a3ba.image"
+
+[deps]
+
+source_file="res://assets/hero/shard/gloves_cinder.png"
+dest_files=["res://.godot/imported/gloves_cinder.png-5998aaa6d0fd3e7c3969b797ed98a3ba.image"]
+
+[params]
+

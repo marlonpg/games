@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cyhxuq2whb8t3"
+path="res://.godot/imported/armor_brigand.png-e2fde493c5d94b3ae8efce5444e50ee3.image"
+
+[deps]
+
+source_file="res://assets/hero/sickle/armor_brigand.png"
+dest_files=["res://.godot/imported/armor_brigand.png-e2fde493c5d94b3ae8efce5444e50ee3.image"]
+
+[params]
+

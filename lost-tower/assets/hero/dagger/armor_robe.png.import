@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://c2xcme54lm27u"
+path="res://.godot/imported/armor_robe.png-09a5f500ccb2b3866673bef93524647c.image"
+
+[deps]
+
+source_file="res://assets/hero/dagger/armor_robe.png"
+dest_files=["res://.godot/imported/armor_robe.png-09a5f500ccb2b3866673bef93524647c.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://b37u87osaype0"
+path="res://.godot/imported/boots_soles.png-8d2ec64ef747e1db1b2f120ac45f5f9a.image"
+
+[deps]
+
+source_file="res://assets/hero/regent/boots_soles.png"
+dest_files=["res://.godot/imported/boots_soles.png-8d2ec64ef747e1db1b2f120ac45f5f9a.image"]
+
+[params]
+

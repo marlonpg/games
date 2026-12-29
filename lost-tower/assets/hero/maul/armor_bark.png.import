@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://t10o3e3ptg6f"
+path="res://.godot/imported/armor_bark.png-229900efecce89e6a24bc176b23470ea.image"
+
+[deps]
+
+source_file="res://assets/hero/maul/armor_bark.png"
+dest_files=["res://.godot/imported/armor_bark.png-229900efecce89e6a24bc176b23470ea.image"]
+
+[params]
+

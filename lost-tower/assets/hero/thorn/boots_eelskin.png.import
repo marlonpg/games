@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bbnkajoqi64bw"
+path="res://.godot/imported/boots_eelskin.png-b4345cbdf2a6cb8cdb3b9b4ca8ada21a.image"
+
+[deps]
+
+source_file="res://assets/hero/thorn/boots_eelskin.png"
+dest_files=["res://.godot/imported/boots_eelskin.png-b4345cbdf2a6cb8cdb3b9b4ca8ada21a.image"]
+
+[params]
+

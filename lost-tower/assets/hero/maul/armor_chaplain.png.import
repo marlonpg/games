@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cv6r34nfpyrr0"
+path="res://.godot/imported/armor_chaplain.png-59c20bfd3286fb62ad8c54a4950748dc.image"
+
+[deps]
+
+source_file="res://assets/hero/maul/armor_chaplain.png"
+dest_files=["res://.godot/imported/armor_chaplain.png-59c20bfd3286fb62ad8c54a4950748dc.image"]
+
+[params]
+

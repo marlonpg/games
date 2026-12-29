@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://c0efk2qaqsg6b"
+path="res://.godot/imported/helm_sallet.png-f934ff5526d267c7f19bde957d593e90.image"
+
+[deps]
+
+source_file="res://assets/hero/furnace/helm_sallet.png"
+dest_files=["res://.godot/imported/helm_sallet.png-f934ff5526d267c7f19bde957d593e90.image"]
+
+[params]
+

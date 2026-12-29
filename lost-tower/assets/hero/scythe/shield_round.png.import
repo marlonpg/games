@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bsochooopd2d5"
+path="res://.godot/imported/shield_round.png-25d99f124f577b798634dac53325951e.image"
+
+[deps]
+
+source_file="res://assets/hero/scythe/shield_round.png"
+dest_files=["res://.godot/imported/shield_round.png-25d99f124f577b798634dac53325951e.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cjus5urkd3ple"
+path="res://.godot/imported/helm_cap.png-6765586d639c133243c01c7ffa1ff4cd.image"
+
+[deps]
+
+source_file="res://assets/hero/halberd/helm_cap.png"
+dest_files=["res://.godot/imported/helm_cap.png-6765586d639c133243c01c7ffa1ff4cd.image"]
+
+[params]
+

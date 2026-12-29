@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bkapq4u7u2hmo"
+path="res://.godot/imported/armor_reliquary.png-0c09e41f4d225de1c4818954f6f8e75c.image"
+
+[deps]
+
+source_file="res://assets/hero/cleaver/armor_reliquary.png"
+dest_files=["res://.godot/imported/armor_reliquary.png-0c09e41f4d225de1c4818954f6f8e75c.image"]
+
+[params]
+

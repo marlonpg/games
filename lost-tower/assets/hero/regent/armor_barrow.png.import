@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://g43odv271324"
+path="res://.godot/imported/armor_barrow.png-c42f59652918d5ed2e82986d661e7a39.image"
+
+[deps]
+
+source_file="res://assets/hero/regent/armor_barrow.png"
+dest_files=["res://.godot/imported/armor_barrow.png-c42f59652918d5ed2e82986d661e7a39.image"]
+
+[params]
+

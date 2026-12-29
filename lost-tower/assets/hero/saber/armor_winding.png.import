@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://d3iebvjwujxum"
+path="res://.godot/imported/armor_winding.png-7d3ea67b1daa2ce3419d65c315b1f511.image"
+
+[deps]
+
+source_file="res://assets/hero/saber/armor_winding.png"
+dest_files=["res://.godot/imported/armor_winding.png-7d3ea67b1daa2ce3419d65c315b1f511.image"]
+
+[params]
+

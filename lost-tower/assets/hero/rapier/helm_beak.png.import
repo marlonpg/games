@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://406jd8tkre2y"
+path="res://.godot/imported/helm_beak.png-b4b271884467ea0c90aa001536858df7.image"
+
+[deps]
+
+source_file="res://assets/hero/rapier/helm_beak.png"
+dest_files=["res://.godot/imported/helm_beak.png-b4b271884467ea0c90aa001536858df7.image"]
+
+[params]
+

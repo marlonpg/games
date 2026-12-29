@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cy04a7dtlksf0"
+path="res://.godot/imported/helm_cowl.png-32ec5201fcb3eefe1a5e22c8a6ffde80.image"
+
+[deps]
+
+source_file="res://assets/hero/scythe/helm_cowl.png"
+dest_files=["res://.godot/imported/helm_cowl.png-32ec5201fcb3eefe1a5e22c8a6ffde80.image"]
+
+[params]
+

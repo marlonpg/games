@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cq54gu57uxvm7"
+path="res://.godot/imported/armor_barrow.png-c0a2befd741301eb6e0dad6fa55792c2.image"
+
+[deps]
+
+source_file="res://assets/hero/gravelamp/armor_barrow.png"
+dest_files=["res://.godot/imported/armor_barrow.png-c0a2befd741301eb6e0dad6fa55792c2.image"]
+
+[params]
+

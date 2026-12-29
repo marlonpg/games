@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dq6g4na13dgk4"
+path="res://.godot/imported/helm_wreath.png-5008c06970372a09bdaadf19a537069f.image"
+
+[deps]
+
+source_file="res://assets/hero/crosier/helm_wreath.png"
+dest_files=["res://.godot/imported/helm_wreath.png-5008c06970372a09bdaadf19a537069f.image"]
+
+[params]
+

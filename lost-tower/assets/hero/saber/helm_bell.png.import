@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://ctaux5i1y6qp8"
+path="res://.godot/imported/helm_bell.png-e50cc7a96a4ebf4ea4e0f97fa0c6a936.image"
+
+[deps]
+
+source_file="res://assets/hero/saber/helm_bell.png"
+dest_files=["res://.godot/imported/helm_bell.png-e50cc7a96a4ebf4ea4e0f97fa0c6a936.image"]
+
+[params]
+

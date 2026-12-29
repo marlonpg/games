@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bpmndxdtnc30m"
+path="res://.godot/imported/armor_cinder.png-c9353fb301e88dd45be7f894a0746230.image"
+
+[deps]
+
+source_file="res://assets/hero/greatsword/armor_cinder.png"
+dest_files=["res://.godot/imported/armor_cinder.png-c9353fb301e88dd45be7f894a0746230.image"]
+
+[params]
+

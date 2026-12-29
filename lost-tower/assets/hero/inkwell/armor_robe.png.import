@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cxidnj03q5era"
+path="res://.godot/imported/armor_robe.png-145bac8b43bb7b6f5d382d5113a7fab3.image"
+
+[deps]
+
+source_file="res://assets/hero/inkwell/armor_robe.png"
+dest_files=["res://.godot/imported/armor_robe.png-145bac8b43bb7b6f5d382d5113a7fab3.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cn4g0thlye0bf"
+path="res://.godot/imported/armor_bark.png-34ba3b6f9707979d3793d6cd347cbc8f.image"
+
+[deps]
+
+source_file="res://assets/hero/crucible/armor_bark.png"
+dest_files=["res://.godot/imported/armor_bark.png-34ba3b6f9707979d3793d6cd347cbc8f.image"]
+
+[params]
+

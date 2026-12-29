@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://djl7ipuespeeo"
+path="res://.godot/imported/cloak_moth.png-d5e7b4a3b430d2751e2858288196cd06.image"
+
+[deps]
+
+source_file="res://assets/hero/shard/cloak_moth.png"
+dest_files=["res://.godot/imported/cloak_moth.png-d5e7b4a3b430d2751e2858288196cd06.image"]
+
+[params]
+

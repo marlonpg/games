@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bqogdi1mlpore"
+path="res://.godot/imported/helm_cowl.png-2d2e83f8121286ce3c50acbc7748206c.image"
+
+[deps]
+
+source_file="res://assets/hero/cross/helm_cowl.png"
+dest_files=["res://.godot/imported/helm_cowl.png-2d2e83f8121286ce3c50acbc7748206c.image"]
+
+[params]
+

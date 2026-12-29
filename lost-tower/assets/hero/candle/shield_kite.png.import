@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://b7ejp63s70yvm"
+path="res://.godot/imported/shield_kite.png-2d82ba33c502e61a1532d8d41a81814c.image"
+
+[deps]
+
+source_file="res://assets/hero/candle/shield_kite.png"
+dest_files=["res://.godot/imported/shield_kite.png-2d82ba33c502e61a1532d8d41a81814c.image"]
+
+[params]
+

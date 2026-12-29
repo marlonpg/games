@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://ct6uld6wrlj0n"
+path="res://.godot/imported/armor_shroud.png-91f727c815c2ec7cbf8a51b3f19f7632.image"
+
+[deps]
+
+source_file="res://assets/hero/halberd/armor_shroud.png"
+dest_files=["res://.godot/imported/armor_shroud.png-91f727c815c2ec7cbf8a51b3f19f7632.image"]
+
+[params]
+

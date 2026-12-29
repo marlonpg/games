@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cxtoddycvwm6h"
+path="res://.godot/imported/weapon.png-d92afec71e8d7a1601618b6fadc1665e.image"
+
+[deps]
+
+source_file="res://assets/hero/hammer/weapon.png"
+dest_files=["res://.godot/imported/weapon.png-d92afec71e8d7a1601618b6fadc1665e.image"]
+
+[params]
+

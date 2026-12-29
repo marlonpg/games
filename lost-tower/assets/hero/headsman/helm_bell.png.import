@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://c5vfac2426scm"
+path="res://.godot/imported/helm_bell.png-bb1b2721e703537b0bda8068199379ab.image"
+
+[deps]
+
+source_file="res://assets/hero/headsman/helm_bell.png"
+dest_files=["res://.godot/imported/helm_bell.png-bb1b2721e703537b0bda8068199379ab.image"]
+
+[params]
+

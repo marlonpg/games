@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cw7oagelh6h0q"
+path="res://.godot/imported/helm_bell.png-8f5a24c140abe99550e2bc049b0734a8.image"
+
+[deps]
+
+source_file="res://assets/hero/crucible/helm_bell.png"
+dest_files=["res://.godot/imported/helm_bell.png-8f5a24c140abe99550e2bc049b0734a8.image"]
+
+[params]
+

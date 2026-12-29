@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cala1yj1j0no"
+path="res://.godot/imported/helm_fold.png-69076ecb5e660bedef92dfaa4766cfae.image"
+
+[deps]
+
+source_file="res://assets/hero/crosier/helm_fold.png"
+dest_files=["res://.godot/imported/helm_fold.png-69076ecb5e660bedef92dfaa4766cfae.image"]
+
+[params]
+

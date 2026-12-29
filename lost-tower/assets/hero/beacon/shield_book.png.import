@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://67tutiaa5m17"
+path="res://.godot/imported/shield_book.png-e7c79e26f9f917881e8025e644cc318a.image"
+
+[deps]
+
+source_file="res://assets/hero/beacon/shield_book.png"
+dest_files=["res://.godot/imported/shield_book.png-e7c79e26f9f917881e8025e644cc318a.image"]
+
+[params]
+

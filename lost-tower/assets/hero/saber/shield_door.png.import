@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dns2pdd1gt2y0"
+path="res://.godot/imported/shield_door.png-2cbfbb7b1d55c7fbedee2e5159dce670.image"
+
+[deps]
+
+source_file="res://assets/hero/saber/shield_door.png"
+dest_files=["res://.godot/imported/shield_door.png-2cbfbb7b1d55c7fbedee2e5159dce670.image"]
+
+[params]
+

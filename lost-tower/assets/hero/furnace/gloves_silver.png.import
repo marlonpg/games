@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://yum3bjesyqov"
+path="res://.godot/imported/gloves_silver.png-6d1c9ccdf01f1dc37c83407a0c3b5709.image"
+
+[deps]
+
+source_file="res://assets/hero/furnace/gloves_silver.png"
+dest_files=["res://.godot/imported/gloves_silver.png-6d1c9ccdf01f1dc37c83407a0c3b5709.image"]
+
+[params]
+

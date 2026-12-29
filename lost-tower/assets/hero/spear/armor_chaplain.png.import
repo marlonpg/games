@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://c44pjkcpkbixc"
+path="res://.godot/imported/armor_chaplain.png-0f87bda363821d7add6a2d0f15014794.image"
+
+[deps]
+
+source_file="res://assets/hero/spear/armor_chaplain.png"
+dest_files=["res://.godot/imported/armor_chaplain.png-0f87bda363821d7add6a2d0f15014794.image"]
+
+[params]
+

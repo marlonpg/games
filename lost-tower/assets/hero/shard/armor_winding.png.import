@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bk811oh40tmsr"
+path="res://.godot/imported/armor_winding.png-c539270e72be4892cfbd98fbdcbdd831.image"
+
+[deps]
+
+source_file="res://assets/hero/shard/armor_winding.png"
+dest_files=["res://.godot/imported/armor_winding.png-c539270e72be4892cfbd98fbdcbdd831.image"]
+
+[params]
+

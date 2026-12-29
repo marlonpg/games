@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cs3b8726j431i"
+path="res://.godot/imported/cloak_red.png-98eeec0a32d18e90f5717ba7153577ec.image"
+
+[deps]
+
+source_file="res://assets/hero/branch/cloak_red.png"
+dest_files=["res://.godot/imported/cloak_red.png-98eeec0a32d18e90f5717ba7153577ec.image"]
+
+[params]
+

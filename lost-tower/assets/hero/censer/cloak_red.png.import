@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://ca6dpwywiyvwb"
+path="res://.godot/imported/cloak_red.png-7a89b8bd9d7316d12854b8f41da23f46.image"
+
+[deps]
+
+source_file="res://assets/hero/censer/cloak_red.png"
+dest_files=["res://.godot/imported/cloak_red.png-7a89b8bd9d7316d12854b8f41da23f46.image"]
+
+[params]
+

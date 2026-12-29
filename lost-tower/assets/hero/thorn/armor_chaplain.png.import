@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dqxc7st6aksmo"
+path="res://.godot/imported/armor_chaplain.png-44782b1c08755af634267e5136edb61e.image"
+
+[deps]
+
+source_file="res://assets/hero/thorn/armor_chaplain.png"
+dest_files=["res://.godot/imported/armor_chaplain.png-44782b1c08755af634267e5136edb61e.image"]
+
+[params]
+

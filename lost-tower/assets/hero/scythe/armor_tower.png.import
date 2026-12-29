@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://csy28o5prnblr"
+path="res://.godot/imported/armor_tower.png-3efe37473eb5764dd23e245d0f08d0e0.image"
+
+[deps]
+
+source_file="res://assets/hero/scythe/armor_tower.png"
+dest_files=["res://.godot/imported/armor_tower.png-3efe37473eb5764dd23e245d0f08d0e0.image"]
+
+[params]
+

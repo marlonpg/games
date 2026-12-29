@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://d2ivahrggssyt"
+path="res://.godot/imported/weapon.png-f3ab2251bc9eed27b22e6b18a9c7acca.image"
+
+[deps]
+
+source_file="res://assets/hero/shard/weapon.png"
+dest_files=["res://.godot/imported/weapon.png-f3ab2251bc9eed27b22e6b18a9c7acca.image"]
+
+[params]
+

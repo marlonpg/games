@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://ctayhuccevsh5"
+path="res://.godot/imported/armor_brigand.png-0b687717a164bdf9cc795915d1f5c365.image"
+
+[deps]
+
+source_file="res://assets/hero/mace/armor_brigand.png"
+dest_files=["res://.godot/imported/armor_brigand.png-0b687717a164bdf9cc795915d1f5c365.image"]
+
+[params]
+

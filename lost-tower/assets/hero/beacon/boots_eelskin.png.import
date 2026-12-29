@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cuemge62i8gfp"
+path="res://.godot/imported/boots_eelskin.png-fc30d56e93c9e5847c51e0a0b5d0c7ac.image"
+
+[deps]
+
+source_file="res://assets/hero/beacon/boots_eelskin.png"
+dest_files=["res://.godot/imported/boots_eelskin.png-fc30d56e93c9e5847c51e0a0b5d0c7ac.image"]
+
+[params]
+

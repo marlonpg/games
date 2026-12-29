@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dniimijo6gfy8"
+path="res://.godot/imported/helm_bell.png-07ecc66b544a92cad57648f500c94f78.image"
+
+[deps]
+
+source_file="res://assets/hero/halberd/helm_bell.png"
+dest_files=["res://.godot/imported/helm_bell.png-07ecc66b544a92cad57648f500c94f78.image"]
+
+[params]
+

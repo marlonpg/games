@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cn0y6qhwbxu6t"
+path="res://.godot/imported/boots_root.png-01fd1d27fec99aef5a1a31890d31ff0d.image"
+
+[deps]
+
+source_file="res://assets/hero/sickle/boots_root.png"
+dest_files=["res://.godot/imported/boots_root.png-01fd1d27fec99aef5a1a31890d31ff0d.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dwv5nhnhf0huk"
+path="res://.godot/imported/shield_round.png-5145217a0fe13af3db14adcacab07d80.image"
+
+[deps]
+
+source_file="res://assets/hero/beacon/shield_round.png"
+dest_files=["res://.godot/imported/shield_round.png-5145217a0fe13af3db14adcacab07d80.image"]
+
+[params]
+

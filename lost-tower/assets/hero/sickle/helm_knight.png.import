@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://d07y3agr1yjfq"
+path="res://.godot/imported/helm_knight.png-a8ae93feed9ec401ab1a2829426a8415.image"
+
+[deps]
+
+source_file="res://assets/hero/sickle/helm_knight.png"
+dest_files=["res://.godot/imported/helm_knight.png-a8ae93feed9ec401ab1a2829426a8415.image"]
+
+[params]
+

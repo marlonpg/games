@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dpujgpaa76xcy"
+path="res://.godot/imported/cloak_pall.png-3519cd8fb3ed76cadd957d0a6ad76c1f.image"
+
+[deps]
+
+source_file="res://assets/hero/gravelamp/cloak_pall.png"
+dest_files=["res://.godot/imported/cloak_pall.png-3519cd8fb3ed76cadd957d0a6ad76c1f.image"]
+
+[params]
+

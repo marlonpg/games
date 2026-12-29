@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://da136kya4ent7"
+path="res://.godot/imported/boots_leather.png-aa3d387e085b5d2ad5c1408dd063a46e.image"
+
+[deps]
+
+source_file="res://assets/hero/headsman/boots_leather.png"
+dest_files=["res://.godot/imported/boots_leather.png-aa3d387e085b5d2ad5c1408dd063a46e.image"]
+
+[params]
+

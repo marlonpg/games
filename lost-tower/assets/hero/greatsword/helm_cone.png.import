@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cn83lubsn5kmi"
+path="res://.godot/imported/helm_cone.png-c2ccb6011cbd0cee4caf345906c5a210.image"
+
+[deps]
+
+source_file="res://assets/hero/greatsword/helm_cone.png"
+dest_files=["res://.godot/imported/helm_cone.png-c2ccb6011cbd0cee4caf345906c5a210.image"]
+
+[params]
+

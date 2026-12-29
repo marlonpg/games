@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://deqd6hbw3p6mp"
+path="res://.godot/imported/weapon_rapier.png-90767e767eecb753e5bd5323b4b6a6b5.image"
+
+[deps]
+
+source_file="res://assets/hero/back/weapon_rapier.png"
+dest_files=["res://.godot/imported/weapon_rapier.png-90767e767eecb753e5bd5323b4b6a6b5.image"]
+
+[params]
+

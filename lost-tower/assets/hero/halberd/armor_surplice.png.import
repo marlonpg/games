@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://m6uvh7no8hv3"
+path="res://.godot/imported/armor_surplice.png-3e98d8670bb7111af30e2eb53e4589ee.image"
+
+[deps]
+
+source_file="res://assets/hero/halberd/armor_surplice.png"
+dest_files=["res://.godot/imported/armor_surplice.png-3e98d8670bb7111af30e2eb53e4589ee.image"]
+
+[params]
+

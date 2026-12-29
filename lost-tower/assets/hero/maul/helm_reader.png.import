@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cexq7co7pbfde"
+path="res://.godot/imported/helm_reader.png-d25965c4645111441e2d62ed2c71f6ec.image"
+
+[deps]
+
+source_file="res://assets/hero/maul/helm_reader.png"
+dest_files=["res://.godot/imported/helm_reader.png-d25965c4645111441e2d62ed2c71f6ec.image"]
+
+[params]
+

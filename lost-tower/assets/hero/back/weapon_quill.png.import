@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://b1kjcvdx2kbbk"
+path="res://.godot/imported/weapon_quill.png-b29e23b8000003b1f8b21576dbc95285.image"
+
+[deps]
+
+source_file="res://assets/hero/back/weapon_quill.png"
+dest_files=["res://.godot/imported/weapon_quill.png-b29e23b8000003b1f8b21576dbc95285.image"]
+
+[params]
+

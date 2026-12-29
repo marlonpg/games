@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bjjqm5km0pfj2"
+path="res://.godot/imported/armor_rags.png-f0653e7761ac9fdc05f6cc0e83c3b3ec.image"
+
+[deps]
+
+source_file="res://assets/hero/tome/armor_rags.png"
+dest_files=["res://.godot/imported/armor_rags.png-f0653e7761ac9fdc05f6cc0e83c3b3ec.image"]
+
+[params]
+

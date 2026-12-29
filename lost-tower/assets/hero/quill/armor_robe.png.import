@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://clnfn0wcmn6qb"
+path="res://.godot/imported/armor_robe.png-e87706ed3f32db69302d725bd60d67d3.image"
+
+[deps]
+
+source_file="res://assets/hero/quill/armor_robe.png"
+dest_files=["res://.godot/imported/armor_robe.png-e87706ed3f32db69302d725bd60d67d3.image"]
+
+[params]
+

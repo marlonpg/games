@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bk3tmw2xk2aws"
+path="res://.godot/imported/armor_brigand.png-08785d0b0a2c80600879ce1602b6f32a.image"
+
+[deps]
+
+source_file="res://assets/hero/cross/armor_brigand.png"
+dest_files=["res://.godot/imported/armor_brigand.png-08785d0b0a2c80600879ce1602b6f32a.image"]
+
+[params]
+

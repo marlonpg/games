@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://7p4rch6mnpq1"
+path="res://.godot/imported/shield_hedge.png-846cd9c777d156379b68149984716ee2.image"
+
+[deps]
+
+source_file="res://assets/hero/marrow/shield_hedge.png"
+dest_files=["res://.godot/imported/shield_hedge.png-846cd9c777d156379b68149984716ee2.image"]
+
+[params]
+

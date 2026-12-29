@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dfaqg3mn41nht"
+path="res://.godot/imported/shield_pavise.png-15d8c328437296c34bedb4f32ccb3a14.image"
+
+[deps]
+
+source_file="res://assets/hero/marrow/shield_pavise.png"
+dest_files=["res://.godot/imported/shield_pavise.png-15d8c328437296c34bedb4f32ccb3a14.image"]
+
+[params]
+

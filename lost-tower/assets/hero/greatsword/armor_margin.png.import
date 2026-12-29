@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://tkoer4p65jre"
+path="res://.godot/imported/armor_margin.png-d121b11ca507742e15f6e329f0387c2c.image"
+
+[deps]
+
+source_file="res://assets/hero/greatsword/armor_margin.png"
+dest_files=["res://.godot/imported/armor_margin.png-d121b11ca507742e15f6e329f0387c2c.image"]
+
+[params]
+

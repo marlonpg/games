@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dt1id7tqh8r0v"
+path="res://.godot/imported/shield_coffin.png-e4039a76ba1ed06e6b9ee924e4b16b29.image"
+
+[deps]
+
+source_file="res://assets/hero/halberd/shield_coffin.png"
+dest_files=["res://.godot/imported/shield_coffin.png-e4039a76ba1ed06e6b9ee924e4b16b29.image"]
+
+[params]
+

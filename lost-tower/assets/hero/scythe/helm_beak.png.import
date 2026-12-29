@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bgc5sm66vkajp"
+path="res://.godot/imported/helm_beak.png-09aef038894d1d3cf463b705fccb6ccb.image"
+
+[deps]
+
+source_file="res://assets/hero/scythe/helm_beak.png"
+dest_files=["res://.godot/imported/helm_beak.png-09aef038894d1d3cf463b705fccb6ccb.image"]
+
+[params]
+

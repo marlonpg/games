@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cip6hif81m2pn"
+path="res://.godot/imported/armor_plate.png-9362db03aa96bd5d40ab9b031ede2ede.image"
+
+[deps]
+
+source_file="res://assets/hero/thorn/armor_plate.png"
+dest_files=["res://.godot/imported/armor_plate.png-9362db03aa96bd5d40ab9b031ede2ede.image"]
+
+[params]
+

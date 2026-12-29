@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://tfxsvilbneyv"
+path="res://.godot/imported/shield_headstone.png-40cd37d5e37b76b8463b2d657f3a883a.image"
+
+[deps]
+
+source_file="res://assets/hero/scythe/shield_headstone.png"
+dest_files=["res://.godot/imported/shield_headstone.png-40cd37d5e37b76b8463b2d657f3a883a.image"]
+
+[params]
+

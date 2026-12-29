@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bl5i7g7qpnwtr"
+path="res://.godot/imported/boots_rags.png-c6e8951cb4198453d58ed96a41fdc97c.image"
+
+[deps]
+
+source_file="res://assets/hero/spear/boots_rags.png"
+dest_files=["res://.godot/imported/boots_rags.png-c6e8951cb4198453d58ed96a41fdc97c.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bl1k15qnl2wct"
+path="res://.godot/imported/armor_robe.png-ed1a33ffa073a8dcc1ed13446ba1498a.image"
+
+[deps]
+
+source_file="res://assets/hero/candle/armor_robe.png"
+dest_files=["res://.godot/imported/armor_robe.png-ed1a33ffa073a8dcc1ed13446ba1498a.image"]
+
+[params]
+

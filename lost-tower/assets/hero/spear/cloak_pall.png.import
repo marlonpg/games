@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dsmdd8i54ff2w"
+path="res://.godot/imported/cloak_pall.png-6f624ce04c8f34000ac947a99ffd0bd8.image"
+
+[deps]
+
+source_file="res://assets/hero/spear/cloak_pall.png"
+dest_files=["res://.godot/imported/cloak_pall.png-6f624ce04c8f34000ac947a99ffd0bd8.image"]
+
+[params]
+

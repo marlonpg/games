@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dkmr3ervpvd5r"
+path="res://.godot/imported/armor_vestment.png-47be89502b47f53e0a85bf4979f1f945.image"
+
+[deps]
+
+source_file="res://assets/hero/regent/armor_vestment.png"
+dest_files=["res://.godot/imported/armor_vestment.png-47be89502b47f53e0a85bf4979f1f945.image"]
+
+[params]
+

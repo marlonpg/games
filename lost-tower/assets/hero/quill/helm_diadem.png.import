@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cg7af47qs5luy"
+path="res://.godot/imported/helm_diadem.png-547cd05939edee44edfd4e6cb0cc0714.image"
+
+[deps]
+
+source_file="res://assets/hero/quill/helm_diadem.png"
+dest_files=["res://.godot/imported/helm_diadem.png-547cd05939edee44edfd4e6cb0cc0714.image"]
+
+[params]
+

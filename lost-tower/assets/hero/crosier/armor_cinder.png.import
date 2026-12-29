@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://d2kix302or2ex"
+path="res://.godot/imported/armor_cinder.png-42b023638411a940ac94235e1f4237d1.image"
+
+[deps]
+
+source_file="res://assets/hero/crosier/armor_cinder.png"
+dest_files=["res://.godot/imported/armor_cinder.png-42b023638411a940ac94235e1f4237d1.image"]
+
+[params]
+

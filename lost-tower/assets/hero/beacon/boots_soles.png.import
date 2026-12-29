@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bmoxjrdwo4wqr"
+path="res://.godot/imported/boots_soles.png-fbce185eedcbd50a89f1bc6a41ea1308.image"
+
+[deps]
+
+source_file="res://assets/hero/beacon/boots_soles.png"
+dest_files=["res://.godot/imported/boots_soles.png-fbce185eedcbd50a89f1bc6a41ea1308.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://c03qhjr78y3ou"
+path="res://.godot/imported/helm_soothood.png-2f8c311c78635c690860d18653162845.image"
+
+[deps]
+
+source_file="res://assets/hero/crucible/helm_soothood.png"
+dest_files=["res://.godot/imported/helm_soothood.png-2f8c311c78635c690860d18653162845.image"]
+
+[params]
+

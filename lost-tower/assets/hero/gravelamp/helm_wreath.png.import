@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bw6n3dvr6ouhq"
+path="res://.godot/imported/helm_wreath.png-275c0c4ba24909fe20f089a107565b7d.image"
+
+[deps]
+
+source_file="res://assets/hero/gravelamp/helm_wreath.png"
+dest_files=["res://.godot/imported/helm_wreath.png-275c0c4ba24909fe20f089a107565b7d.image"]
+
+[params]
+

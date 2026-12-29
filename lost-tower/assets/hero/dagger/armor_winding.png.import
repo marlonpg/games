@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://yr5fct4pkd6o"
+path="res://.godot/imported/armor_winding.png-4a163419b841ff182b68370683720aec.image"
+
+[deps]
+
+source_file="res://assets/hero/dagger/armor_winding.png"
+dest_files=["res://.godot/imported/armor_winding.png-4a163419b841ff182b68370683720aec.image"]
+
+[params]
+

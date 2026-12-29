@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dae3h21t5gp1q"
+path="res://.godot/imported/gloves_tower.png-0ed0bfabcb6a473ff3e8d170f5aa90d5.image"
+
+[deps]
+
+source_file="res://assets/hero/gravelamp/gloves_tower.png"
+dest_files=["res://.godot/imported/gloves_tower.png-0ed0bfabcb6a473ff3e8d170f5aa90d5.image"]
+
+[params]
+

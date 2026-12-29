@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cbwpocka3ontt"
+path="res://.godot/imported/armor_brigand.png-3c7b0b1d204ed9b8ebfc9da06743d81d.image"
+
+[deps]
+
+source_file="res://assets/hero/gravelamp/armor_brigand.png"
+dest_files=["res://.godot/imported/armor_brigand.png-3c7b0b1d204ed9b8ebfc9da06743d81d.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dckykesorkuv7"
+path="res://.godot/imported/helm_cowl.png-fee3532695ec1c7fcf32811e9319c9a7.image"
+
+[deps]
+
+source_file="res://assets/hero/halberd/helm_cowl.png"
+dest_files=["res://.godot/imported/helm_cowl.png-fee3532695ec1c7fcf32811e9319c9a7.image"]
+
+[params]
+

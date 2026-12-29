@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bcxa28wbi2wx5"
+path="res://.godot/imported/shield_tower.png-cf70d66f070c87c2823f7e10995515a2.image"
+
+[deps]
+
+source_file="res://assets/hero/maul/shield_tower.png"
+dest_files=["res://.godot/imported/shield_tower.png-cf70d66f070c87c2823f7e10995515a2.image"]
+
+[params]
+

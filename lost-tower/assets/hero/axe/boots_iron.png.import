@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://d3k1ikd447adp"
+path="res://.godot/imported/boots_iron.png-49209421c031848d3582249530c6470b.image"
+
+[deps]
+
+source_file="res://assets/hero/axe/boots_iron.png"
+dest_files=["res://.godot/imported/boots_iron.png-49209421c031848d3582249530c6470b.image"]
+
+[params]
+

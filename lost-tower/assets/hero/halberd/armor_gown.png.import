@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cbgcova7vp20h"
+path="res://.godot/imported/armor_gown.png-c1b6a9fcec2b452f3f132cb9ba097ee0.image"
+
+[deps]
+
+source_file="res://assets/hero/halberd/armor_gown.png"
+dest_files=["res://.godot/imported/armor_gown.png-c1b6a9fcec2b452f3f132cb9ba097ee0.image"]
+
+[params]
+

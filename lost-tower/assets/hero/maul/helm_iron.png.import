@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://hjostrcwfjfm"
+path="res://.godot/imported/helm_iron.png-3ca59d62d8ea6e4634f792ad6e22b9cc.image"
+
+[deps]
+
+source_file="res://assets/hero/maul/helm_iron.png"
+dest_files=["res://.godot/imported/helm_iron.png-3ca59d62d8ea6e4634f792ad6e22b9cc.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://ccgs2oaygjb3w"
+path="res://.godot/imported/armor_vellum.png-f7044dee912013a99a9677225277d610.image"
+
+[deps]
+
+source_file="res://assets/hero/dagger/armor_vellum.png"
+dest_files=["res://.godot/imported/armor_vellum.png-f7044dee912013a99a9677225277d610.image"]
+
+[params]
+

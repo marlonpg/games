@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bq7seubpmxhj0"
+path="res://.godot/imported/shield_tower.png-f880bbffe61cef68c40bbad6f81bf094.image"
+
+[deps]
+
+source_file="res://assets/hero/candle/shield_tower.png"
+dest_files=["res://.godot/imported/shield_tower.png-f880bbffe61cef68c40bbad6f81bf094.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://b1qjmxo5gapay"
+path="res://.godot/imported/weapon.png-99e9fa96736ae34a1943ce336b14f859.image"
+
+[deps]
+
+source_file="res://assets/hero/greatsword/weapon.png"
+dest_files=["res://.godot/imported/weapon.png-99e9fa96736ae34a1943ce336b14f859.image"]
+
+[params]
+

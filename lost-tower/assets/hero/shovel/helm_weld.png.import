@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dyf3lte6vanil"
+path="res://.godot/imported/helm_weld.png-f02ea046631bf4ebdcd85b788a68c006.image"
+
+[deps]
+
+source_file="res://assets/hero/shovel/helm_weld.png"
+dest_files=["res://.godot/imported/helm_weld.png-f02ea046631bf4ebdcd85b788a68c006.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cfp2f2m6xk17j"
+path="res://.godot/imported/armor_rags.png-a5ef7eb59b01f1c1446af3011b6571b4.image"
+
+[deps]
+
+source_file="res://assets/hero/sickle/armor_rags.png"
+dest_files=["res://.godot/imported/armor_rags.png-a5ef7eb59b01f1c1446af3011b6571b4.image"]
+
+[params]
+

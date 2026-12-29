@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bohfnsyg5v7c2"
+path="res://.godot/imported/gloves_hide.png-4e0a7fb11d97a5d11dd2e9fa6a996e64.image"
+
+[deps]
+
+source_file="res://assets/hero/lance/gloves_hide.png"
+dest_files=["res://.godot/imported/gloves_hide.png-4e0a7fb11d97a5d11dd2e9fa6a996e64.image"]
+
+[params]
+

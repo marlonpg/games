@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://c6skwbjx7n1p3"
+path="res://.godot/imported/armor_plate.png-82a63c4c1321c1fa186ae13f5c72944f.image"
+
+[deps]
+
+source_file="res://assets/hero/gravelamp/armor_plate.png"
+dest_files=["res://.godot/imported/armor_plate.png-82a63c4c1321c1fa186ae13f5c72944f.image"]
+
+[params]
+

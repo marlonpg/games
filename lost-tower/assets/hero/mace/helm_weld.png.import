@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://c8xuxwivifkr5"
+path="res://.godot/imported/helm_weld.png-533d7d800c29395559ccc25e0752be73.image"
+
+[deps]
+
+source_file="res://assets/hero/mace/helm_weld.png"
+dest_files=["res://.godot/imported/helm_weld.png-533d7d800c29395559ccc25e0752be73.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://phl5kq1m81c4"
+path="res://.godot/imported/cloak_moth.png-1e36ab4089f231b943e18b5131f29f35.image"
+
+[deps]
+
+source_file="res://assets/hero/saber/cloak_moth.png"
+dest_files=["res://.godot/imported/cloak_moth.png-1e36ab4089f231b943e18b5131f29f35.image"]
+
+[params]
+

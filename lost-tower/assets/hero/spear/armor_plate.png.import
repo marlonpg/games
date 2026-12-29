@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://isj3hhdi2q0s"
+path="res://.godot/imported/armor_plate.png-68a47a11e1a572aea231d864213f989f.image"
+
+[deps]
+
+source_file="res://assets/hero/spear/armor_plate.png"
+dest_files=["res://.godot/imported/armor_plate.png-68a47a11e1a572aea231d864213f989f.image"]
+
+[params]
+

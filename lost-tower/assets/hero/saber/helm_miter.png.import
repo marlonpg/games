@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://4wviobtxgvql"
+path="res://.godot/imported/helm_miter.png-2ebad0bb095bb79268c73422fdd972be.image"
+
+[deps]
+
+source_file="res://assets/hero/saber/helm_miter.png"
+dest_files=["res://.godot/imported/helm_miter.png-2ebad0bb095bb79268c73422fdd972be.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bton08fu0b2p0"
+path="res://.godot/imported/armor_apron.png-57cbd7ff3945d6d95631feeda9d4c92b.image"
+
+[deps]
+
+source_file="res://assets/hero/mace/armor_apron.png"
+dest_files=["res://.godot/imported/armor_apron.png-57cbd7ff3945d6d95631feeda9d4c92b.image"]
+
+[params]
+

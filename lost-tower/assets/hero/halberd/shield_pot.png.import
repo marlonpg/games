@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dyrisck14lml"
+path="res://.godot/imported/shield_pot.png-c2c46b2f516552fb5bc3b36521d726c2.image"
+
+[deps]
+
+source_file="res://assets/hero/halberd/shield_pot.png"
+dest_files=["res://.godot/imported/shield_pot.png-c2c46b2f516552fb5bc3b36521d726c2.image"]
+
+[params]
+

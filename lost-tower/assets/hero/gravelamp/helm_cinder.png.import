@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bskvy1nvi1b0b"
+path="res://.godot/imported/helm_cinder.png-5cd072a91d8a0af87e3d7b161a093557.image"
+
+[deps]
+
+source_file="res://assets/hero/gravelamp/helm_cinder.png"
+dest_files=["res://.godot/imported/helm_cinder.png-5cd072a91d8a0af87e3d7b161a093557.image"]
+
+[params]
+

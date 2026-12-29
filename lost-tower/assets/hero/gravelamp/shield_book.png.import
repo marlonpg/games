@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://q1ulju1wvhlu"
+path="res://.godot/imported/shield_book.png-3f90071aaae46b429f4e85108d7bf033.image"
+
+[deps]
+
+source_file="res://assets/hero/gravelamp/shield_book.png"
+dest_files=["res://.godot/imported/shield_book.png-3f90071aaae46b429f4e85108d7bf033.image"]
+
+[params]
+

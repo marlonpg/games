@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://be74ix5ce2tb2"
+path="res://.godot/imported/helm_wreath.png-aee4c8e5a62e74878c5667403f709470.image"
+
+[deps]
+
+source_file="res://assets/hero/splitter/helm_wreath.png"
+dest_files=["res://.godot/imported/helm_wreath.png-aee4c8e5a62e74878c5667403f709470.image"]
+
+[params]
+

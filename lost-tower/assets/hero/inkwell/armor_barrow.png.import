@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://14cvjo7mmb1r"
+path="res://.godot/imported/armor_barrow.png-362ee2ca016064bb65fe5aa9f9a6aeda.image"
+
+[deps]
+
+source_file="res://assets/hero/inkwell/armor_barrow.png"
+dest_files=["res://.godot/imported/armor_barrow.png-362ee2ca016064bb65fe5aa9f9a6aeda.image"]
+
+[params]
+

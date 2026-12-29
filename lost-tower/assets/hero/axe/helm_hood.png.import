@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://ly5je5lj54db"
+path="res://.godot/imported/helm_hood.png-73fc2b36c819e79f26411e2338cfc4a1.image"
+
+[deps]
+
+source_file="res://assets/hero/axe/helm_hood.png"
+dest_files=["res://.godot/imported/helm_hood.png-73fc2b36c819e79f26411e2338cfc4a1.image"]
+
+[params]
+

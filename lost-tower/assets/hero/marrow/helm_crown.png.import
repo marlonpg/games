@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dcqj0cm2vpxab"
+path="res://.godot/imported/helm_crown.png-13bb67c5b5acec449685a97a72b18138.image"
+
+[deps]
+
+source_file="res://assets/hero/marrow/helm_crown.png"
+dest_files=["res://.godot/imported/helm_crown.png-13bb67c5b5acec449685a97a72b18138.image"]
+
+[params]
+

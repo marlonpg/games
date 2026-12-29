@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dxno7gwitspno"
+path="res://.godot/imported/boots_rags.png-1eda752f9c41875d0db11da8918f4cd6.image"
+
+[deps]
+
+source_file="res://assets/hero/shovel/boots_rags.png"
+dest_files=["res://.godot/imported/boots_rags.png-1eda752f9c41875d0db11da8918f4cd6.image"]
+
+[params]
+

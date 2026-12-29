@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://b6ctav07lafii"
+path="res://.godot/imported/armor_gown.png-6e235984858c9185af4f4ed324622fcd.image"
+
+[deps]
+
+source_file="res://assets/hero/rapier/armor_gown.png"
+dest_files=["res://.godot/imported/armor_gown.png-6e235984858c9185af4f4ed324622fcd.image"]
+
+[params]
+

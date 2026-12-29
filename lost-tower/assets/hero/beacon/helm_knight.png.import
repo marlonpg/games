@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://c1br1m8qt5wcw"
+path="res://.godot/imported/helm_knight.png-d84a3cf1b42c72c1c3c7c91db4fc7eff.image"
+
+[deps]
+
+source_file="res://assets/hero/beacon/helm_knight.png"
+dest_files=["res://.godot/imported/helm_knight.png-d84a3cf1b42c72c1c3c7c91db4fc7eff.image"]
+
+[params]
+

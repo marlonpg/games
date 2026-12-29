@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://ba15b6ejqgc23"
+path="res://.godot/imported/cloak_soot.png-ee04d4e5bdad39e89f876617de35ee1f.image"
+
+[deps]
+
+source_file="res://assets/hero/crosier/cloak_soot.png"
+dest_files=["res://.godot/imported/cloak_soot.png-ee04d4e5bdad39e89f876617de35ee1f.image"]
+
+[params]
+

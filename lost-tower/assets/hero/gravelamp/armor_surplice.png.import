@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cxf87gqeauiww"
+path="res://.godot/imported/armor_surplice.png-0d8f68d13ce092aa2a3bd9fc94cc72d6.image"
+
+[deps]
+
+source_file="res://assets/hero/gravelamp/armor_surplice.png"
+dest_files=["res://.godot/imported/armor_surplice.png-0d8f68d13ce092aa2a3bd9fc94cc72d6.image"]
+
+[params]
+

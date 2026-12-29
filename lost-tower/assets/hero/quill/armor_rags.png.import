@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://clbdnevogm660"
+path="res://.godot/imported/armor_rags.png-3111deaedb48a3a0615b30c1e80394f9.image"
+
+[deps]
+
+source_file="res://assets/hero/quill/armor_rags.png"
+dest_files=["res://.godot/imported/armor_rags.png-3111deaedb48a3a0615b30c1e80394f9.image"]
+
+[params]
+

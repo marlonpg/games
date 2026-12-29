@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://baxrg8ttd0ydp"
+path="res://.godot/imported/armor_bark.png-85eb752c9e30406bb85f744e1d4c1bd5.image"
+
+[deps]
+
+source_file="res://assets/hero/candle/armor_bark.png"
+dest_files=["res://.godot/imported/armor_bark.png-85eb752c9e30406bb85f744e1d4c1bd5.image"]
+
+[params]
+

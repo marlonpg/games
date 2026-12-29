@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://blyjqnrssibvw"
+path="res://.godot/imported/helm_cinder.png-707ed7aa5b54ea4d3a235d92df77b80a.image"
+
+[deps]
+
+source_file="res://assets/hero/hammer/helm_cinder.png"
+dest_files=["res://.godot/imported/helm_cinder.png-707ed7aa5b54ea4d3a235d92df77b80a.image"]
+
+[params]
+

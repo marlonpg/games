@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://ykamx41rulty"
+path="res://.godot/imported/helm_mask.png-ea3f188a64f815b0f3763f09221c5b00.image"
+
+[deps]
+
+source_file="res://assets/hero/mace/helm_mask.png"
+dest_files=["res://.godot/imported/helm_mask.png-ea3f188a64f815b0f3763f09221c5b00.image"]
+
+[params]
+

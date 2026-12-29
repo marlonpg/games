@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://b08wma3cmsso3"
+path="res://.godot/imported/armor_reliquary.png-751450b6ad48f90f28b2e85d0342788c.image"
+
+[deps]
+
+source_file="res://assets/hero/lance/armor_reliquary.png"
+dest_files=["res://.godot/imported/armor_reliquary.png-751450b6ad48f90f28b2e85d0342788c.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://fcuvkf4i7ow8"
+path="res://.godot/imported/boots_felt.png-b7a32c274d45caaa17be6b6bca8e0780.image"
+
+[deps]
+
+source_file="res://assets/hero/beacon/boots_felt.png"
+dest_files=["res://.godot/imported/boots_felt.png-b7a32c274d45caaa17be6b6bca8e0780.image"]
+
+[params]
+

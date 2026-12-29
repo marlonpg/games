@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bxdhbjkqguceu"
+path="res://.godot/imported/shield_headstone.png-2e0ab0bc30d4e5320715583f9ea90d63.image"
+
+[deps]
+
+source_file="res://assets/hero/shovel/shield_headstone.png"
+dest_files=["res://.godot/imported/shield_headstone.png-2e0ab0bc30d4e5320715583f9ea90d63.image"]
+
+[params]
+

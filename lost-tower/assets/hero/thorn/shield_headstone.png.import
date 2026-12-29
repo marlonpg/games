@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://tgbs3t1l3unl"
+path="res://.godot/imported/shield_headstone.png-189e26f3fae87422a4e89e4619d3b2a6.image"
+
+[deps]
+
+source_file="res://assets/hero/thorn/shield_headstone.png"
+dest_files=["res://.godot/imported/shield_headstone.png-189e26f3fae87422a4e89e4619d3b2a6.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://djbaby58q600g"
+path="res://.godot/imported/weapon_spade.png-bb93bb8853a800d9a2724e92653b1d5f.image"
+
+[deps]
+
+source_file="res://assets/hero/back/weapon_spade.png"
+dest_files=["res://.godot/imported/weapon_spade.png-bb93bb8853a800d9a2724e92653b1d5f.image"]
+
+[params]
+

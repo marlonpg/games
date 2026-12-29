@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bda86ms2uguk4"
+path="res://.godot/imported/helm_fold.png-1a02c39594c81c0e5fb624fb56e983b0.image"
+
+[deps]
+
+source_file="res://assets/hero/dagger/helm_fold.png"
+dest_files=["res://.godot/imported/helm_fold.png-1a02c39594c81c0e5fb624fb56e983b0.image"]
+
+[params]
+

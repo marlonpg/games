@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://h1656rtolr2i"
+path="res://.godot/imported/boots_iron.png-eb05184c9a44e31077fd8e54efcf2ca0.image"
+
+[deps]
+
+source_file="res://assets/hero/lance/boots_iron.png"
+dest_files=["res://.godot/imported/boots_iron.png-eb05184c9a44e31077fd8e54efcf2ca0.image"]
+
+[params]
+

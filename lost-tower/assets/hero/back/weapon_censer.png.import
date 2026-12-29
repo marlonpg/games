@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://byliqdmcwshyg"
+path="res://.godot/imported/weapon_censer.png-b73fb45a06c8302bbe08e5b685e9087e.image"
+
+[deps]
+
+source_file="res://assets/hero/back/weapon_censer.png"
+dest_files=["res://.godot/imported/weapon_censer.png-b73fb45a06c8302bbe08e5b685e9087e.image"]
+
+[params]
+

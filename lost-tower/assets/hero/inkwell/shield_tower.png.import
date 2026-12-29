@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://djcbfqjtkch5c"
+path="res://.godot/imported/shield_tower.png-7044784d2b8a8df3a9e2003cc5f57d86.image"
+
+[deps]
+
+source_file="res://assets/hero/inkwell/shield_tower.png"
+dest_files=["res://.godot/imported/shield_tower.png-7044784d2b8a8df3a9e2003cc5f57d86.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://7ajutb38wy3o"
+path="res://.godot/imported/helm_fold.png-288c044416961bb9d61689b3696f6fc4.image"
+
+[deps]
+
+source_file="res://assets/hero/maul/helm_fold.png"
+dest_files=["res://.godot/imported/helm_fold.png-288c044416961bb9d61689b3696f6fc4.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bhik5ntricjky"
+path="res://.godot/imported/armor_cinder.png-87ef24b136d859122a82e9851b7f268c.image"
+
+[deps]
+
+source_file="res://assets/hero/crucible/armor_cinder.png"
+dest_files=["res://.godot/imported/armor_cinder.png-87ef24b136d859122a82e9851b7f268c.image"]
+
+[params]
+

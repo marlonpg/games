@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://de2ybd1wn2fw"
+path="res://.godot/imported/helm_mask.png-65deac5e07179d346736d59204773fcb.image"
+
+[deps]
+
+source_file="res://assets/hero/halberd/helm_mask.png"
+dest_files=["res://.godot/imported/helm_mask.png-65deac5e07179d346736d59204773fcb.image"]
+
+[params]
+

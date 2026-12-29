@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dmpawvgvn4r6"
+path="res://.godot/imported/helm_halo.png-f275a815fe75182ac6e4ac32a0ef3c61.image"
+
+[deps]
+
+source_file="res://assets/hero/mace/helm_halo.png"
+dest_files=["res://.godot/imported/helm_halo.png-f275a815fe75182ac6e4ac32a0ef3c61.image"]
+
+[params]
+

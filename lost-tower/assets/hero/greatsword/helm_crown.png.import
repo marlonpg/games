@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://7lx1syrqhd3r"
+path="res://.godot/imported/helm_crown.png-25119b79d2be79b9ff229a2b02332e9a.image"
+
+[deps]
+
+source_file="res://assets/hero/greatsword/helm_crown.png"
+dest_files=["res://.godot/imported/helm_crown.png-25119b79d2be79b9ff229a2b02332e9a.image"]
+
+[params]
+

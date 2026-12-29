@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bit21andaq1dt"
+path="res://.godot/imported/boots_clay.png-a0c86f79d7dd91f3dab1c0967ed949e9.image"
+
+[deps]
+
+source_file="res://assets/hero/rapier/boots_clay.png"
+dest_files=["res://.godot/imported/boots_clay.png-a0c86f79d7dd91f3dab1c0967ed949e9.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://betf10qiqa0tb"
+path="res://.godot/imported/boots_cinder.png-4fafcfd7bc3edd9445be196a33db502c.image"
+
+[deps]
+
+source_file="res://assets/hero/greatsword/boots_cinder.png"
+dest_files=["res://.godot/imported/boots_cinder.png-4fafcfd7bc3edd9445be196a33db502c.image"]
+
+[params]
+

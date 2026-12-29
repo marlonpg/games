@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bogjvk7m06ux2"
+path="res://.godot/imported/helm_hood.png-7f4017fe2055b81245fb2d8da0346682.image"
+
+[deps]
+
+source_file="res://assets/hero/marrow/helm_hood.png"
+dest_files=["res://.godot/imported/helm_hood.png-7f4017fe2055b81245fb2d8da0346682.image"]
+
+[params]
+

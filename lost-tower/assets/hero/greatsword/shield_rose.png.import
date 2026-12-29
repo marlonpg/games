@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dq3ive4yo0mh5"
+path="res://.godot/imported/shield_rose.png-52bd0cb75fa3a4ae4c91e1f34ce77ce9.image"
+
+[deps]
+
+source_file="res://assets/hero/greatsword/shield_rose.png"
+dest_files=["res://.godot/imported/shield_rose.png-52bd0cb75fa3a4ae4c91e1f34ce77ce9.image"]
+
+[params]
+

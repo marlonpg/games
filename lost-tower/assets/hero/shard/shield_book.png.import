@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://s2dnagmtso74"
+path="res://.godot/imported/shield_book.png-20376ef84a4fb8f37a7149c1f254e854.image"
+
+[deps]
+
+source_file="res://assets/hero/shard/shield_book.png"
+dest_files=["res://.godot/imported/shield_book.png-20376ef84a4fb8f37a7149c1f254e854.image"]
+
+[params]
+

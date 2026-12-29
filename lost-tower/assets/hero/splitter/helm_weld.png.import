@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bvi7at5cqwxvb"
+path="res://.godot/imported/helm_weld.png-f5cc8d923ae84d378d2725e4995861d2.image"
+
+[deps]
+
+source_file="res://assets/hero/splitter/helm_weld.png"
+dest_files=["res://.godot/imported/helm_weld.png-f5cc8d923ae84d378d2725e4995861d2.image"]
+
+[params]
+

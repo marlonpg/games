@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bpknkw4bsptvs"
+path="res://.godot/imported/cloak_red.png-bf4340d23b0799db729da05b30026bea.image"
+
+[deps]
+
+source_file="res://assets/hero/rapier/cloak_red.png"
+dest_files=["res://.godot/imported/cloak_red.png-bf4340d23b0799db729da05b30026bea.image"]
+
+[params]
+

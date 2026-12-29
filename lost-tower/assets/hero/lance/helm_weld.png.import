@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dc5gp6gkxgm2r"
+path="res://.godot/imported/helm_weld.png-05449224a9bd1d79de9b7fd8ea9d69f8.image"
+
+[deps]
+
+source_file="res://assets/hero/lance/helm_weld.png"
+dest_files=["res://.godot/imported/helm_weld.png-05449224a9bd1d79de9b7fd8ea9d69f8.image"]
+
+[params]
+

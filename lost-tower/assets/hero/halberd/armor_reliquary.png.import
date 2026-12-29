@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://toenv2xcwfus"
+path="res://.godot/imported/armor_reliquary.png-cc434ba0ef0ddeb5cd2ffcd546fd5804.image"
+
+[deps]
+
+source_file="res://assets/hero/halberd/armor_reliquary.png"
+dest_files=["res://.godot/imported/armor_reliquary.png-cc434ba0ef0ddeb5cd2ffcd546fd5804.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cgyokhoveywxs"
+path="res://.godot/imported/helm_crown.png-b1f21d634b2cd33c85a3970db1bb71f1.image"
+
+[deps]
+
+source_file="res://assets/hero/thorn/helm_crown.png"
+dest_files=["res://.godot/imported/helm_crown.png-b1f21d634b2cd33c85a3970db1bb71f1.image"]
+
+[params]
+

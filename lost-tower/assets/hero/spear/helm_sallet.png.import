@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://codof436nw3x0"
+path="res://.godot/imported/helm_sallet.png-2b0d07b17bdfcc8f5716c3a14fa6cd40.image"
+
+[deps]
+
+source_file="res://assets/hero/spear/helm_sallet.png"
+dest_files=["res://.godot/imported/helm_sallet.png-2b0d07b17bdfcc8f5716c3a14fa6cd40.image"]
+
+[params]
+

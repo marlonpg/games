@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bju0lt71fclfc"
+path="res://.godot/imported/armor_drowned.png-78fc1a30e559e8b0d37f85b0fff79235.image"
+
+[deps]
+
+source_file="res://assets/hero/gravelamp/armor_drowned.png"
+dest_files=["res://.godot/imported/armor_drowned.png-78fc1a30e559e8b0d37f85b0fff79235.image"]
+
+[params]
+

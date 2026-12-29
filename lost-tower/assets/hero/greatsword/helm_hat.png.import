@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://8rmd3lcicssp"
+path="res://.godot/imported/helm_hat.png-acc8043cc4ef75481b8f4b44911ef742.image"
+
+[deps]
+
+source_file="res://assets/hero/greatsword/helm_hat.png"
+dest_files=["res://.godot/imported/helm_hat.png-acc8043cc4ef75481b8f4b44911ef742.image"]
+
+[params]
+

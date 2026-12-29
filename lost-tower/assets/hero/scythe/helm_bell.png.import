@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://hy37eifw7yar"
+path="res://.godot/imported/helm_bell.png-ca93ede2603b607991943392d6e4ddc2.image"
+
+[deps]
+
+source_file="res://assets/hero/scythe/helm_bell.png"
+dest_files=["res://.godot/imported/helm_bell.png-ca93ede2603b607991943392d6e4ddc2.image"]
+
+[params]
+

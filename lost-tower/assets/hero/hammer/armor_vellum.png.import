@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cykx4c2k8py5w"
+path="res://.godot/imported/armor_vellum.png-780654043620cce56e3a4e744ec3576d.image"
+
+[deps]
+
+source_file="res://assets/hero/hammer/armor_vellum.png"
+dest_files=["res://.godot/imported/armor_vellum.png-780654043620cce56e3a4e744ec3576d.image"]
+
+[params]
+

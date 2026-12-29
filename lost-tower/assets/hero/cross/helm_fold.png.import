@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://ytevm2qgltaa"
+path="res://.godot/imported/helm_fold.png-e63ef548844edd0431af2231c4859b93.image"
+
+[deps]
+
+source_file="res://assets/hero/cross/helm_fold.png"
+dest_files=["res://.godot/imported/helm_fold.png-e63ef548844edd0431af2231c4859b93.image"]
+
+[params]
+

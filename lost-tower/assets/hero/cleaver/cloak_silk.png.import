@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bx2hrgy5ercuy"
+path="res://.godot/imported/cloak_silk.png-2444c8027ba874099f201a41d4bb7b78.image"
+
+[deps]
+
+source_file="res://assets/hero/cleaver/cloak_silk.png"
+dest_files=["res://.godot/imported/cloak_silk.png-2444c8027ba874099f201a41d4bb7b78.image"]
+
+[params]
+

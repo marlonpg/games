@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://i0bh7m8jwiv4"
+path="res://.godot/imported/helm_weld.png-695d6fd4f4c939fcb4ef5a1f4d089b1f.image"
+
+[deps]
+
+source_file="res://assets/hero/crosier/helm_weld.png"
+dest_files=["res://.godot/imported/helm_weld.png-695d6fd4f4c939fcb4ef5a1f4d089b1f.image"]
+
+[params]
+

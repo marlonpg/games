@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dhhg30bq327js"
+path="res://.godot/imported/armor_tower.png-965ed14f513bb61440cc25e57030cef2.image"
+
+[deps]
+
+source_file="res://assets/hero/shovel/armor_tower.png"
+dest_files=["res://.godot/imported/armor_tower.png-965ed14f513bb61440cc25e57030cef2.image"]
+
+[params]
+

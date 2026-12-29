@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://djiolqnhvyd1d"
+path="res://.godot/imported/armor_robe.png-5fe389c1d87500e9d7df87af7f9563fe.image"
+
+[deps]
+
+source_file="res://assets/hero/scythe/armor_robe.png"
+dest_files=["res://.godot/imported/armor_robe.png-5fe389c1d87500e9d7df87af7f9563fe.image"]
+
+[params]
+

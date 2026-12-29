@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bui7pepyctnl7"
+path="res://.godot/imported/boots_soles.png-b23a7d5eb08311c519881ee6641506f5.image"
+
+[deps]
+
+source_file="res://assets/hero/greatsword/boots_soles.png"
+dest_files=["res://.godot/imported/boots_soles.png-b23a7d5eb08311c519881ee6641506f5.image"]
+
+[params]
+

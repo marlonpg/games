@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://e1thyep75002"
+path="res://.godot/imported/boots_march.png-75a7151e7f03ce81b6cd0d45858f30c8.image"
+
+[deps]
+
+source_file="res://assets/hero/beacon/boots_march.png"
+dest_files=["res://.godot/imported/boots_march.png-75a7151e7f03ce81b6cd0d45858f30c8.image"]
+
+[params]
+

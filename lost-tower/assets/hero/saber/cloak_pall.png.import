@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://vvwbnjowoquw"
+path="res://.godot/imported/cloak_pall.png-b6b35fba74b42d1be6d8fa105ff15eb7.image"
+
+[deps]
+
+source_file="res://assets/hero/saber/cloak_pall.png"
+dest_files=["res://.godot/imported/cloak_pall.png-b6b35fba74b42d1be6d8fa105ff15eb7.image"]
+
+[params]
+

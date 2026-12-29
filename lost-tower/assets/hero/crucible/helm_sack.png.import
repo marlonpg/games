@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cvhhd0bf8rsla"
+path="res://.godot/imported/helm_sack.png-ffa9ec2b2eeb36ec75e5fda55d324d99.image"
+
+[deps]
+
+source_file="res://assets/hero/crucible/helm_sack.png"
+dest_files=["res://.godot/imported/helm_sack.png-ffa9ec2b2eeb36ec75e5fda55d324d99.image"]
+
+[params]
+

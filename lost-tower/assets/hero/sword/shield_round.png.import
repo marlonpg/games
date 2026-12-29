@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dsgiuwuydnbps"
+path="res://.godot/imported/shield_round.png-b8522ae249a28c64c1e16c37bcc66ca9.image"
+
+[deps]
+
+source_file="res://assets/hero/sword/shield_round.png"
+dest_files=["res://.godot/imported/shield_round.png-b8522ae249a28c64c1e16c37bcc66ca9.image"]
+
+[params]
+

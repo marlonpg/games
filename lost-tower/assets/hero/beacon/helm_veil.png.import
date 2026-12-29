@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dvwkybhcra0eb"
+path="res://.godot/imported/helm_veil.png-005d572ea55237a24167c1ecb03b88e8.image"
+
+[deps]
+
+source_file="res://assets/hero/beacon/helm_veil.png"
+dest_files=["res://.godot/imported/helm_veil.png-005d572ea55237a24167c1ecb03b88e8.image"]
+
+[params]
+

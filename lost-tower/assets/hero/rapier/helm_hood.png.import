@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bucij3rkak7il"
+path="res://.godot/imported/helm_hood.png-935b6649627a129c503342029bc7c028.image"
+
+[deps]
+
+source_file="res://assets/hero/rapier/helm_hood.png"
+dest_files=["res://.godot/imported/helm_hood.png-935b6649627a129c503342029bc7c028.image"]
+
+[params]
+

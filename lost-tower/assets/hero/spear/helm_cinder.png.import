@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://ccglhmlogdpme"
+path="res://.godot/imported/helm_cinder.png-a9a0c86d8c7e206d5fb6355d30af3145.image"
+
+[deps]
+
+source_file="res://assets/hero/spear/helm_cinder.png"
+dest_files=["res://.godot/imported/helm_cinder.png-a9a0c86d8c7e206d5fb6355d30af3145.image"]
+
+[params]
+

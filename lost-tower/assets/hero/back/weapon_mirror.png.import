@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://b51yymguawgm8"
+path="res://.godot/imported/weapon_mirror.png-1ddcfb6b674b4b1113af1d245fcce0a3.image"
+
+[deps]
+
+source_file="res://assets/hero/back/weapon_mirror.png"
+dest_files=["res://.godot/imported/weapon_mirror.png-1ddcfb6b674b4b1113af1d245fcce0a3.image"]
+
+[params]
+

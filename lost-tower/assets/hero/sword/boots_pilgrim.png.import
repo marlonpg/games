@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bc2h06e8leiik"
+path="res://.godot/imported/boots_pilgrim.png-5722d55e6ed25198085c0541be896a35.image"
+
+[deps]
+
+source_file="res://assets/hero/sword/boots_pilgrim.png"
+dest_files=["res://.godot/imported/boots_pilgrim.png-5722d55e6ed25198085c0541be896a35.image"]
+
+[params]
+

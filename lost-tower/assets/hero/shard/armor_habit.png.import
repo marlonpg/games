@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dtcp7wf22fp8t"
+path="res://.godot/imported/armor_habit.png-0bd1eb8ad42fb1b9058778624a4d364f.image"
+
+[deps]
+
+source_file="res://assets/hero/shard/armor_habit.png"
+dest_files=["res://.godot/imported/armor_habit.png-0bd1eb8ad42fb1b9058778624a4d364f.image"]
+
+[params]
+

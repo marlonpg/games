@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cv0wg0jq5u4pi"
+path="res://.godot/imported/boots_eelskin.png-5eecef5e7c88a2f231966a89b5987b7e.image"
+
+[deps]
+
+source_file="res://assets/hero/sword/boots_eelskin.png"
+dest_files=["res://.godot/imported/boots_eelskin.png-5eecef5e7c88a2f231966a89b5987b7e.image"]
+
+[params]
+

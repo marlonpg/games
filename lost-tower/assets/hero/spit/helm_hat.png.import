@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://d0gpl8w5jftnw"
+path="res://.godot/imported/helm_hat.png-65aa77ce0948b9cc9395a82cc7aec14b.image"
+
+[deps]
+
+source_file="res://assets/hero/spit/helm_hat.png"
+dest_files=["res://.godot/imported/helm_hat.png-65aa77ce0948b9cc9395a82cc7aec14b.image"]
+
+[params]
+

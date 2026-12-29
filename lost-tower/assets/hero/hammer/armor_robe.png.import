@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dli0wddm78tgr"
+path="res://.godot/imported/armor_robe.png-ebadd76ca01f50bfe91b31d9e77476cd.image"
+
+[deps]
+
+source_file="res://assets/hero/hammer/armor_robe.png"
+dest_files=["res://.godot/imported/armor_robe.png-ebadd76ca01f50bfe91b31d9e77476cd.image"]
+
+[params]
+

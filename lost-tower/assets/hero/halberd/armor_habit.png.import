@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dppim2n2m6t3y"
+path="res://.godot/imported/armor_habit.png-8d97b2bd3d7ccfd94ac4787f8b6cdb5c.image"
+
+[deps]
+
+source_file="res://assets/hero/halberd/armor_habit.png"
+dest_files=["res://.godot/imported/armor_habit.png-8d97b2bd3d7ccfd94ac4787f8b6cdb5c.image"]
+
+[params]
+

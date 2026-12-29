@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://vhag0mcwtncw"
+path="res://.godot/imported/armor_bark.png-7f84380fe7bd7a23c174f2a35e9730e8.image"
+
+[deps]
+
+source_file="res://assets/hero/branch/armor_bark.png"
+dest_files=["res://.godot/imported/armor_bark.png-7f84380fe7bd7a23c174f2a35e9730e8.image"]
+
+[params]
+

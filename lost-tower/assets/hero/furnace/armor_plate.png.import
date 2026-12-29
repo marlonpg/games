@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dccm7u5xu6fg4"
+path="res://.godot/imported/armor_plate.png-07ec2601dd75895e183503a3642a66bc.image"
+
+[deps]
+
+source_file="res://assets/hero/furnace/armor_plate.png"
+dest_files=["res://.godot/imported/armor_plate.png-07ec2601dd75895e183503a3642a66bc.image"]
+
+[params]
+

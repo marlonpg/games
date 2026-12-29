@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bap7fprbtec3x"
+path="res://.godot/imported/boots_eelskin.png-cb9ca8287723fae6bdb799efd5e07793.image"
+
+[deps]
+
+source_file="res://assets/hero/shard/boots_eelskin.png"
+dest_files=["res://.godot/imported/boots_eelskin.png-cb9ca8287723fae6bdb799efd5e07793.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://n8l51llklbom"
+path="res://.godot/imported/armor_gown.png-d7422ae5deb6fb678b219e7c94e4f05e.image"
+
+[deps]
+
+source_file="res://assets/hero/hammer/armor_gown.png"
+dest_files=["res://.godot/imported/armor_gown.png-d7422ae5deb6fb678b219e7c94e4f05e.image"]
+
+[params]
+

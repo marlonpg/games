@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dxqxetivay6x5"
+path="res://.godot/imported/armor_shroud.png-15c1b5d2ff88c5d16f7106907ab4fcab.image"
+
+[deps]
+
+source_file="res://assets/hero/branch/armor_shroud.png"
+dest_files=["res://.godot/imported/armor_shroud.png-15c1b5d2ff88c5d16f7106907ab4fcab.image"]
+
+[params]
+

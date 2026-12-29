@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://5p0a2r4m1xl5"
+path="res://.godot/imported/armor_mirror.png-3f0ad47b841313350a31455253b98e0c.image"
+
+[deps]
+
+source_file="res://assets/hero/greatsword/armor_mirror.png"
+dest_files=["res://.godot/imported/armor_mirror.png-3f0ad47b841313350a31455253b98e0c.image"]
+
+[params]
+

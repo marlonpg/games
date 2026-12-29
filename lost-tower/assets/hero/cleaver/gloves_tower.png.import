@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://c2t1fmlotog1q"
+path="res://.godot/imported/gloves_tower.png-f11e0ef07ef283717956f2cdd314d2e7.image"
+
+[deps]
+
+source_file="res://assets/hero/cleaver/gloves_tower.png"
+dest_files=["res://.godot/imported/gloves_tower.png-f11e0ef07ef283717956f2cdd314d2e7.image"]
+
+[params]
+

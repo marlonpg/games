@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cimbj87e6x8p1"
+path="res://.godot/imported/helm_cowl.png-6a96d402227b1cac8611a71e764fd127.image"
+
+[deps]
+
+source_file="res://assets/hero/thorn/helm_cowl.png"
+dest_files=["res://.godot/imported/helm_cowl.png-6a96d402227b1cac8611a71e764fd127.image"]
+
+[params]
+

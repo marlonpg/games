@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://3ojneaecr3ql"
+path="res://.godot/imported/helm_hood.png-c47f4092ede7092c6df721ad25c021e2.image"
+
+[deps]
+
+source_file="res://assets/hero/gravelamp/helm_hood.png"
+dest_files=["res://.godot/imported/helm_hood.png-c47f4092ede7092c6df721ad25c021e2.image"]
+
+[params]
+

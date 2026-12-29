@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dynwdffv60tjj"
+path="res://.godot/imported/armor_barrow.png-3e1f1378f0c57f451b450b21447a59e6.image"
+
+[deps]
+
+source_file="res://assets/hero/splitter/armor_barrow.png"
+dest_files=["res://.godot/imported/armor_barrow.png-3e1f1378f0c57f451b450b21447a59e6.image"]
+
+[params]
+

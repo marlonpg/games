@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://c6fsrwx1j6x54"
+path="res://.godot/imported/cloak_altar.png-704be6efbc4b3ff1282c796b190f10f3.image"
+
+[deps]
+
+source_file="res://assets/hero/maul/cloak_altar.png"
+dest_files=["res://.godot/imported/cloak_altar.png-704be6efbc4b3ff1282c796b190f10f3.image"]
+
+[params]
+

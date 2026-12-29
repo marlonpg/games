@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://ba571wfmseque"
+path="res://.godot/imported/cloak_soot.png-abe8802cdeef1f1df605b6b7eaceb48f.image"
+
+[deps]
+
+source_file="res://assets/hero/beacon/cloak_soot.png"
+dest_files=["res://.godot/imported/cloak_soot.png-abe8802cdeef1f1df605b6b7eaceb48f.image"]
+
+[params]
+

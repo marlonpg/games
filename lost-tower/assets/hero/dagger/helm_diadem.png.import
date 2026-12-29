@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dbd56vtdwvway"
+path="res://.godot/imported/helm_diadem.png-23239fff4fd31a4b506769888d3312ea.image"
+
+[deps]
+
+source_file="res://assets/hero/dagger/helm_diadem.png"
+dest_files=["res://.godot/imported/helm_diadem.png-23239fff4fd31a4b506769888d3312ea.image"]
+
+[params]
+

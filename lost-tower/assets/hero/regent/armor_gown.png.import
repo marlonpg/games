@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dcyfa6inommcc"
+path="res://.godot/imported/armor_gown.png-a7c620f34a7855b515d1abbe28932565.image"
+
+[deps]
+
+source_file="res://assets/hero/regent/armor_gown.png"
+dest_files=["res://.godot/imported/armor_gown.png-a7c620f34a7855b515d1abbe28932565.image"]
+
+[params]
+

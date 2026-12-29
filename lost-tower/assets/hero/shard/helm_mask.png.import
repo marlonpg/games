@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://io3i6ik8mndf"
+path="res://.godot/imported/helm_mask.png-4c669870206f7b91d56d23be8883e301.image"
+
+[deps]
+
+source_file="res://assets/hero/shard/helm_mask.png"
+dest_files=["res://.godot/imported/helm_mask.png-4c669870206f7b91d56d23be8883e301.image"]
+
+[params]
+

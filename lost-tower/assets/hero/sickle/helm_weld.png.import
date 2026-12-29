@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bl8vyg2yehe5o"
+path="res://.godot/imported/helm_weld.png-d86a21ae38351831c3c18f11845ef2a4.image"
+
+[deps]
+
+source_file="res://assets/hero/sickle/helm_weld.png"
+dest_files=["res://.godot/imported/helm_weld.png-d86a21ae38351831c3c18f11845ef2a4.image"]
+
+[params]
+

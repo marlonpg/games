@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cmhey5kb42mi0"
+path="res://.godot/imported/shield_pot.png-dfcd9750b4579cf5b99f9c9a51cb3ed4.image"
+
+[deps]
+
+source_file="res://assets/hero/scythe/shield_pot.png"
+dest_files=["res://.godot/imported/shield_pot.png-dfcd9750b4579cf5b99f9c9a51cb3ed4.image"]
+
+[params]
+

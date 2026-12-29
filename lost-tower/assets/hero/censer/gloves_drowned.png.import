@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://b52h55d42actv"
+path="res://.godot/imported/gloves_drowned.png-c8098f9159b493f270e10a8c3e21eeb1.image"
+
+[deps]
+
+source_file="res://assets/hero/censer/gloves_drowned.png"
+dest_files=["res://.godot/imported/gloves_drowned.png-c8098f9159b493f270e10a8c3e21eeb1.image"]
+
+[params]
+

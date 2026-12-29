@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://b61uwrfp58l01"
+path="res://.godot/imported/armor_brigand.png-2d043b42744494733c751ce8374dfa09.image"
+
+[deps]
+
+source_file="res://assets/hero/crosier/armor_brigand.png"
+dest_files=["res://.godot/imported/armor_brigand.png-2d043b42744494733c751ce8374dfa09.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://jxjwaoh322s1"
+path="res://.godot/imported/armor_bark.png-7b8b3337cc4d6ed58ab5f5b6f3abc2db.image"
+
+[deps]
+
+source_file="res://assets/hero/sickle/armor_bark.png"
+dest_files=["res://.godot/imported/armor_bark.png-7b8b3337cc4d6ed58ab5f5b6f3abc2db.image"]
+
+[params]
+

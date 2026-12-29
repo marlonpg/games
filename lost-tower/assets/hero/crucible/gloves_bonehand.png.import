@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://c718fpslota01"
+path="res://.godot/imported/gloves_bonehand.png-d578cd1293ae0fa9813fc1468d11e29b.image"
+
+[deps]
+
+source_file="res://assets/hero/crucible/gloves_bonehand.png"
+dest_files=["res://.godot/imported/gloves_bonehand.png-d578cd1293ae0fa9813fc1468d11e29b.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bt4px7jjrg3lb"
+path="res://.godot/imported/boots_rags.png-db25a484ac00b8db022540580470971d.image"
+
+[deps]
+
+source_file="res://assets/hero/saber/boots_rags.png"
+dest_files=["res://.godot/imported/boots_rags.png-db25a484ac00b8db022540580470971d.image"]
+
+[params]
+

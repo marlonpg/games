@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bdbkxs4cbdxq5"
+path="res://.godot/imported/armor_reliquary.png-99a6931ac05f52c3598546a7d95ff71d.image"
+
+[deps]
+
+source_file="res://assets/hero/saber/armor_reliquary.png"
+dest_files=["res://.godot/imported/armor_reliquary.png-99a6931ac05f52c3598546a7d95ff71d.image"]
+
+[params]
+

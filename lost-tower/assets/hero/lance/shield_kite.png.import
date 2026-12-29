@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cer3vogkopyal"
+path="res://.godot/imported/shield_kite.png-4263f9f6e6ae6cd5bc64f6bce83bb7b1.image"
+
+[deps]
+
+source_file="res://assets/hero/lance/shield_kite.png"
+dest_files=["res://.godot/imported/shield_kite.png-4263f9f6e6ae6cd5bc64f6bce83bb7b1.image"]
+
+[params]
+

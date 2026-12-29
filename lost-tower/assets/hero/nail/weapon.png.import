@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://gmf156pm6w6i"
+path="res://.godot/imported/weapon.png-d3acd7bb95cb3d1786ba1ed764491348.image"
+
+[deps]
+
+source_file="res://assets/hero/nail/weapon.png"
+dest_files=["res://.godot/imported/weapon.png-d3acd7bb95cb3d1786ba1ed764491348.image"]
+
+[params]
+

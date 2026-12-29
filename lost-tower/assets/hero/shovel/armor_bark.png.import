@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://btndta8frny08"
+path="res://.godot/imported/armor_bark.png-1bd3ac3a6cb798b724cf9ec95c0d5e0c.image"
+
+[deps]
+
+source_file="res://assets/hero/shovel/armor_bark.png"
+dest_files=["res://.godot/imported/armor_bark.png-1bd3ac3a6cb798b724cf9ec95c0d5e0c.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bmkt138v7s5yq"
+path="res://.godot/imported/helm_sallet.png-97945f0f2d00d4f9cdfdbdaf169286b3.image"
+
+[deps]
+
+source_file="res://assets/hero/greatsword/helm_sallet.png"
+dest_files=["res://.godot/imported/helm_sallet.png-97945f0f2d00d4f9cdfdbdaf169286b3.image"]
+
+[params]
+

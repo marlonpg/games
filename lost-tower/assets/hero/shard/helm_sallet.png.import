@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://b4kllysf2qhbe"
+path="res://.godot/imported/helm_sallet.png-218ac8b37ce5379ccd418c9fc9c835b1.image"
+
+[deps]
+
+source_file="res://assets/hero/shard/helm_sallet.png"
+dest_files=["res://.godot/imported/helm_sallet.png-218ac8b37ce5379ccd418c9fc9c835b1.image"]
+
+[params]
+

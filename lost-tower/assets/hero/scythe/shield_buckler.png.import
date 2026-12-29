@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://ojswq8qu1cv1"
+path="res://.godot/imported/shield_buckler.png-6ce2b1792286eafabb1f5fbd6cea3142.image"
+
+[deps]
+
+source_file="res://assets/hero/scythe/shield_buckler.png"
+dest_files=["res://.godot/imported/shield_buckler.png-6ce2b1792286eafabb1f5fbd6cea3142.image"]
+
+[params]
+

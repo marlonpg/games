@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dmxuh56ggpdd4"
+path="res://.godot/imported/gloves_rags.png-287bf1dd5e36e07381fdc2e9317c0036.image"
+
+[deps]
+
+source_file="res://assets/hero/sword/gloves_rags.png"
+dest_files=["res://.godot/imported/gloves_rags.png-287bf1dd5e36e07381fdc2e9317c0036.image"]
+
+[params]
+

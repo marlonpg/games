@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://7gh14lnt2qqf"
+path="res://.godot/imported/cloak_red.png-dc7c536920365b988ee06f3afde3d79f.image"
+
+[deps]
+
+source_file="res://assets/hero/shovel/cloak_red.png"
+dest_files=["res://.godot/imported/cloak_red.png-dc7c536920365b988ee06f3afde3d79f.image"]
+
+[params]
+

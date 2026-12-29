@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://chdr7dfmqs81k"
+path="res://.godot/imported/gloves_iron.png-429c7ea4adcc469f5f447e911505ce5f.image"
+
+[deps]
+
+source_file="res://assets/hero/gravelamp/gloves_iron.png"
+dest_files=["res://.godot/imported/gloves_iron.png-429c7ea4adcc469f5f447e911505ce5f.image"]
+
+[params]
+

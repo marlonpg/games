@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dauwbeyt82f0e"
+path="res://.godot/imported/shield_round.png-b66845bd3bc9261b32b4ee280b4ef873.image"
+
+[deps]
+
+source_file="res://assets/hero/spear/shield_round.png"
+dest_files=["res://.godot/imported/shield_round.png-b66845bd3bc9261b32b4ee280b4ef873.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://c8s28a08c0w0x"
+path="res://.godot/imported/helm_veil.png-8977d98d5408becdbd2a4bf3831dd465.image"
+
+[deps]
+
+source_file="res://assets/hero/dagger/helm_veil.png"
+dest_files=["res://.godot/imported/helm_veil.png-8977d98d5408becdbd2a4bf3831dd465.image"]
+
+[params]
+

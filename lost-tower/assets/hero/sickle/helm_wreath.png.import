@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://d051d5vcm7728"
+path="res://.godot/imported/helm_wreath.png-3aadac8e6dfe8a35313436ccaaef98c3.image"
+
+[deps]
+
+source_file="res://assets/hero/sickle/helm_wreath.png"
+dest_files=["res://.godot/imported/helm_wreath.png-3aadac8e6dfe8a35313436ccaaef98c3.image"]
+
+[params]
+

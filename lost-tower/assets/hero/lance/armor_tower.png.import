@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://2c851oebjf0f"
+path="res://.godot/imported/armor_tower.png-2cda83191425cdd62f49ff224eb2f3e8.image"
+
+[deps]
+
+source_file="res://assets/hero/lance/armor_tower.png"
+dest_files=["res://.godot/imported/armor_tower.png-2cda83191425cdd62f49ff224eb2f3e8.image"]
+
+[params]
+

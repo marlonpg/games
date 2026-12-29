@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://butc36sgk8n7c"
+path="res://.godot/imported/helm_halo.png-d500e12cc40503fe6ed207cb3501a7dd.image"
+
+[deps]
+
+source_file="res://assets/hero/maul/helm_halo.png"
+dest_files=["res://.godot/imported/helm_halo.png-d500e12cc40503fe6ed207cb3501a7dd.image"]
+
+[params]
+

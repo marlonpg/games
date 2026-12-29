@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://c8myhdjnvujw"
+path="res://.godot/imported/armor_margin.png-5ca320aa2fe3f22c4af22cd6b3d891f4.image"
+
+[deps]
+
+source_file="res://assets/hero/cross/armor_margin.png"
+dest_files=["res://.godot/imported/armor_margin.png-5ca320aa2fe3f22c4af22cd6b3d891f4.image"]
+
+[params]
+

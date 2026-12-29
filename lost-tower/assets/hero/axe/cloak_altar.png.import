@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cgexx1r7mg58p"
+path="res://.godot/imported/cloak_altar.png-c24f269ca793bde556dd2f6e83145126.image"
+
+[deps]
+
+source_file="res://assets/hero/axe/cloak_altar.png"
+dest_files=["res://.godot/imported/cloak_altar.png-c24f269ca793bde556dd2f6e83145126.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://c3pawuyfq0o5v"
+path="res://.godot/imported/cloak_silk.png-eaf7f2bdd9e7535e2d8dbf37943a612b.image"
+
+[deps]
+
+source_file="res://assets/hero/sickle/cloak_silk.png"
+dest_files=["res://.godot/imported/cloak_silk.png-eaf7f2bdd9e7535e2d8dbf37943a612b.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://ddokgk701ks1w"
+path="res://.godot/imported/armor_robe.png-d0d2a3cb7f7eea59d53fd5b2a2a94ee1.image"
+
+[deps]
+
+source_file="res://assets/hero/stake/armor_robe.png"
+dest_files=["res://.godot/imported/armor_robe.png-d0d2a3cb7f7eea59d53fd5b2a2a94ee1.image"]
+
+[params]
+

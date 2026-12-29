@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://rm0clft8yw5a"
+path="res://.godot/imported/helm_bell.png-79e89f854575a3bf7b54a56372612f50.image"
+
+[deps]
+
+source_file="res://assets/hero/sickle/helm_bell.png"
+dest_files=["res://.godot/imported/helm_bell.png-79e89f854575a3bf7b54a56372612f50.image"]
+
+[params]
+

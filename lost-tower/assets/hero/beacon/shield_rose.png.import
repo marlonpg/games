@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cb1twh6n2a3vt"
+path="res://.godot/imported/shield_rose.png-289ff83adbaa349266314042ed5cf496.image"
+
+[deps]
+
+source_file="res://assets/hero/beacon/shield_rose.png"
+dest_files=["res://.godot/imported/shield_rose.png-289ff83adbaa349266314042ed5cf496.image"]
+
+[params]
+

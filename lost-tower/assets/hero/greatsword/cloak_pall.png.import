@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://b1kusqr74ankc"
+path="res://.godot/imported/cloak_pall.png-4eaf789ad12727818fbb9687aecedd34.image"
+
+[deps]
+
+source_file="res://assets/hero/greatsword/cloak_pall.png"
+dest_files=["res://.godot/imported/cloak_pall.png-4eaf789ad12727818fbb9687aecedd34.image"]
+
+[params]
+

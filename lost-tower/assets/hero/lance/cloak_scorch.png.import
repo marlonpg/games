@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dw6i5y5polfb4"
+path="res://.godot/imported/cloak_scorch.png-ac595486c72ec6af80280d0b2cf3353f.image"
+
+[deps]
+
+source_file="res://assets/hero/lance/cloak_scorch.png"
+dest_files=["res://.godot/imported/cloak_scorch.png-ac595486c72ec6af80280d0b2cf3353f.image"]
+
+[params]
+

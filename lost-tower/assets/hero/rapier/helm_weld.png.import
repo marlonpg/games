@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://b1u5t7mofrnx6"
+path="res://.godot/imported/helm_weld.png-40b5701ebaacf9927dbe3aa6a8569a0e.image"
+
+[deps]
+
+source_file="res://assets/hero/rapier/helm_weld.png"
+dest_files=["res://.godot/imported/helm_weld.png-40b5701ebaacf9927dbe3aa6a8569a0e.image"]
+
+[params]
+

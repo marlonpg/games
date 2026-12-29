@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://j1spkjwbuduv"
+path="res://.godot/imported/gloves_root.png-e734a8f3da83555a8ac8f16a5f39a18b.image"
+
+[deps]
+
+source_file="res://assets/hero/candle/gloves_root.png"
+dest_files=["res://.godot/imported/gloves_root.png-e734a8f3da83555a8ac8f16a5f39a18b.image"]
+
+[params]
+

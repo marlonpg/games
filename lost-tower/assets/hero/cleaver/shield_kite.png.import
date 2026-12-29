@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dr14q0rkhv580"
+path="res://.godot/imported/shield_kite.png-04f077c77a1d17ece7f068877648c52d.image"
+
+[deps]
+
+source_file="res://assets/hero/cleaver/shield_kite.png"
+dest_files=["res://.godot/imported/shield_kite.png-04f077c77a1d17ece7f068877648c52d.image"]
+
+[params]
+

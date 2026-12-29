@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dnk7j0gblrsyo"
+path="res://.godot/imported/boots_soles.png-6bb2f59110027d14d6ae505f07bcb7d5.image"
+
+[deps]
+
+source_file="res://assets/hero/candle/boots_soles.png"
+dest_files=["res://.godot/imported/boots_soles.png-6bb2f59110027d14d6ae505f07bcb7d5.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bbsqmbcoiysn6"
+path="res://.godot/imported/gloves_leather.png-0b3463aff8d068ffc9198f11c821cd5a.image"
+
+[deps]
+
+source_file="res://assets/hero/rapier/gloves_leather.png"
+dest_files=["res://.godot/imported/gloves_leather.png-0b3463aff8d068ffc9198f11c821cd5a.image"]
+
+[params]
+

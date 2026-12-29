@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://db8c35v75sjiu"
+path="res://.godot/imported/armor_apron.png-fdf2b81b7a82d934089b810238a92fea.image"
+
+[deps]
+
+source_file="res://assets/hero/crosier/armor_apron.png"
+dest_files=["res://.godot/imported/armor_apron.png-fdf2b81b7a82d934089b810238a92fea.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cwyuav6i183s0"
+path="res://.godot/imported/armor_apron.png-b0831fdf0a550bf5b601c1b98e9c4cce.image"
+
+[deps]
+
+source_file="res://assets/hero/splitter/armor_apron.png"
+dest_files=["res://.godot/imported/armor_apron.png-b0831fdf0a550bf5b601c1b98e9c4cce.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://5f2vhcbnawuw"
+path="res://.godot/imported/helm_wreath.png-d5c782fc2ae7f10380ce5e2fb2a2b189.image"
+
+[deps]
+
+source_file="res://assets/hero/brand/helm_wreath.png"
+dest_files=["res://.godot/imported/helm_wreath.png-d5c782fc2ae7f10380ce5e2fb2a2b189.image"]
+
+[params]
+

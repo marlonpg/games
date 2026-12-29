@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cg705rmxehel5"
+path="res://.godot/imported/weapon.png-80d6661d5b9118d56c46e4722b25caba.image"
+
+[deps]
+
+source_file="res://assets/hero/shovel/weapon.png"
+dest_files=["res://.godot/imported/weapon.png-80d6661d5b9118d56c46e4722b25caba.image"]
+
+[params]
+

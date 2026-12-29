@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://d3elytnjaendh"
+path="res://.godot/imported/armor_plate.png-7373126865de1f2f1bd3c3b95e07ea2f.image"
+
+[deps]
+
+source_file="res://assets/hero/dagger/armor_plate.png"
+dest_files=["res://.godot/imported/armor_plate.png-7373126865de1f2f1bd3c3b95e07ea2f.image"]
+
+[params]
+

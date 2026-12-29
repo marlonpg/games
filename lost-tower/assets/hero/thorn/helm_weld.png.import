@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://1p3h27cm55u8"
+path="res://.godot/imported/helm_weld.png-b989929d90e72ca1b819588e91a0f49b.image"
+
+[deps]
+
+source_file="res://assets/hero/thorn/helm_weld.png"
+dest_files=["res://.godot/imported/helm_weld.png-b989929d90e72ca1b819588e91a0f49b.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bwrjk13fjpyko"
+path="res://.godot/imported/armor_drowned.png-90f2f3706867a832510c9fdeefc17c06.image"
+
+[deps]
+
+source_file="res://assets/hero/halberd/armor_drowned.png"
+dest_files=["res://.godot/imported/armor_drowned.png-90f2f3706867a832510c9fdeefc17c06.image"]
+
+[params]
+

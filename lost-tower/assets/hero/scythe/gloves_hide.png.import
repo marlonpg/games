@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://c4q5m02jsbbyt"
+path="res://.godot/imported/gloves_hide.png-b55a469688c85d178966ef52fc38a3fd.image"
+
+[deps]
+
+source_file="res://assets/hero/scythe/gloves_hide.png"
+dest_files=["res://.godot/imported/gloves_hide.png-b55a469688c85d178966ef52fc38a3fd.image"]
+
+[params]
+

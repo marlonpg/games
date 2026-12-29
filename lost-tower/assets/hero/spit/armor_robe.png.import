@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://c6sxcxk62h5u6"
+path="res://.godot/imported/armor_robe.png-d7ca955edaeb34a550a21a605e003754.image"
+
+[deps]
+
+source_file="res://assets/hero/spit/armor_robe.png"
+dest_files=["res://.godot/imported/armor_robe.png-d7ca955edaeb34a550a21a605e003754.image"]
+
+[params]
+

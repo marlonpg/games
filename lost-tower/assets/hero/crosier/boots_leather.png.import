@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://ck43eybhyow2d"
+path="res://.godot/imported/boots_leather.png-7be48b8a2abaa3f03099ede551a9c5f0.image"
+
+[deps]
+
+source_file="res://assets/hero/crosier/boots_leather.png"
+dest_files=["res://.godot/imported/boots_leather.png-7be48b8a2abaa3f03099ede551a9c5f0.image"]
+
+[params]
+

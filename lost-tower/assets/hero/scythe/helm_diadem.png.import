@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bdwqrm66c4tkp"
+path="res://.godot/imported/helm_diadem.png-1f70a377ed5e46159ccdebb91b94d9d1.image"
+
+[deps]
+
+source_file="res://assets/hero/scythe/helm_diadem.png"
+dest_files=["res://.godot/imported/helm_diadem.png-1f70a377ed5e46159ccdebb91b94d9d1.image"]
+
+[params]
+

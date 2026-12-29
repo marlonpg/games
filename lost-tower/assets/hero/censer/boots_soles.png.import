@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bbiog5o6saogl"
+path="res://.godot/imported/boots_soles.png-fc0a00f4d121832cfd7317a7ffbdfc1e.image"
+
+[deps]
+
+source_file="res://assets/hero/censer/boots_soles.png"
+dest_files=["res://.godot/imported/boots_soles.png-fc0a00f4d121832cfd7317a7ffbdfc1e.image"]
+
+[params]
+

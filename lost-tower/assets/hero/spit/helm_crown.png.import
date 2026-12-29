@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://b62i10tapdpoc"
+path="res://.godot/imported/helm_crown.png-e784ad2aadd1574648d0e8b7bbe016e5.image"
+
+[deps]
+
+source_file="res://assets/hero/spit/helm_crown.png"
+dest_files=["res://.godot/imported/helm_crown.png-e784ad2aadd1574648d0e8b7bbe016e5.image"]
+
+[params]
+

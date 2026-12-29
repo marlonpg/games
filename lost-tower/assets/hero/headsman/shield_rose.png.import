@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://damx0a557dtbj"
+path="res://.godot/imported/shield_rose.png-f04d0aea072f12d29fb696cf7f3ca440.image"
+
+[deps]
+
+source_file="res://assets/hero/headsman/shield_rose.png"
+dest_files=["res://.godot/imported/shield_rose.png-f04d0aea072f12d29fb696cf7f3ca440.image"]
+
+[params]
+

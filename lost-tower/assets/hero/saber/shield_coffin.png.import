@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://xborkqxnml6s"
+path="res://.godot/imported/shield_coffin.png-6735aa523d9e4d9cea952b6e2dbbf20e.image"
+
+[deps]
+
+source_file="res://assets/hero/saber/shield_coffin.png"
+dest_files=["res://.godot/imported/shield_coffin.png-6735aa523d9e4d9cea952b6e2dbbf20e.image"]
+
+[params]
+

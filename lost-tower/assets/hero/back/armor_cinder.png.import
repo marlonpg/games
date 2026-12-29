@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://b5g6jfi21kbad"
+path="res://.godot/imported/armor_cinder.png-bb3c49644c0c728bd284dc927abc3e25.image"
+
+[deps]
+
+source_file="res://assets/hero/back/armor_cinder.png"
+dest_files=["res://.godot/imported/armor_cinder.png-bb3c49644c0c728bd284dc927abc3e25.image"]
+
+[params]
+

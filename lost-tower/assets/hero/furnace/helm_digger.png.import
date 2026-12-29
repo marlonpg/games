@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bu44gbsrkce4s"
+path="res://.godot/imported/helm_digger.png-f68d90c757b45b13b650e2afbf513a76.image"
+
+[deps]
+
+source_file="res://assets/hero/furnace/helm_digger.png"
+dest_files=["res://.godot/imported/helm_digger.png-f68d90c757b45b13b650e2afbf513a76.image"]
+
+[params]
+

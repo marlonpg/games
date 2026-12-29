@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://db254r8y2gyea"
+path="res://.godot/imported/boots_root.png-0a9501b53ec85c5c1f8dfabae47d9657.image"
+
+[deps]
+
+source_file="res://assets/hero/spit/boots_root.png"
+dest_files=["res://.godot/imported/boots_root.png-0a9501b53ec85c5c1f8dfabae47d9657.image"]
+
+[params]
+

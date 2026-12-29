@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://d3w5xhj542nu"
+path="res://.godot/imported/armor_chaplain.png-43c7d0d1e6e38cb60dd6a8e4ed3c8556.image"
+
+[deps]
+
+source_file="res://assets/hero/saber/armor_chaplain.png"
+dest_files=["res://.godot/imported/armor_chaplain.png-43c7d0d1e6e38cb60dd6a8e4ed3c8556.image"]
+
+[params]
+

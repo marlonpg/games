@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://lcftmr4nn7cv"
+path="res://.godot/imported/armor_shroud.png-58101aa39b238119718219918449a68c.image"
+
+[deps]
+
+source_file="res://assets/hero/saber/armor_shroud.png"
+dest_files=["res://.godot/imported/armor_shroud.png-58101aa39b238119718219918449a68c.image"]
+
+[params]
+

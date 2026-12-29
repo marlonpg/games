@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://ckphews8uswkq"
+path="res://.godot/imported/helm_wreath.png-f90f45fc186cff11222ab942d25c709d.image"
+
+[deps]
+
+source_file="res://assets/hero/halberd/helm_wreath.png"
+dest_files=["res://.godot/imported/helm_wreath.png-f90f45fc186cff11222ab942d25c709d.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://6bpkh01xxfh7"
+path="res://.godot/imported/armor_vestment.png-24483929cba400797551ec9f3b77f9cd.image"
+
+[deps]
+
+source_file="res://assets/hero/sickle/armor_vestment.png"
+dest_files=["res://.godot/imported/armor_vestment.png-24483929cba400797551ec9f3b77f9cd.image"]
+
+[params]
+

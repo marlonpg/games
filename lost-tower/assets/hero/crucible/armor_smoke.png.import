@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://efr1hsiaxxw5"
+path="res://.godot/imported/armor_smoke.png-c31e81f1b36c14b4ad36f8955b0bf38d.image"
+
+[deps]
+
+source_file="res://assets/hero/crucible/armor_smoke.png"
+dest_files=["res://.godot/imported/armor_smoke.png-c31e81f1b36c14b4ad36f8955b0bf38d.image"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cwed6rakx7v4a"
+path="res://.godot/imported/cloak_moss.png-4c9f4a1d6320f76759262d82afba0ed3.image"
+
+[deps]
+
+source_file="res://assets/hero/spade/cloak_moss.png"
+dest_files=["res://.godot/imported/cloak_moss.png-4c9f4a1d6320f76759262d82afba0ed3.image"]
+
+[params]
+

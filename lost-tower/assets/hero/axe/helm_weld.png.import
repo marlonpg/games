@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bytsyndpldhjf"
+path="res://.godot/imported/helm_weld.png-6eaee791660168565cd4ee42c4b7056b.image"
+
+[deps]
+
+source_file="res://assets/hero/axe/helm_weld.png"
+dest_files=["res://.godot/imported/helm_weld.png-6eaee791660168565cd4ee42c4b7056b.image"]
+
+[params]
+

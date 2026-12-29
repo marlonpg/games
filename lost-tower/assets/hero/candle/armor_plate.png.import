@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://sjwe1te1uy80"
+path="res://.godot/imported/armor_plate.png-737463a4d550c2750fdcb65db62c7d7c.image"
+
+[deps]
+
+source_file="res://assets/hero/candle/armor_plate.png"
+dest_files=["res://.godot/imported/armor_plate.png-737463a4d550c2750fdcb65db62c7d7c.image"]
+
+[params]
+

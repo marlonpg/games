@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://8qk5yx7wsblm"
+path="res://.godot/imported/armor_vellum.png-6a182f38e53a521eee2aaca0287ca59f.image"
+
+[deps]
+
+source_file="res://assets/hero/crosier/armor_vellum.png"
+dest_files=["res://.godot/imported/armor_vellum.png-6a182f38e53a521eee2aaca0287ca59f.image"]
+
+[params]
+

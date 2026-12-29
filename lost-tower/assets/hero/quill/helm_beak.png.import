@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bnfa3cas1aonb"
+path="res://.godot/imported/helm_beak.png-a6d920bdf04944a21548315eaafce3d7.image"
+
+[deps]
+
+source_file="res://assets/hero/quill/helm_beak.png"
+dest_files=["res://.godot/imported/helm_beak.png-a6d920bdf04944a21548315eaafce3d7.image"]
+
+[params]
+

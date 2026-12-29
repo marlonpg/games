@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://bvc0yxq3evt3g"
+path="res://.godot/imported/cloak_pall.png-9edea41ae84bc1c4957f36562b82e293.image"
+
+[deps]
+
+source_file="res://assets/hero/cross/cloak_pall.png"
+dest_files=["res://.godot/imported/cloak_pall.png-9edea41ae84bc1c4957f36562b82e293.image"]
+
+[params]
+
