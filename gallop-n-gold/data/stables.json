@@ -1,0 +1,92 @@
+[
+ {
+  "name": "Blackwater Racing",
+  "owner": "Vivian Blackwater",
+  "silk": "chevrons",
+  "a": "2a2436",
+  "b": "d83c44",
+  "cap": "d83c44",
+  "style": "front"
+ },
+ {
+  "name": "Sunny Creek",
+  "owner": "Earl Tibbs",
+  "silk": "spots",
+  "a": "f4c840",
+  "b": "3c60bc",
+  "cap": "f4c840",
+  "style": "stalker"
+ },
+ {
+  "name": "Hollow Pine",
+  "owner": "Greta Holm",
+  "silk": "hoops",
+  "a": "2f8a4c",
+  "b": "f6f4ea",
+  "cap": "2f8a4c",
+  "style": "closer"
+ },
+ {
+  "name": "Redstone Ranch",
+  "owner": "Buck Ferris",
+  "silk": "halves",
+  "a": "c83436",
+  "b": "f6f4ea",
+  "cap": "c83436",
+  "style": "front"
+ },
+ {
+  "name": "Lavender Hill",
+  "owner": "Odette Lam",
+  "silk": "star",
+  "a": "7850ac",
+  "b": "fce878",
+  "cap": "f488a0",
+  "style": "closer"
+ },
+ {
+  "name": "Copper Kettle",
+  "owner": "Sam Osei",
+  "silk": "checks",
+  "a": "e47c2c",
+  "b": "2a2436",
+  "cap": "e47c2c",
+  "style": "stalker"
+ },
+ {
+  "name": "Silverline Stud",
+  "owner": "Ivor Kane",
+  "silk": "stripes",
+  "a": "a8b8c0",
+  "b": "28446a",
+  "cap": "28446a",
+  "style": "front"
+ },
+ {
+  "name": "Marigold Farm",
+  "owner": "Pilar Soto",
+  "silk": "sash",
+  "a": "f488a0",
+  "b": "f6f4ea",
+  "cap": "dc5c80",
+  "style": "stalker"
+ },
+ {
+  "name": "Northwind",
+  "owner": "Astrid Bell",
+  "silk": "quarters",
+  "a": "5cb0dc",
+  "b": "f6f4ea",
+  "cap": "5cb0dc",
+  "style": "closer"
+ },
+ {
+  "name": "Old Mill",
+  "owner": "Jonah Pike",
+  "silk": "plain",
+  "a": "7c4028",
+  "b": "ecc868",
+  "cap": "ecc868",
+  "style": "stalker"
+ }
+]

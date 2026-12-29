@@ -1,0 +1,2061 @@
+{ "frames": [
+   {
+    "filename": "quarter_ranch 0.aseprite",
+    "frame": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 1.aseprite",
+    "frame": { "x": 96, "y": 0, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 2.aseprite",
+    "frame": { "x": 192, "y": 0, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 3.aseprite",
+    "frame": { "x": 288, "y": 0, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 4.aseprite",
+    "frame": { "x": 384, "y": 0, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 5.aseprite",
+    "frame": { "x": 480, "y": 0, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 6.aseprite",
+    "frame": { "x": 576, "y": 0, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 7.aseprite",
+    "frame": { "x": 672, "y": 0, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 8.aseprite",
+    "frame": { "x": 768, "y": 0, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 9.aseprite",
+    "frame": { "x": 864, "y": 0, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 10.aseprite",
+    "frame": { "x": 960, "y": 0, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 11.aseprite",
+    "frame": { "x": 1056, "y": 0, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 12.aseprite",
+    "frame": { "x": 1152, "y": 0, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 13.aseprite",
+    "frame": { "x": 1248, "y": 0, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 14.aseprite",
+    "frame": { "x": 1344, "y": 0, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 15.aseprite",
+    "frame": { "x": 1440, "y": 0, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 16.aseprite",
+    "frame": { "x": 1536, "y": 0, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 17.aseprite",
+    "frame": { "x": 1632, "y": 0, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 18.aseprite",
+    "frame": { "x": 1728, "y": 0, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 19.aseprite",
+    "frame": { "x": 1824, "y": 0, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 20.aseprite",
+    "frame": { "x": 1920, "y": 0, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 21.aseprite",
+    "frame": { "x": 2016, "y": 0, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 22.aseprite",
+    "frame": { "x": 2112, "y": 0, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 23.aseprite",
+    "frame": { "x": 2208, "y": 0, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 24.aseprite",
+    "frame": { "x": 2304, "y": 0, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 25.aseprite",
+    "frame": { "x": 2400, "y": 0, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 26.aseprite",
+    "frame": { "x": 2496, "y": 0, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 27.aseprite",
+    "frame": { "x": 2592, "y": 0, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 28.aseprite",
+    "frame": { "x": 0, "y": 90, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 29.aseprite",
+    "frame": { "x": 96, "y": 90, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 30.aseprite",
+    "frame": { "x": 192, "y": 90, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 31.aseprite",
+    "frame": { "x": 288, "y": 90, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 32.aseprite",
+    "frame": { "x": 384, "y": 90, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 33.aseprite",
+    "frame": { "x": 480, "y": 90, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 34.aseprite",
+    "frame": { "x": 576, "y": 90, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 35.aseprite",
+    "frame": { "x": 672, "y": 90, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 36.aseprite",
+    "frame": { "x": 768, "y": 90, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 37.aseprite",
+    "frame": { "x": 864, "y": 90, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 38.aseprite",
+    "frame": { "x": 960, "y": 90, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 39.aseprite",
+    "frame": { "x": 1056, "y": 90, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 40.aseprite",
+    "frame": { "x": 1152, "y": 90, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 41.aseprite",
+    "frame": { "x": 1248, "y": 90, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 42.aseprite",
+    "frame": { "x": 1344, "y": 90, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 43.aseprite",
+    "frame": { "x": 1440, "y": 90, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 44.aseprite",
+    "frame": { "x": 1536, "y": 90, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 45.aseprite",
+    "frame": { "x": 1632, "y": 90, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 46.aseprite",
+    "frame": { "x": 1728, "y": 90, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 47.aseprite",
+    "frame": { "x": 1824, "y": 90, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 48.aseprite",
+    "frame": { "x": 1920, "y": 90, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 49.aseprite",
+    "frame": { "x": 2016, "y": 90, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 50.aseprite",
+    "frame": { "x": 2112, "y": 90, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 51.aseprite",
+    "frame": { "x": 2208, "y": 90, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 52.aseprite",
+    "frame": { "x": 2304, "y": 90, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 53.aseprite",
+    "frame": { "x": 2400, "y": 90, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 54.aseprite",
+    "frame": { "x": 2496, "y": 90, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 55.aseprite",
+    "frame": { "x": 2592, "y": 90, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 56.aseprite",
+    "frame": { "x": 0, "y": 180, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 57.aseprite",
+    "frame": { "x": 96, "y": 180, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 58.aseprite",
+    "frame": { "x": 192, "y": 180, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 59.aseprite",
+    "frame": { "x": 288, "y": 180, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 60.aseprite",
+    "frame": { "x": 384, "y": 180, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 61.aseprite",
+    "frame": { "x": 480, "y": 180, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 62.aseprite",
+    "frame": { "x": 576, "y": 180, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 63.aseprite",
+    "frame": { "x": 672, "y": 180, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 64.aseprite",
+    "frame": { "x": 768, "y": 180, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 65.aseprite",
+    "frame": { "x": 864, "y": 180, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 66.aseprite",
+    "frame": { "x": 960, "y": 180, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 67.aseprite",
+    "frame": { "x": 1056, "y": 180, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 68.aseprite",
+    "frame": { "x": 1152, "y": 180, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 69.aseprite",
+    "frame": { "x": 1248, "y": 180, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 70.aseprite",
+    "frame": { "x": 1344, "y": 180, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 71.aseprite",
+    "frame": { "x": 1440, "y": 180, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 72.aseprite",
+    "frame": { "x": 1536, "y": 180, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 73.aseprite",
+    "frame": { "x": 1632, "y": 180, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 74.aseprite",
+    "frame": { "x": 1728, "y": 180, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 75.aseprite",
+    "frame": { "x": 1824, "y": 180, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 76.aseprite",
+    "frame": { "x": 1920, "y": 180, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 77.aseprite",
+    "frame": { "x": 2016, "y": 180, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 78.aseprite",
+    "frame": { "x": 2112, "y": 180, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 79.aseprite",
+    "frame": { "x": 2208, "y": 180, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 80.aseprite",
+    "frame": { "x": 2304, "y": 180, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 81.aseprite",
+    "frame": { "x": 2400, "y": 180, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 82.aseprite",
+    "frame": { "x": 2496, "y": 180, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 83.aseprite",
+    "frame": { "x": 2592, "y": 180, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 84.aseprite",
+    "frame": { "x": 0, "y": 270, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 85.aseprite",
+    "frame": { "x": 96, "y": 270, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 86.aseprite",
+    "frame": { "x": 192, "y": 270, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 87.aseprite",
+    "frame": { "x": 288, "y": 270, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 88.aseprite",
+    "frame": { "x": 384, "y": 270, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 89.aseprite",
+    "frame": { "x": 480, "y": 270, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 90.aseprite",
+    "frame": { "x": 576, "y": 270, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 91.aseprite",
+    "frame": { "x": 672, "y": 270, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 92.aseprite",
+    "frame": { "x": 768, "y": 270, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 93.aseprite",
+    "frame": { "x": 864, "y": 270, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 94.aseprite",
+    "frame": { "x": 960, "y": 270, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 95.aseprite",
+    "frame": { "x": 1056, "y": 270, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 96.aseprite",
+    "frame": { "x": 1152, "y": 270, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 97.aseprite",
+    "frame": { "x": 1248, "y": 270, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 98.aseprite",
+    "frame": { "x": 1344, "y": 270, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 99.aseprite",
+    "frame": { "x": 1440, "y": 270, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 100.aseprite",
+    "frame": { "x": 1536, "y": 270, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 101.aseprite",
+    "frame": { "x": 1632, "y": 270, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 102.aseprite",
+    "frame": { "x": 1728, "y": 270, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 103.aseprite",
+    "frame": { "x": 1824, "y": 270, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 104.aseprite",
+    "frame": { "x": 1920, "y": 270, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 105.aseprite",
+    "frame": { "x": 2016, "y": 270, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 106.aseprite",
+    "frame": { "x": 2112, "y": 270, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 107.aseprite",
+    "frame": { "x": 2208, "y": 270, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 108.aseprite",
+    "frame": { "x": 2304, "y": 270, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 109.aseprite",
+    "frame": { "x": 2400, "y": 270, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 110.aseprite",
+    "frame": { "x": 2496, "y": 270, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 111.aseprite",
+    "frame": { "x": 2592, "y": 270, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 112.aseprite",
+    "frame": { "x": 0, "y": 360, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 113.aseprite",
+    "frame": { "x": 96, "y": 360, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 114.aseprite",
+    "frame": { "x": 192, "y": 360, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 115.aseprite",
+    "frame": { "x": 288, "y": 360, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 116.aseprite",
+    "frame": { "x": 384, "y": 360, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 117.aseprite",
+    "frame": { "x": 480, "y": 360, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 118.aseprite",
+    "frame": { "x": 576, "y": 360, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 119.aseprite",
+    "frame": { "x": 672, "y": 360, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 120.aseprite",
+    "frame": { "x": 768, "y": 360, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 121.aseprite",
+    "frame": { "x": 864, "y": 360, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 122.aseprite",
+    "frame": { "x": 960, "y": 360, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 123.aseprite",
+    "frame": { "x": 1056, "y": 360, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 124.aseprite",
+    "frame": { "x": 1152, "y": 360, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 125.aseprite",
+    "frame": { "x": 1248, "y": 360, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 126.aseprite",
+    "frame": { "x": 1344, "y": 360, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 127.aseprite",
+    "frame": { "x": 1440, "y": 360, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 128.aseprite",
+    "frame": { "x": 1536, "y": 360, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 129.aseprite",
+    "frame": { "x": 1632, "y": 360, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 130.aseprite",
+    "frame": { "x": 1728, "y": 360, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 131.aseprite",
+    "frame": { "x": 1824, "y": 360, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 132.aseprite",
+    "frame": { "x": 1920, "y": 360, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 133.aseprite",
+    "frame": { "x": 2016, "y": 360, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 134.aseprite",
+    "frame": { "x": 2112, "y": 360, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 135.aseprite",
+    "frame": { "x": 2208, "y": 360, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 136.aseprite",
+    "frame": { "x": 2304, "y": 360, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 137.aseprite",
+    "frame": { "x": 2400, "y": 360, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 138.aseprite",
+    "frame": { "x": 2496, "y": 360, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 139.aseprite",
+    "frame": { "x": 2592, "y": 360, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 140.aseprite",
+    "frame": { "x": 0, "y": 450, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 141.aseprite",
+    "frame": { "x": 96, "y": 450, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 142.aseprite",
+    "frame": { "x": 192, "y": 450, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 143.aseprite",
+    "frame": { "x": 288, "y": 450, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 144.aseprite",
+    "frame": { "x": 384, "y": 450, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 145.aseprite",
+    "frame": { "x": 480, "y": 450, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 146.aseprite",
+    "frame": { "x": 576, "y": 450, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 147.aseprite",
+    "frame": { "x": 672, "y": 450, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 148.aseprite",
+    "frame": { "x": 768, "y": 450, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 149.aseprite",
+    "frame": { "x": 864, "y": 450, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 150.aseprite",
+    "frame": { "x": 960, "y": 450, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 151.aseprite",
+    "frame": { "x": 1056, "y": 450, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 152.aseprite",
+    "frame": { "x": 1152, "y": 450, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 153.aseprite",
+    "frame": { "x": 1248, "y": 450, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 154.aseprite",
+    "frame": { "x": 1344, "y": 450, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 155.aseprite",
+    "frame": { "x": 1440, "y": 450, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 156.aseprite",
+    "frame": { "x": 1536, "y": 450, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 157.aseprite",
+    "frame": { "x": 1632, "y": 450, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 158.aseprite",
+    "frame": { "x": 1728, "y": 450, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 159.aseprite",
+    "frame": { "x": 1824, "y": 450, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 160.aseprite",
+    "frame": { "x": 1920, "y": 450, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 161.aseprite",
+    "frame": { "x": 2016, "y": 450, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 162.aseprite",
+    "frame": { "x": 2112, "y": 450, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 163.aseprite",
+    "frame": { "x": 2208, "y": 450, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 164.aseprite",
+    "frame": { "x": 2304, "y": 450, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 165.aseprite",
+    "frame": { "x": 2400, "y": 450, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 166.aseprite",
+    "frame": { "x": 2496, "y": 450, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 167.aseprite",
+    "frame": { "x": 2592, "y": 450, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 168.aseprite",
+    "frame": { "x": 0, "y": 540, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 169.aseprite",
+    "frame": { "x": 96, "y": 540, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 170.aseprite",
+    "frame": { "x": 192, "y": 540, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 171.aseprite",
+    "frame": { "x": 288, "y": 540, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 172.aseprite",
+    "frame": { "x": 384, "y": 540, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 173.aseprite",
+    "frame": { "x": 480, "y": 540, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 174.aseprite",
+    "frame": { "x": 576, "y": 540, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 175.aseprite",
+    "frame": { "x": 672, "y": 540, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 176.aseprite",
+    "frame": { "x": 768, "y": 540, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 177.aseprite",
+    "frame": { "x": 864, "y": 540, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 178.aseprite",
+    "frame": { "x": 960, "y": 540, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 179.aseprite",
+    "frame": { "x": 1056, "y": 540, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 180.aseprite",
+    "frame": { "x": 1152, "y": 540, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 181.aseprite",
+    "frame": { "x": 1248, "y": 540, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 182.aseprite",
+    "frame": { "x": 1344, "y": 540, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 183.aseprite",
+    "frame": { "x": 1440, "y": 540, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 184.aseprite",
+    "frame": { "x": 1536, "y": 540, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 185.aseprite",
+    "frame": { "x": 1632, "y": 540, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 186.aseprite",
+    "frame": { "x": 1728, "y": 540, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 187.aseprite",
+    "frame": { "x": 1824, "y": 540, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 188.aseprite",
+    "frame": { "x": 1920, "y": 540, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 189.aseprite",
+    "frame": { "x": 2016, "y": 540, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 190.aseprite",
+    "frame": { "x": 2112, "y": 540, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 191.aseprite",
+    "frame": { "x": 2208, "y": 540, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 192.aseprite",
+    "frame": { "x": 2304, "y": 540, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 193.aseprite",
+    "frame": { "x": 2400, "y": 540, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 194.aseprite",
+    "frame": { "x": 2496, "y": 540, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 195.aseprite",
+    "frame": { "x": 2592, "y": 540, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 196.aseprite",
+    "frame": { "x": 0, "y": 630, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 197.aseprite",
+    "frame": { "x": 96, "y": 630, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 198.aseprite",
+    "frame": { "x": 192, "y": 630, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 199.aseprite",
+    "frame": { "x": 288, "y": 630, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 200.aseprite",
+    "frame": { "x": 384, "y": 630, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 201.aseprite",
+    "frame": { "x": 480, "y": 630, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 202.aseprite",
+    "frame": { "x": 576, "y": 630, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 203.aseprite",
+    "frame": { "x": 672, "y": 630, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 204.aseprite",
+    "frame": { "x": 768, "y": 630, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 205.aseprite",
+    "frame": { "x": 864, "y": 630, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 206.aseprite",
+    "frame": { "x": 960, "y": 630, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 207.aseprite",
+    "frame": { "x": 1056, "y": 630, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 208.aseprite",
+    "frame": { "x": 1152, "y": 630, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 209.aseprite",
+    "frame": { "x": 1248, "y": 630, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 210.aseprite",
+    "frame": { "x": 1344, "y": 630, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 211.aseprite",
+    "frame": { "x": 1440, "y": 630, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 212.aseprite",
+    "frame": { "x": 1536, "y": 630, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 213.aseprite",
+    "frame": { "x": 1632, "y": 630, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 214.aseprite",
+    "frame": { "x": 1728, "y": 630, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 215.aseprite",
+    "frame": { "x": 1824, "y": 630, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 216.aseprite",
+    "frame": { "x": 1920, "y": 630, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 217.aseprite",
+    "frame": { "x": 2016, "y": 630, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 218.aseprite",
+    "frame": { "x": 2112, "y": 630, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 219.aseprite",
+    "frame": { "x": 2208, "y": 630, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 220.aseprite",
+    "frame": { "x": 2304, "y": 630, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 221.aseprite",
+    "frame": { "x": 2400, "y": 630, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 222.aseprite",
+    "frame": { "x": 2496, "y": 630, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   },
+   {
+    "filename": "quarter_ranch 223.aseprite",
+    "frame": { "x": 2592, "y": 630, "w": 96, "h": 90 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 96, "h": 90 },
+    "sourceSize": { "w": 96, "h": 90 },
+    "duration": 110
+   }
+ ],
+ "meta": {
+  "app": "https://www.aseprite.org/",
+  "version": "1.3.18.7-dev",
+  "image": "quarter_ranch_body.png",
+  "format": "RGBA8888",
+  "size": { "w": 2688, "h": 720 },
+  "scale": "1",
+  "frameTags": [
+   { "name": "idle_e", "from": 0, "to": 5, "direction": "forward", "color": "#000000ff" },
+   { "name": "graze_e", "from": 6, "to": 11, "direction": "forward", "color": "#000000ff" },
+   { "name": "walk_e", "from": 12, "to": 19, "direction": "forward", "color": "#000000ff" },
+   { "name": "trot_e", "from": 20, "to": 27, "direction": "forward", "color": "#000000ff" },
+   { "name": "idle_se", "from": 28, "to": 33, "direction": "forward", "color": "#000000ff" },
+   { "name": "graze_se", "from": 34, "to": 39, "direction": "forward", "color": "#000000ff" },
+   { "name": "walk_se", "from": 40, "to": 47, "direction": "forward", "color": "#000000ff" },
+   { "name": "trot_se", "from": 48, "to": 55, "direction": "forward", "color": "#000000ff" },
+   { "name": "idle_s", "from": 56, "to": 61, "direction": "forward", "color": "#000000ff" },
+   { "name": "graze_s", "from": 62, "to": 67, "direction": "forward", "color": "#000000ff" },
+   { "name": "walk_s", "from": 68, "to": 75, "direction": "forward", "color": "#000000ff" },
+   { "name": "trot_s", "from": 76, "to": 83, "direction": "forward", "color": "#000000ff" },
+   { "name": "idle_sw", "from": 84, "to": 89, "direction": "forward", "color": "#000000ff" },
+   { "name": "graze_sw", "from": 90, "to": 95, "direction": "forward", "color": "#000000ff" },
+   { "name": "walk_sw", "from": 96, "to": 103, "direction": "forward", "color": "#000000ff" },
+   { "name": "trot_sw", "from": 104, "to": 111, "direction": "forward", "color": "#000000ff" },
+   { "name": "idle_w", "from": 112, "to": 117, "direction": "forward", "color": "#000000ff" },
+   { "name": "graze_w", "from": 118, "to": 123, "direction": "forward", "color": "#000000ff" },
+   { "name": "walk_w", "from": 124, "to": 131, "direction": "forward", "color": "#000000ff" },
+   { "name": "trot_w", "from": 132, "to": 139, "direction": "forward", "color": "#000000ff" },
+   { "name": "idle_nw", "from": 140, "to": 145, "direction": "forward", "color": "#000000ff" },
+   { "name": "graze_nw", "from": 146, "to": 151, "direction": "forward", "color": "#000000ff" },
+   { "name": "walk_nw", "from": 152, "to": 159, "direction": "forward", "color": "#000000ff" },
+   { "name": "trot_nw", "from": 160, "to": 167, "direction": "forward", "color": "#000000ff" },
+   { "name": "idle_n", "from": 168, "to": 173, "direction": "forward", "color": "#000000ff" },
+   { "name": "graze_n", "from": 174, "to": 179, "direction": "forward", "color": "#000000ff" },
+   { "name": "walk_n", "from": 180, "to": 187, "direction": "forward", "color": "#000000ff" },
+   { "name": "trot_n", "from": 188, "to": 195, "direction": "forward", "color": "#000000ff" },
+   { "name": "idle_ne", "from": 196, "to": 201, "direction": "forward", "color": "#000000ff" },
+   { "name": "graze_ne", "from": 202, "to": 207, "direction": "forward", "color": "#000000ff" },
+   { "name": "walk_ne", "from": 208, "to": 215, "direction": "forward", "color": "#000000ff" },
+   { "name": "trot_ne", "from": 216, "to": 223, "direction": "forward", "color": "#000000ff" }
+  ]
+ }
+}

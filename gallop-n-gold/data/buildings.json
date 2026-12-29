@@ -1,0 +1,255 @@
+{
+ "farmhouse": {
+  "name": "Farmhouse",
+  "cat": "home",
+  "cost": 0,
+  "w": 4,
+  "d": 4,
+  "fixed": true,
+  "icon": "ranch",
+  "desc": "Home. Sleep here to skip to morning."
+ },
+ "stable1": {
+  "name": "Small Stable",
+  "cat": "stable",
+  "cost": 1800,
+  "w": 4,
+  "d": 3,
+  "capacity": 3,
+  "upgrade": "stable2",
+  "icon": "ranch",
+  "desc": "Three stalls for three horses."
+ },
+ "stable2": {
+  "name": "Stable",
+  "cat": "stable",
+  "cost": 2600,
+  "w": 6,
+  "d": 3,
+  "capacity": 5,
+  "upgrade": "stable3",
+  "from_upgrade": true,
+  "icon": "ranch",
+  "desc": "Five roomy stalls."
+ },
+ "stable3": {
+  "name": "Grand Stable",
+  "cat": "stable",
+  "cost": 4800,
+  "w": 8,
+  "d": 3,
+  "capacity": 8,
+  "from_upgrade": true,
+  "icon": "ranch",
+  "desc": "Eight stalls under one long roof."
+ },
+ "paddock": {
+  "name": "Paddock",
+  "cat": "horse",
+  "cost": 700,
+  "w": 7,
+  "d": 6,
+  "icon": "hay",
+  "turnout": 4,
+  "desc": "Turnout for up to four horses. Lifts mood and recovery every day."
+ },
+ "pen": {
+  "name": "Training Pen",
+  "cat": "horse",
+  "cost": 1500,
+  "w": 6,
+  "d": 6,
+  "train": 0.35,
+  "icon": "race",
+  "desc": "Training is 35% more effective."
+ },
+ "feed": {
+  "name": "Feed Store",
+  "cat": "work",
+  "cost": 650,
+  "w": 2,
+  "d": 2,
+  "discount": 0.2,
+  "icon": "oats",
+  "desc": "Buy feed and care supplies 20% cheaper."
+ },
+ "tack": {
+  "name": "Tack Room",
+  "cat": "work",
+  "cost": 600,
+  "w": 2,
+  "d": 2,
+  "icon": "saddle",
+  "desc": "Unlocks custom tack and cleaner kit."
+ },
+ "vet": {
+  "name": "Vet Clinic",
+  "cat": "work",
+  "cost": 2400,
+  "w": 3,
+  "d": 2,
+  "heal": 2,
+  "icon": "medkit",
+  "desc": "Horses regain health twice as fast."
+ },
+ "breeding": {
+  "name": "Breeding Barn",
+  "cat": "work",
+  "cost": 3200,
+  "w": 4,
+  "d": 3,
+  "icon": "breeding",
+  "desc": "Required to breed your own foals."
+ },
+ "staff": {
+  "name": "Bunkhouse",
+  "cat": "work",
+  "cost": 1100,
+  "w": 3,
+  "d": 2,
+  "staff": 3,
+  "icon": "staff",
+  "desc": "Room for three more staff."
+ },
+ "windmill": {
+  "name": "Windmill",
+  "cat": "decor",
+  "cost": 900,
+  "w": 2,
+  "d": 2,
+  "mood": 2,
+  "icon": "ranch",
+  "desc": "Pumps water, turns prettily."
+ },
+ "water_tower": {
+  "name": "Water Tower",
+  "cat": "decor",
+  "cost": 750,
+  "w": 2,
+  "d": 2,
+  "mood": 1,
+  "water": true,
+  "icon": "water",
+  "desc": "Keeps every trough topped up."
+ },
+ "lamp": {
+  "name": "Yard Lamp",
+  "cat": "decor",
+  "cost": 60,
+  "w": 1,
+  "d": 1,
+  "mood": 0.3,
+  "icon": "star",
+  "desc": "Warm light after dark."
+ },
+ "bench": {
+  "name": "Bench",
+  "cat": "decor",
+  "cost": 45,
+  "w": 1,
+  "d": 1,
+  "mood": 0.2,
+  "icon": "star",
+  "desc": "For watching horses."
+ },
+ "well": {
+  "name": "Stone Well",
+  "cat": "decor",
+  "cost": 180,
+  "w": 1,
+  "d": 1,
+  "mood": 0.5,
+  "icon": "star",
+  "desc": "Older than the farmhouse."
+ },
+ "oak0": {
+  "name": "Oak Tree",
+  "cat": "decor",
+  "cost": 70,
+  "w": 1,
+  "d": 1,
+  "mood": 0.4,
+  "icon": "star",
+  "desc": "Shade for years."
+ },
+ "maple0": {
+  "name": "Autumn Maple",
+  "cat": "decor",
+  "cost": 90,
+  "w": 1,
+  "d": 1,
+  "mood": 0.5,
+  "icon": "star",
+  "desc": "Always in its colours."
+ },
+ "pine0": {
+  "name": "Pine",
+  "cat": "decor",
+  "cost": 60,
+  "w": 1,
+  "d": 1,
+  "mood": 0.3,
+  "icon": "star",
+  "desc": "Smells like the hills."
+ },
+ "bush1": {
+  "name": "Rose Bush",
+  "cat": "decor",
+  "cost": 35,
+  "w": 1,
+  "d": 1,
+  "mood": 0.2,
+  "icon": "star",
+  "desc": "Pink blooms."
+ },
+ "flowers0": {
+  "name": "Poppies",
+  "cat": "decor",
+  "cost": 15,
+  "w": 1,
+  "d": 1,
+  "mood": 0.1,
+  "icon": "star",
+  "desc": "A splash of red."
+ },
+ "flowers2": {
+  "name": "Lavender",
+  "cat": "decor",
+  "cost": 15,
+  "w": 1,
+  "d": 1,
+  "mood": 0.1,
+  "icon": "star",
+  "desc": "Calming purple."
+ },
+ "hay_round": {
+  "name": "Round Bale",
+  "cat": "decor",
+  "cost": 40,
+  "w": 1,
+  "d": 1,
+  "mood": 0.1,
+  "icon": "star",
+  "desc": "Rustic charm."
+ },
+ "barrel": {
+  "name": "Barrel",
+  "cat": "decor",
+  "cost": 25,
+  "w": 1,
+  "d": 1,
+  "mood": 0.1,
+  "icon": "star",
+  "desc": "Probably empty."
+ },
+ "jump": {
+  "name": "Practice Jump",
+  "cat": "decor",
+  "cost": 120,
+  "w": 1,
+  "d": 1,
+  "mood": 0.3,
+  "icon": "star",
+  "desc": "Purely for show."
+ }
+}

@@ -1,0 +1,147 @@
+[
+ {
+  "id": "hay",
+  "name": "Meadow Hay",
+  "cat": "feed",
+  "price": 8,
+  "icon": "hay",
+  "desc": "Everyday forage. A good plain meal.",
+  "stack": true,
+  "food": 48,
+  "mood": 1
+ },
+ {
+  "id": "oats",
+  "name": "Rolled Oats",
+  "cat": "feed",
+  "price": 16,
+  "icon": "oats",
+  "desc": "A richer meal that keeps energy up.",
+  "stack": true,
+  "food": 62,
+  "energy": 5
+ },
+ {
+  "id": "apple",
+  "name": "Crisp Apple",
+  "cat": "treat",
+  "price": 6,
+  "icon": "apple",
+  "desc": "A small treat. Lifts the mood.",
+  "stack": true,
+  "food": 4,
+  "mood": 10
+ },
+ {
+  "id": "carrot",
+  "name": "Carrots",
+  "cat": "treat",
+  "price": 5,
+  "icon": "carrot",
+  "desc": "Crunchy, orange, adored.",
+  "stack": true,
+  "food": 5,
+  "mood": 8
+ },
+ {
+  "id": "groom",
+  "name": "Grooming Supplies",
+  "cat": "care",
+  "price": 7,
+  "icon": "brush",
+  "desc": "Used up once per grooming session.",
+  "stack": true
+ },
+ {
+  "id": "saddle_race",
+  "name": "Racing Saddle",
+  "cat": "tack",
+  "price": 180,
+  "icon": "saddle",
+  "desc": "Feather-light flat racing saddle.",
+  "slot": "saddle",
+  "free": true
+ },
+ {
+  "id": "cloth_white",
+  "name": "White Number Cloth",
+  "cat": "tack",
+  "price": 40,
+  "icon": "cloth",
+  "desc": "Classic plain cloth.",
+  "slot": "cloth",
+  "color": "f6f4ea",
+  "free": true
+ },
+ {
+  "id": "cloth_navy",
+  "name": "Navy Number Cloth",
+  "cat": "tack",
+  "price": 60,
+  "icon": "cloth",
+  "desc": "Deep navy with a crisp edge.",
+  "slot": "cloth",
+  "color": "28305c"
+ },
+ {
+  "id": "cloth_crimson",
+  "name": "Crimson Number Cloth",
+  "cat": "tack",
+  "price": 60,
+  "icon": "cloth",
+  "desc": "Hard to miss at the post.",
+  "slot": "cloth",
+  "color": "c83436"
+ },
+ {
+  "id": "cloth_gold",
+  "name": "Gold Number Cloth",
+  "cat": "tack",
+  "price": 240,
+  "icon": "cloth",
+  "desc": "For horses who intend to win.",
+  "slot": "cloth",
+  "color": "f4c840"
+ },
+ {
+  "id": "cloth_emerald",
+  "name": "Emerald Number Cloth",
+  "cat": "tack",
+  "price": 60,
+  "icon": "cloth",
+  "desc": "Rich racing green.",
+  "slot": "cloth",
+  "color": "2f8a4c"
+ },
+ {
+  "id": "bridle_brown",
+  "name": "Leather Bridle",
+  "cat": "tack",
+  "price": 60,
+  "icon": "bridle",
+  "desc": "Oiled brown leather.",
+  "slot": "bridle",
+  "color": "6c3c24",
+  "free": true
+ },
+ {
+  "id": "bridle_black",
+  "name": "Black Bridle",
+  "cat": "tack",
+  "price": 90,
+  "icon": "bridle",
+  "desc": "Polished black leather.",
+  "slot": "bridle",
+  "color": "2a2436"
+ },
+ {
+  "id": "bridle_red",
+  "name": "Scarlet Bridle",
+  "cat": "tack",
+  "price": 120,
+  "icon": "bridle",
+  "desc": "Show-day scarlet.",
+  "slot": "bridle",
+  "color": "c83436"
+ }
+]

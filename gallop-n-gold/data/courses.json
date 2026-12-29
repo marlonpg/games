@@ -1,0 +1,37 @@
+[
+ {
+  "id": "willow",
+  "name": "Willow Creek",
+  "surface": "turf",
+  "stand": 0,
+  "sky": "day"
+ },
+ {
+  "id": "dustbowl",
+  "name": "Red Mesa Downs",
+  "surface": "dirt",
+  "stand": 1,
+  "sky": "dusk"
+ },
+ {
+  "id": "highland",
+  "name": "Highland Park",
+  "surface": "turf",
+  "stand": 1,
+  "sky": "day"
+ },
+ {
+  "id": "harbor",
+  "name": "Harbor Lights",
+  "surface": "dirt",
+  "stand": 1,
+  "sky": "night"
+ },
+ {
+  "id": "meadow",
+  "name": "Golden Meadow",
+  "surface": "turf",
+  "stand": 1,
+  "sky": "sunset"
+ }
+]

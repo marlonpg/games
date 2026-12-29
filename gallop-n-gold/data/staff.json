@@ -1,0 +1,70 @@
+{
+ "hand": {
+  "name": "Stable Hand",
+  "wage": [
+   90,
+   150
+  ],
+  "capacity": [
+   3,
+   6
+  ],
+  "icon": "staff",
+  "does": "Feeds, waters and grooms up to {cap} horses each day."
+ },
+ "trainer": {
+  "name": "Trainer",
+  "wage": [
+   160,
+   280
+  ],
+  "capacity": [
+   2,
+   4
+  ],
+  "icon": "race",
+  "does": "Runs the daily plan for up to {cap} horses, and trains better."
+ },
+ "vet": {
+  "name": "Veterinarian",
+  "wage": [
+   220,
+   340
+  ],
+  "capacity": [
+   4,
+   8
+  ],
+  "icon": "medkit",
+  "does": "Watches health and speeds recovery.",
+  "rep": 60
+ },
+ "farrier": {
+  "name": "Farrier",
+  "wage": [
+   120,
+   190
+  ],
+  "capacity": [
+   4,
+   8
+  ],
+  "icon": "horseshoe",
+  "does": "Keeps every hoof on schedule.",
+  "rep": 20
+ },
+ "manager": {
+  "name": "Ranch Manager",
+  "wage": [
+   260,
+   380
+  ],
+  "capacity": [
+   1,
+   1
+  ],
+  "icon": "finance",
+  "does": "Restocks feed and supplies before they run out.",
+  "rep": 120
+ }
+}

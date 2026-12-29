@@ -1,0 +1,56 @@
+{
+ "lanes": 8,
+ "lane_width": 1.15,
+ "distances": [
+  600,
+  800,
+  1000,
+  1200,
+  1600,
+  2000
+ ],
+ "loop": 1200,
+ "straight": 330,
+ "purse_split": [
+  0.6,
+  0.22,
+  0.11,
+  0.05,
+  0.02
+ ],
+ "speed_base": 15.4,
+ "speed_per": 0.034,
+ "accel_base": 2.3,
+ "accel_per": 0.034,
+ "pace_speed": [
+  0.785,
+  0.885,
+  0.955
+ ],
+ "pace_drain": [
+  0.45,
+  1.0,
+  1.95
+ ],
+ "endurance_base": 30,
+ "endurance_per": 1.42,
+ "recovery_base": 0.004,
+ "recovery_per": 9e-05,
+ "tired_speed": 0.75,
+ "burst_speed": 0.085,
+ "burst_time": 3.2,
+ "burst_cost": 0.12,
+ "burst_cool_base": 13,
+ "burst_cool_per": 0.06,
+ "perfect_bonus": 0.45,
+ "draft_near": 1.2,
+ "draft_far": 7.5,
+ "draft_save": 0.28,
+ "draft_speed": 0.012,
+ "body_len": 2.6,
+ "lane_rate_base": 0.85,
+ "lane_rate_per": 0.011,
+ "ai_noise": 0.02,
+ "spook": 0.0022,
+ "condition_floor": 0.86
+}

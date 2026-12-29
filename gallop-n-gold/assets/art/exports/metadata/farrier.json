@@ -1,0 +1,677 @@
+{ "frames": [
+   {
+    "filename": "farrier 0.aseprite",
+    "frame": { "x": 0, "y": 0, "w": 32, "h": 52 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 52 },
+    "sourceSize": { "w": 32, "h": 52 },
+    "duration": 100
+   },
+   {
+    "filename": "farrier 1.aseprite",
+    "frame": { "x": 32, "y": 0, "w": 32, "h": 52 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 52 },
+    "sourceSize": { "w": 32, "h": 52 },
+    "duration": 100
+   },
+   {
+    "filename": "farrier 2.aseprite",
+    "frame": { "x": 64, "y": 0, "w": 32, "h": 52 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 52 },
+    "sourceSize": { "w": 32, "h": 52 },
+    "duration": 100
+   },
+   {
+    "filename": "farrier 3.aseprite",
+    "frame": { "x": 96, "y": 0, "w": 32, "h": 52 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 52 },
+    "sourceSize": { "w": 32, "h": 52 },
+    "duration": 100
+   },
+   {
+    "filename": "farrier 4.aseprite",
+    "frame": { "x": 128, "y": 0, "w": 32, "h": 52 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 52 },
+    "sourceSize": { "w": 32, "h": 52 },
+    "duration": 100
+   },
+   {
+    "filename": "farrier 5.aseprite",
+    "frame": { "x": 160, "y": 0, "w": 32, "h": 52 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 52 },
+    "sourceSize": { "w": 32, "h": 52 },
+    "duration": 100
+   },
+   {
+    "filename": "farrier 6.aseprite",
+    "frame": { "x": 192, "y": 0, "w": 32, "h": 52 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 52 },
+    "sourceSize": { "w": 32, "h": 52 },
+    "duration": 100
+   },
+   {
+    "filename": "farrier 7.aseprite",
+    "frame": { "x": 224, "y": 0, "w": 32, "h": 52 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 52 },
+    "sourceSize": { "w": 32, "h": 52 },
+    "duration": 100
+   },
+   {
+    "filename": "farrier 8.aseprite",
+    "frame": { "x": 256, "y": 0, "w": 32, "h": 52 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 52 },
+    "sourceSize": { "w": 32, "h": 52 },
+    "duration": 100
+   },
+   {
+    "filename": "farrier 9.aseprite",
+    "frame": { "x": 288, "y": 0, "w": 32, "h": 52 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 52 },
+    "sourceSize": { "w": 32, "h": 52 },
+    "duration": 100
+   },
+   {
+    "filename": "farrier 10.aseprite",
+    "frame": { "x": 320, "y": 0, "w": 32, "h": 52 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 52 },
+    "sourceSize": { "w": 32, "h": 52 },
+    "duration": 100
+   },
+   {
+    "filename": "farrier 11.aseprite",
+    "frame": { "x": 352, "y": 0, "w": 32, "h": 52 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 52 },
+    "sourceSize": { "w": 32, "h": 52 },
+    "duration": 100
+   },
+   {
+    "filename": "farrier 12.aseprite",
+    "frame": { "x": 384, "y": 0, "w": 32, "h": 52 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 52 },
+    "sourceSize": { "w": 32, "h": 52 },
+    "duration": 100
+   },
+   {
+    "filename": "farrier 13.aseprite",
+    "frame": { "x": 416, "y": 0, "w": 32, "h": 52 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 52 },
+    "sourceSize": { "w": 32, "h": 52 },
+    "duration": 100
+   },
+   {
+    "filename": "farrier 14.aseprite",
+    "frame": { "x": 448, "y": 0, "w": 32, "h": 52 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 52 },
+    "sourceSize": { "w": 32, "h": 52 },
+    "duration": 100
+   },
+   {
+    "filename": "farrier 15.aseprite",
+    "frame": { "x": 480, "y": 0, "w": 32, "h": 52 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 52 },
+    "sourceSize": { "w": 32, "h": 52 },
+    "duration": 100
+   },
+   {
+    "filename": "farrier 16.aseprite",
+    "frame": { "x": 0, "y": 52, "w": 32, "h": 52 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 52 },
+    "sourceSize": { "w": 32, "h": 52 },
+    "duration": 100
+   },
+   {
+    "filename": "farrier 17.aseprite",
+    "frame": { "x": 32, "y": 52, "w": 32, "h": 52 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 52 },
+    "sourceSize": { "w": 32, "h": 52 },
+    "duration": 100
+   },
+   {
+    "filename": "farrier 18.aseprite",
+    "frame": { "x": 64, "y": 52, "w": 32, "h": 52 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 52 },
+    "sourceSize": { "w": 32, "h": 52 },
+    "duration": 100
+   },
+   {
+    "filename": "farrier 19.aseprite",
+    "frame": { "x": 96, "y": 52, "w": 32, "h": 52 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 52 },
+    "sourceSize": { "w": 32, "h": 52 },
+    "duration": 100
+   },
+   {
+    "filename": "farrier 20.aseprite",
+    "frame": { "x": 128, "y": 52, "w": 32, "h": 52 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 52 },
+    "sourceSize": { "w": 32, "h": 52 },
+    "duration": 100
+   },
+   {
+    "filename": "farrier 21.aseprite",
+    "frame": { "x": 160, "y": 52, "w": 32, "h": 52 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 52 },
+    "sourceSize": { "w": 32, "h": 52 },
+    "duration": 100
+   },
+   {
+    "filename": "farrier 22.aseprite",
+    "frame": { "x": 192, "y": 52, "w": 32, "h": 52 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 52 },
+    "sourceSize": { "w": 32, "h": 52 },
+    "duration": 100
+   },
+   {
+    "filename": "farrier 23.aseprite",
+    "frame": { "x": 224, "y": 52, "w": 32, "h": 52 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 52 },
+    "sourceSize": { "w": 32, "h": 52 },
+    "duration": 100
+   },
+   {
+    "filename": "farrier 24.aseprite",
+    "frame": { "x": 256, "y": 52, "w": 32, "h": 52 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 52 },
+    "sourceSize": { "w": 32, "h": 52 },
+    "duration": 100
+   },
+   {
+    "filename": "farrier 25.aseprite",
+    "frame": { "x": 288, "y": 52, "w": 32, "h": 52 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 52 },
+    "sourceSize": { "w": 32, "h": 52 },
+    "duration": 100
+   },
+   {
+    "filename": "farrier 26.aseprite",
+    "frame": { "x": 320, "y": 52, "w": 32, "h": 52 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 52 },
+    "sourceSize": { "w": 32, "h": 52 },
+    "duration": 100
+   },
+   {
+    "filename": "farrier 27.aseprite",
+    "frame": { "x": 352, "y": 52, "w": 32, "h": 52 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 52 },
+    "sourceSize": { "w": 32, "h": 52 },
+    "duration": 100
+   },
+   {
+    "filename": "farrier 28.aseprite",
+    "frame": { "x": 384, "y": 52, "w": 32, "h": 52 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 52 },
+    "sourceSize": { "w": 32, "h": 52 },
+    "duration": 100
+   },
+   {
+    "filename": "farrier 29.aseprite",
+    "frame": { "x": 416, "y": 52, "w": 32, "h": 52 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 52 },
+    "sourceSize": { "w": 32, "h": 52 },
+    "duration": 100
+   },
+   {
+    "filename": "farrier 30.aseprite",
+    "frame": { "x": 448, "y": 52, "w": 32, "h": 52 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 52 },
+    "sourceSize": { "w": 32, "h": 52 },
+    "duration": 100
+   },
+   {
+    "filename": "farrier 31.aseprite",
+    "frame": { "x": 480, "y": 52, "w": 32, "h": 52 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 52 },
+    "sourceSize": { "w": 32, "h": 52 },
+    "duration": 100
+   },
+   {
+    "filename": "farrier 32.aseprite",
+    "frame": { "x": 0, "y": 104, "w": 32, "h": 52 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 52 },
+    "sourceSize": { "w": 32, "h": 52 },
+    "duration": 100
+   },
+   {
+    "filename": "farrier 33.aseprite",
+    "frame": { "x": 32, "y": 104, "w": 32, "h": 52 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 52 },
+    "sourceSize": { "w": 32, "h": 52 },
+    "duration": 100
+   },
+   {
+    "filename": "farrier 34.aseprite",
+    "frame": { "x": 64, "y": 104, "w": 32, "h": 52 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 52 },
+    "sourceSize": { "w": 32, "h": 52 },
+    "duration": 100
+   },
+   {
+    "filename": "farrier 35.aseprite",
+    "frame": { "x": 96, "y": 104, "w": 32, "h": 52 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 52 },
+    "sourceSize": { "w": 32, "h": 52 },
+    "duration": 100
+   },
+   {
+    "filename": "farrier 36.aseprite",
+    "frame": { "x": 128, "y": 104, "w": 32, "h": 52 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 52 },
+    "sourceSize": { "w": 32, "h": 52 },
+    "duration": 100
+   },
+   {
+    "filename": "farrier 37.aseprite",
+    "frame": { "x": 160, "y": 104, "w": 32, "h": 52 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 52 },
+    "sourceSize": { "w": 32, "h": 52 },
+    "duration": 100
+   },
+   {
+    "filename": "farrier 38.aseprite",
+    "frame": { "x": 192, "y": 104, "w": 32, "h": 52 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 52 },
+    "sourceSize": { "w": 32, "h": 52 },
+    "duration": 100
+   },
+   {
+    "filename": "farrier 39.aseprite",
+    "frame": { "x": 224, "y": 104, "w": 32, "h": 52 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 52 },
+    "sourceSize": { "w": 32, "h": 52 },
+    "duration": 100
+   },
+   {
+    "filename": "farrier 40.aseprite",
+    "frame": { "x": 256, "y": 104, "w": 32, "h": 52 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 52 },
+    "sourceSize": { "w": 32, "h": 52 },
+    "duration": 100
+   },
+   {
+    "filename": "farrier 41.aseprite",
+    "frame": { "x": 288, "y": 104, "w": 32, "h": 52 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 52 },
+    "sourceSize": { "w": 32, "h": 52 },
+    "duration": 100
+   },
+   {
+    "filename": "farrier 42.aseprite",
+    "frame": { "x": 320, "y": 104, "w": 32, "h": 52 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 52 },
+    "sourceSize": { "w": 32, "h": 52 },
+    "duration": 100
+   },
+   {
+    "filename": "farrier 43.aseprite",
+    "frame": { "x": 352, "y": 104, "w": 32, "h": 52 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 52 },
+    "sourceSize": { "w": 32, "h": 52 },
+    "duration": 100
+   },
+   {
+    "filename": "farrier 44.aseprite",
+    "frame": { "x": 384, "y": 104, "w": 32, "h": 52 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 52 },
+    "sourceSize": { "w": 32, "h": 52 },
+    "duration": 100
+   },
+   {
+    "filename": "farrier 45.aseprite",
+    "frame": { "x": 416, "y": 104, "w": 32, "h": 52 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 52 },
+    "sourceSize": { "w": 32, "h": 52 },
+    "duration": 100
+   },
+   {
+    "filename": "farrier 46.aseprite",
+    "frame": { "x": 448, "y": 104, "w": 32, "h": 52 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 52 },
+    "sourceSize": { "w": 32, "h": 52 },
+    "duration": 100
+   },
+   {
+    "filename": "farrier 47.aseprite",
+    "frame": { "x": 480, "y": 104, "w": 32, "h": 52 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 52 },
+    "sourceSize": { "w": 32, "h": 52 },
+    "duration": 100
+   },
+   {
+    "filename": "farrier 48.aseprite",
+    "frame": { "x": 0, "y": 156, "w": 32, "h": 52 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 52 },
+    "sourceSize": { "w": 32, "h": 52 },
+    "duration": 100
+   },
+   {
+    "filename": "farrier 49.aseprite",
+    "frame": { "x": 32, "y": 156, "w": 32, "h": 52 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 52 },
+    "sourceSize": { "w": 32, "h": 52 },
+    "duration": 100
+   },
+   {
+    "filename": "farrier 50.aseprite",
+    "frame": { "x": 64, "y": 156, "w": 32, "h": 52 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 52 },
+    "sourceSize": { "w": 32, "h": 52 },
+    "duration": 100
+   },
+   {
+    "filename": "farrier 51.aseprite",
+    "frame": { "x": 96, "y": 156, "w": 32, "h": 52 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 52 },
+    "sourceSize": { "w": 32, "h": 52 },
+    "duration": 100
+   },
+   {
+    "filename": "farrier 52.aseprite",
+    "frame": { "x": 128, "y": 156, "w": 32, "h": 52 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 52 },
+    "sourceSize": { "w": 32, "h": 52 },
+    "duration": 100
+   },
+   {
+    "filename": "farrier 53.aseprite",
+    "frame": { "x": 160, "y": 156, "w": 32, "h": 52 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 52 },
+    "sourceSize": { "w": 32, "h": 52 },
+    "duration": 100
+   },
+   {
+    "filename": "farrier 54.aseprite",
+    "frame": { "x": 192, "y": 156, "w": 32, "h": 52 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 52 },
+    "sourceSize": { "w": 32, "h": 52 },
+    "duration": 100
+   },
+   {
+    "filename": "farrier 55.aseprite",
+    "frame": { "x": 224, "y": 156, "w": 32, "h": 52 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 52 },
+    "sourceSize": { "w": 32, "h": 52 },
+    "duration": 100
+   },
+   {
+    "filename": "farrier 56.aseprite",
+    "frame": { "x": 256, "y": 156, "w": 32, "h": 52 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 52 },
+    "sourceSize": { "w": 32, "h": 52 },
+    "duration": 100
+   },
+   {
+    "filename": "farrier 57.aseprite",
+    "frame": { "x": 288, "y": 156, "w": 32, "h": 52 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 52 },
+    "sourceSize": { "w": 32, "h": 52 },
+    "duration": 100
+   },
+   {
+    "filename": "farrier 58.aseprite",
+    "frame": { "x": 320, "y": 156, "w": 32, "h": 52 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 52 },
+    "sourceSize": { "w": 32, "h": 52 },
+    "duration": 100
+   },
+   {
+    "filename": "farrier 59.aseprite",
+    "frame": { "x": 352, "y": 156, "w": 32, "h": 52 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 52 },
+    "sourceSize": { "w": 32, "h": 52 },
+    "duration": 100
+   },
+   {
+    "filename": "farrier 60.aseprite",
+    "frame": { "x": 384, "y": 156, "w": 32, "h": 52 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 52 },
+    "sourceSize": { "w": 32, "h": 52 },
+    "duration": 100
+   },
+   {
+    "filename": "farrier 61.aseprite",
+    "frame": { "x": 416, "y": 156, "w": 32, "h": 52 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 52 },
+    "sourceSize": { "w": 32, "h": 52 },
+    "duration": 100
+   },
+   {
+    "filename": "farrier 62.aseprite",
+    "frame": { "x": 448, "y": 156, "w": 32, "h": 52 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 52 },
+    "sourceSize": { "w": 32, "h": 52 },
+    "duration": 100
+   },
+   {
+    "filename": "farrier 63.aseprite",
+    "frame": { "x": 480, "y": 156, "w": 32, "h": 52 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 52 },
+    "sourceSize": { "w": 32, "h": 52 },
+    "duration": 100
+   },
+   {
+    "filename": "farrier 64.aseprite",
+    "frame": { "x": 0, "y": 208, "w": 32, "h": 52 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 52 },
+    "sourceSize": { "w": 32, "h": 52 },
+    "duration": 100
+   },
+   {
+    "filename": "farrier 65.aseprite",
+    "frame": { "x": 32, "y": 208, "w": 32, "h": 52 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 52 },
+    "sourceSize": { "w": 32, "h": 52 },
+    "duration": 100
+   },
+   {
+    "filename": "farrier 66.aseprite",
+    "frame": { "x": 64, "y": 208, "w": 32, "h": 52 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 52 },
+    "sourceSize": { "w": 32, "h": 52 },
+    "duration": 100
+   },
+   {
+    "filename": "farrier 67.aseprite",
+    "frame": { "x": 96, "y": 208, "w": 32, "h": 52 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 52 },
+    "sourceSize": { "w": 32, "h": 52 },
+    "duration": 100
+   },
+   {
+    "filename": "farrier 68.aseprite",
+    "frame": { "x": 128, "y": 208, "w": 32, "h": 52 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 52 },
+    "sourceSize": { "w": 32, "h": 52 },
+    "duration": 100
+   },
+   {
+    "filename": "farrier 69.aseprite",
+    "frame": { "x": 160, "y": 208, "w": 32, "h": 52 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 52 },
+    "sourceSize": { "w": 32, "h": 52 },
+    "duration": 100
+   },
+   {
+    "filename": "farrier 70.aseprite",
+    "frame": { "x": 192, "y": 208, "w": 32, "h": 52 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 52 },
+    "sourceSize": { "w": 32, "h": 52 },
+    "duration": 100
+   },
+   {
+    "filename": "farrier 71.aseprite",
+    "frame": { "x": 224, "y": 208, "w": 32, "h": 52 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 52 },
+    "sourceSize": { "w": 32, "h": 52 },
+    "duration": 100
+   }
+ ],
+ "meta": {
+  "app": "https://www.aseprite.org/",
+  "version": "1.3.18.7-dev",
+  "image": "farrier_body.png",
+  "format": "RGBA8888",
+  "size": { "w": 512, "h": 260 },
+  "scale": "1",
+  "frameTags": [
+   { "name": "idle_e", "from": 0, "to": 0, "direction": "forward", "color": "#000000ff" },
+   { "name": "idle_n", "from": 1, "to": 1, "direction": "forward", "color": "#000000ff" },
+   { "name": "idle_ne", "from": 2, "to": 2, "direction": "forward", "color": "#000000ff" },
+   { "name": "idle_nw", "from": 3, "to": 3, "direction": "forward", "color": "#000000ff" },
+   { "name": "idle_s", "from": 4, "to": 4, "direction": "forward", "color": "#000000ff" },
+   { "name": "idle_se", "from": 5, "to": 5, "direction": "forward", "color": "#000000ff" },
+   { "name": "idle_sw", "from": 6, "to": 6, "direction": "forward", "color": "#000000ff" },
+   { "name": "idle_w", "from": 7, "to": 7, "direction": "forward", "color": "#000000ff" },
+   { "name": "walk_e", "from": 8, "to": 15, "direction": "forward", "color": "#000000ff" },
+   { "name": "walk_n", "from": 16, "to": 23, "direction": "forward", "color": "#000000ff" },
+   { "name": "walk_ne", "from": 24, "to": 31, "direction": "forward", "color": "#000000ff" },
+   { "name": "walk_nw", "from": 32, "to": 39, "direction": "forward", "color": "#000000ff" },
+   { "name": "walk_s", "from": 40, "to": 47, "direction": "forward", "color": "#000000ff" },
+   { "name": "walk_se", "from": 48, "to": 55, "direction": "forward", "color": "#000000ff" },
+   { "name": "walk_sw", "from": 56, "to": 63, "direction": "forward", "color": "#000000ff" },
+   { "name": "walk_w", "from": 64, "to": 71, "direction": "forward", "color": "#000000ff" }
+  ]
+ }
+}

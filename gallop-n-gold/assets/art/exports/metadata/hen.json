@@ -1,0 +1,237 @@
+{ "frames": [
+   {
+    "filename": "hen 0.aseprite",
+    "frame": { "x": 0, "y": 0, "w": 20, "h": 22 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 20, "h": 22 },
+    "sourceSize": { "w": 20, "h": 22 },
+    "duration": 100
+   },
+   {
+    "filename": "hen 1.aseprite",
+    "frame": { "x": 20, "y": 0, "w": 20, "h": 22 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 20, "h": 22 },
+    "sourceSize": { "w": 20, "h": 22 },
+    "duration": 100
+   },
+   {
+    "filename": "hen 2.aseprite",
+    "frame": { "x": 40, "y": 0, "w": 20, "h": 22 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 20, "h": 22 },
+    "sourceSize": { "w": 20, "h": 22 },
+    "duration": 100
+   },
+   {
+    "filename": "hen 3.aseprite",
+    "frame": { "x": 60, "y": 0, "w": 20, "h": 22 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 20, "h": 22 },
+    "sourceSize": { "w": 20, "h": 22 },
+    "duration": 100
+   },
+   {
+    "filename": "hen 4.aseprite",
+    "frame": { "x": 80, "y": 0, "w": 20, "h": 22 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 20, "h": 22 },
+    "sourceSize": { "w": 20, "h": 22 },
+    "duration": 100
+   },
+   {
+    "filename": "hen 5.aseprite",
+    "frame": { "x": 100, "y": 0, "w": 20, "h": 22 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 20, "h": 22 },
+    "sourceSize": { "w": 20, "h": 22 },
+    "duration": 100
+   },
+   {
+    "filename": "hen 6.aseprite",
+    "frame": { "x": 120, "y": 0, "w": 20, "h": 22 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 20, "h": 22 },
+    "sourceSize": { "w": 20, "h": 22 },
+    "duration": 100
+   },
+   {
+    "filename": "hen 7.aseprite",
+    "frame": { "x": 140, "y": 0, "w": 20, "h": 22 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 20, "h": 22 },
+    "sourceSize": { "w": 20, "h": 22 },
+    "duration": 100
+   },
+   {
+    "filename": "hen 8.aseprite",
+    "frame": { "x": 160, "y": 0, "w": 20, "h": 22 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 20, "h": 22 },
+    "sourceSize": { "w": 20, "h": 22 },
+    "duration": 100
+   },
+   {
+    "filename": "hen 9.aseprite",
+    "frame": { "x": 180, "y": 0, "w": 20, "h": 22 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 20, "h": 22 },
+    "sourceSize": { "w": 20, "h": 22 },
+    "duration": 100
+   },
+   {
+    "filename": "hen 10.aseprite",
+    "frame": { "x": 200, "y": 0, "w": 20, "h": 22 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 20, "h": 22 },
+    "sourceSize": { "w": 20, "h": 22 },
+    "duration": 100
+   },
+   {
+    "filename": "hen 11.aseprite",
+    "frame": { "x": 220, "y": 0, "w": 20, "h": 22 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 20, "h": 22 },
+    "sourceSize": { "w": 20, "h": 22 },
+    "duration": 100
+   },
+   {
+    "filename": "hen 12.aseprite",
+    "frame": { "x": 240, "y": 0, "w": 20, "h": 22 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 20, "h": 22 },
+    "sourceSize": { "w": 20, "h": 22 },
+    "duration": 100
+   },
+   {
+    "filename": "hen 13.aseprite",
+    "frame": { "x": 260, "y": 0, "w": 20, "h": 22 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 20, "h": 22 },
+    "sourceSize": { "w": 20, "h": 22 },
+    "duration": 100
+   },
+   {
+    "filename": "hen 14.aseprite",
+    "frame": { "x": 280, "y": 0, "w": 20, "h": 22 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 20, "h": 22 },
+    "sourceSize": { "w": 20, "h": 22 },
+    "duration": 100
+   },
+   {
+    "filename": "hen 15.aseprite",
+    "frame": { "x": 300, "y": 0, "w": 20, "h": 22 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 20, "h": 22 },
+    "sourceSize": { "w": 20, "h": 22 },
+    "duration": 100
+   },
+   {
+    "filename": "hen 16.aseprite",
+    "frame": { "x": 0, "y": 22, "w": 20, "h": 22 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 20, "h": 22 },
+    "sourceSize": { "w": 20, "h": 22 },
+    "duration": 100
+   },
+   {
+    "filename": "hen 17.aseprite",
+    "frame": { "x": 20, "y": 22, "w": 20, "h": 22 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 20, "h": 22 },
+    "sourceSize": { "w": 20, "h": 22 },
+    "duration": 100
+   },
+   {
+    "filename": "hen 18.aseprite",
+    "frame": { "x": 40, "y": 22, "w": 20, "h": 22 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 20, "h": 22 },
+    "sourceSize": { "w": 20, "h": 22 },
+    "duration": 100
+   },
+   {
+    "filename": "hen 19.aseprite",
+    "frame": { "x": 60, "y": 22, "w": 20, "h": 22 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 20, "h": 22 },
+    "sourceSize": { "w": 20, "h": 22 },
+    "duration": 100
+   },
+   {
+    "filename": "hen 20.aseprite",
+    "frame": { "x": 80, "y": 22, "w": 20, "h": 22 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 20, "h": 22 },
+    "sourceSize": { "w": 20, "h": 22 },
+    "duration": 100
+   },
+   {
+    "filename": "hen 21.aseprite",
+    "frame": { "x": 100, "y": 22, "w": 20, "h": 22 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 20, "h": 22 },
+    "sourceSize": { "w": 20, "h": 22 },
+    "duration": 100
+   },
+   {
+    "filename": "hen 22.aseprite",
+    "frame": { "x": 120, "y": 22, "w": 20, "h": 22 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 20, "h": 22 },
+    "sourceSize": { "w": 20, "h": 22 },
+    "duration": 100
+   },
+   {
+    "filename": "hen 23.aseprite",
+    "frame": { "x": 140, "y": 22, "w": 20, "h": 22 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 20, "h": 22 },
+    "sourceSize": { "w": 20, "h": 22 },
+    "duration": 100
+   }
+ ],
+ "meta": {
+  "app": "https://www.aseprite.org/",
+  "version": "1.3.18.7-dev",
+  "image": "hen_body.png",
+  "format": "RGBA8888",
+  "size": { "w": 320, "h": 44 },
+  "scale": "1",
+  "frameTags": [
+   { "name": "peck_ne", "from": 0, "to": 1, "direction": "forward", "color": "#000000ff" },
+   { "name": "peck_nw", "from": 2, "to": 3, "direction": "forward", "color": "#000000ff" },
+   { "name": "peck_se", "from": 4, "to": 5, "direction": "forward", "color": "#000000ff" },
+   { "name": "peck_sw", "from": 6, "to": 7, "direction": "forward", "color": "#000000ff" },
+   { "name": "walk_ne", "from": 8, "to": 11, "direction": "forward", "color": "#000000ff" },
+   { "name": "walk_nw", "from": 12, "to": 15, "direction": "forward", "color": "#000000ff" },
+   { "name": "walk_se", "from": 16, "to": 19, "direction": "forward", "color": "#000000ff" },
+   { "name": "walk_sw", "from": 20, "to": 23, "direction": "forward", "color": "#000000ff" }
+  ]
+ }
+}

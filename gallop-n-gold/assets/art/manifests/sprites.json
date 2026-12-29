@@ -1,0 +1,4382 @@
+{
+"version": 1,
+"sheets": {
+"appaloosa_portrait": {
+"w": 272,
+"h": 224,
+"cols": 6,
+"clips": {
+"idle": [
+0,
+12
+]
+},
+"layers": [
+"body",
+"tack"
+],
+"source": "assets/art/aseprite/horses/portrait/appaloosa_portrait.aseprite"
+},
+"appaloosa_race": {
+"w": 160,
+"h": 112,
+"cols": 16,
+"clips": {
+"gallop_l": [
+0,
+16
+],
+"gallop_r": [
+16,
+16
+],
+"canter_l": [
+32,
+12
+],
+"canter_r": [
+44,
+12
+],
+"trot": [
+56,
+12
+],
+"walk": [
+68,
+16
+],
+"idle": [
+84,
+12
+]
+},
+"layers": [
+"body",
+"tack",
+"rider"
+],
+"source": "assets/art/aseprite/horses/race/appaloosa_race.aseprite"
+},
+"appaloosa_ranch": {
+"w": 96,
+"h": 90,
+"cols": 28,
+"clips": {
+"idle_e": [
+0,
+6
+],
+"graze_e": [
+6,
+6
+],
+"walk_e": [
+12,
+8
+],
+"trot_e": [
+20,
+8
+],
+"idle_se": [
+28,
+6
+],
+"graze_se": [
+34,
+6
+],
+"walk_se": [
+40,
+8
+],
+"trot_se": [
+48,
+8
+],
+"idle_s": [
+56,
+6
+],
+"graze_s": [
+62,
+6
+],
+"walk_s": [
+68,
+8
+],
+"trot_s": [
+76,
+8
+],
+"idle_sw": [
+84,
+6
+],
+"graze_sw": [
+90,
+6
+],
+"walk_sw": [
+96,
+8
+],
+"trot_sw": [
+104,
+8
+],
+"idle_w": [
+112,
+6
+],
+"graze_w": [
+118,
+6
+],
+"walk_w": [
+124,
+8
+],
+"trot_w": [
+132,
+8
+],
+"idle_nw": [
+140,
+6
+],
+"graze_nw": [
+146,
+6
+],
+"walk_nw": [
+152,
+8
+],
+"trot_nw": [
+160,
+8
+],
+"idle_n": [
+168,
+6
+],
+"graze_n": [
+174,
+6
+],
+"walk_n": [
+180,
+8
+],
+"trot_n": [
+188,
+8
+],
+"idle_ne": [
+196,
+6
+],
+"graze_ne": [
+202,
+6
+],
+"walk_ne": [
+208,
+8
+],
+"trot_ne": [
+216,
+8
+]
+},
+"layers": [
+"body"
+],
+"source": "assets/art/aseprite/horses/ranch/appaloosa_ranch.aseprite"
+},
+"arabian_portrait": {
+"w": 272,
+"h": 224,
+"cols": 6,
+"clips": {
+"idle": [
+0,
+12
+]
+},
+"layers": [
+"body",
+"tack"
+],
+"source": "assets/art/aseprite/horses/portrait/arabian_portrait.aseprite"
+},
+"arabian_race": {
+"w": 160,
+"h": 112,
+"cols": 16,
+"clips": {
+"gallop_l": [
+0,
+16
+],
+"gallop_r": [
+16,
+16
+],
+"canter_l": [
+32,
+12
+],
+"canter_r": [
+44,
+12
+],
+"trot": [
+56,
+12
+],
+"walk": [
+68,
+16
+],
+"idle": [
+84,
+12
+]
+},
+"layers": [
+"body",
+"tack",
+"rider"
+],
+"source": "assets/art/aseprite/horses/race/arabian_race.aseprite"
+},
+"arabian_ranch": {
+"w": 96,
+"h": 90,
+"cols": 28,
+"clips": {
+"idle_e": [
+0,
+6
+],
+"graze_e": [
+6,
+6
+],
+"walk_e": [
+12,
+8
+],
+"trot_e": [
+20,
+8
+],
+"idle_se": [
+28,
+6
+],
+"graze_se": [
+34,
+6
+],
+"walk_se": [
+40,
+8
+],
+"trot_se": [
+48,
+8
+],
+"idle_s": [
+56,
+6
+],
+"graze_s": [
+62,
+6
+],
+"walk_s": [
+68,
+8
+],
+"trot_s": [
+76,
+8
+],
+"idle_sw": [
+84,
+6
+],
+"graze_sw": [
+90,
+6
+],
+"walk_sw": [
+96,
+8
+],
+"trot_sw": [
+104,
+8
+],
+"idle_w": [
+112,
+6
+],
+"graze_w": [
+118,
+6
+],
+"walk_w": [
+124,
+8
+],
+"trot_w": [
+132,
+8
+],
+"idle_nw": [
+140,
+6
+],
+"graze_nw": [
+146,
+6
+],
+"walk_nw": [
+152,
+8
+],
+"trot_nw": [
+160,
+8
+],
+"idle_n": [
+168,
+6
+],
+"graze_n": [
+174,
+6
+],
+"walk_n": [
+180,
+8
+],
+"trot_n": [
+188,
+8
+],
+"idle_ne": [
+196,
+6
+],
+"graze_ne": [
+202,
+6
+],
+"walk_ne": [
+208,
+8
+],
+"trot_ne": [
+216,
+8
+]
+},
+"layers": [
+"body"
+],
+"source": "assets/art/aseprite/horses/ranch/arabian_ranch.aseprite"
+},
+"foal_portrait": {
+"w": 272,
+"h": 224,
+"cols": 6,
+"clips": {
+"idle": [
+0,
+12
+]
+},
+"layers": [
+"body",
+"tack"
+],
+"source": "assets/art/aseprite/horses/portrait/foal_portrait.aseprite"
+},
+"foal_ranch": {
+"w": 96,
+"h": 90,
+"cols": 28,
+"clips": {
+"idle_e": [
+0,
+6
+],
+"graze_e": [
+6,
+6
+],
+"walk_e": [
+12,
+8
+],
+"trot_e": [
+20,
+8
+],
+"idle_se": [
+28,
+6
+],
+"graze_se": [
+34,
+6
+],
+"walk_se": [
+40,
+8
+],
+"trot_se": [
+48,
+8
+],
+"idle_s": [
+56,
+6
+],
+"graze_s": [
+62,
+6
+],
+"walk_s": [
+68,
+8
+],
+"trot_s": [
+76,
+8
+],
+"idle_sw": [
+84,
+6
+],
+"graze_sw": [
+90,
+6
+],
+"walk_sw": [
+96,
+8
+],
+"trot_sw": [
+104,
+8
+],
+"idle_w": [
+112,
+6
+],
+"graze_w": [
+118,
+6
+],
+"walk_w": [
+124,
+8
+],
+"trot_w": [
+132,
+8
+],
+"idle_nw": [
+140,
+6
+],
+"graze_nw": [
+146,
+6
+],
+"walk_nw": [
+152,
+8
+],
+"trot_nw": [
+160,
+8
+],
+"idle_n": [
+168,
+6
+],
+"graze_n": [
+174,
+6
+],
+"walk_n": [
+180,
+8
+],
+"trot_n": [
+188,
+8
+],
+"idle_ne": [
+196,
+6
+],
+"graze_ne": [
+202,
+6
+],
+"walk_ne": [
+208,
+8
+],
+"trot_ne": [
+216,
+8
+]
+},
+"layers": [
+"body"
+],
+"source": "assets/art/aseprite/horses/ranch/foal_ranch.aseprite"
+},
+"mustang_portrait": {
+"w": 272,
+"h": 224,
+"cols": 6,
+"clips": {
+"idle": [
+0,
+12
+]
+},
+"layers": [
+"body",
+"tack"
+],
+"source": "assets/art/aseprite/horses/portrait/mustang_portrait.aseprite"
+},
+"mustang_race": {
+"w": 160,
+"h": 112,
+"cols": 16,
+"clips": {
+"gallop_l": [
+0,
+16
+],
+"gallop_r": [
+16,
+16
+],
+"canter_l": [
+32,
+12
+],
+"canter_r": [
+44,
+12
+],
+"trot": [
+56,
+12
+],
+"walk": [
+68,
+16
+],
+"idle": [
+84,
+12
+]
+},
+"layers": [
+"body",
+"tack",
+"rider"
+],
+"source": "assets/art/aseprite/horses/race/mustang_race.aseprite"
+},
+"mustang_ranch": {
+"w": 96,
+"h": 90,
+"cols": 28,
+"clips": {
+"idle_e": [
+0,
+6
+],
+"graze_e": [
+6,
+6
+],
+"walk_e": [
+12,
+8
+],
+"trot_e": [
+20,
+8
+],
+"idle_se": [
+28,
+6
+],
+"graze_se": [
+34,
+6
+],
+"walk_se": [
+40,
+8
+],
+"trot_se": [
+48,
+8
+],
+"idle_s": [
+56,
+6
+],
+"graze_s": [
+62,
+6
+],
+"walk_s": [
+68,
+8
+],
+"trot_s": [
+76,
+8
+],
+"idle_sw": [
+84,
+6
+],
+"graze_sw": [
+90,
+6
+],
+"walk_sw": [
+96,
+8
+],
+"trot_sw": [
+104,
+8
+],
+"idle_w": [
+112,
+6
+],
+"graze_w": [
+118,
+6
+],
+"walk_w": [
+124,
+8
+],
+"trot_w": [
+132,
+8
+],
+"idle_nw": [
+140,
+6
+],
+"graze_nw": [
+146,
+6
+],
+"walk_nw": [
+152,
+8
+],
+"trot_nw": [
+160,
+8
+],
+"idle_n": [
+168,
+6
+],
+"graze_n": [
+174,
+6
+],
+"walk_n": [
+180,
+8
+],
+"trot_n": [
+188,
+8
+],
+"idle_ne": [
+196,
+6
+],
+"graze_ne": [
+202,
+6
+],
+"walk_ne": [
+208,
+8
+],
+"trot_ne": [
+216,
+8
+]
+},
+"layers": [
+"body"
+],
+"source": "assets/art/aseprite/horses/ranch/mustang_ranch.aseprite"
+},
+"paint_portrait": {
+"w": 272,
+"h": 224,
+"cols": 6,
+"clips": {
+"idle": [
+0,
+12
+]
+},
+"layers": [
+"body",
+"tack"
+],
+"source": "assets/art/aseprite/horses/portrait/paint_portrait.aseprite"
+},
+"paint_race": {
+"w": 160,
+"h": 112,
+"cols": 16,
+"clips": {
+"gallop_l": [
+0,
+16
+],
+"gallop_r": [
+16,
+16
+],
+"canter_l": [
+32,
+12
+],
+"canter_r": [
+44,
+12
+],
+"trot": [
+56,
+12
+],
+"walk": [
+68,
+16
+],
+"idle": [
+84,
+12
+]
+},
+"layers": [
+"body",
+"tack",
+"rider"
+],
+"source": "assets/art/aseprite/horses/race/paint_race.aseprite"
+},
+"paint_ranch": {
+"w": 96,
+"h": 90,
+"cols": 28,
+"clips": {
+"idle_e": [
+0,
+6
+],
+"graze_e": [
+6,
+6
+],
+"walk_e": [
+12,
+8
+],
+"trot_e": [
+20,
+8
+],
+"idle_se": [
+28,
+6
+],
+"graze_se": [
+34,
+6
+],
+"walk_se": [
+40,
+8
+],
+"trot_se": [
+48,
+8
+],
+"idle_s": [
+56,
+6
+],
+"graze_s": [
+62,
+6
+],
+"walk_s": [
+68,
+8
+],
+"trot_s": [
+76,
+8
+],
+"idle_sw": [
+84,
+6
+],
+"graze_sw": [
+90,
+6
+],
+"walk_sw": [
+96,
+8
+],
+"trot_sw": [
+104,
+8
+],
+"idle_w": [
+112,
+6
+],
+"graze_w": [
+118,
+6
+],
+"walk_w": [
+124,
+8
+],
+"trot_w": [
+132,
+8
+],
+"idle_nw": [
+140,
+6
+],
+"graze_nw": [
+146,
+6
+],
+"walk_nw": [
+152,
+8
+],
+"trot_nw": [
+160,
+8
+],
+"idle_n": [
+168,
+6
+],
+"graze_n": [
+174,
+6
+],
+"walk_n": [
+180,
+8
+],
+"trot_n": [
+188,
+8
+],
+"idle_ne": [
+196,
+6
+],
+"graze_ne": [
+202,
+6
+],
+"walk_ne": [
+208,
+8
+],
+"trot_ne": [
+216,
+8
+]
+},
+"layers": [
+"body"
+],
+"source": "assets/art/aseprite/horses/ranch/paint_ranch.aseprite"
+},
+"quarter_portrait": {
+"w": 272,
+"h": 224,
+"cols": 6,
+"clips": {
+"idle": [
+0,
+12
+]
+},
+"layers": [
+"body",
+"tack"
+],
+"source": "assets/art/aseprite/horses/portrait/quarter_portrait.aseprite"
+},
+"quarter_race": {
+"w": 160,
+"h": 112,
+"cols": 16,
+"clips": {
+"gallop_l": [
+0,
+16
+],
+"gallop_r": [
+16,
+16
+],
+"canter_l": [
+32,
+12
+],
+"canter_r": [
+44,
+12
+],
+"trot": [
+56,
+12
+],
+"walk": [
+68,
+16
+],
+"idle": [
+84,
+12
+]
+},
+"layers": [
+"body",
+"tack",
+"rider"
+],
+"source": "assets/art/aseprite/horses/race/quarter_race.aseprite"
+},
+"quarter_ranch": {
+"w": 96,
+"h": 90,
+"cols": 28,
+"clips": {
+"idle_e": [
+0,
+6
+],
+"graze_e": [
+6,
+6
+],
+"walk_e": [
+12,
+8
+],
+"trot_e": [
+20,
+8
+],
+"idle_se": [
+28,
+6
+],
+"graze_se": [
+34,
+6
+],
+"walk_se": [
+40,
+8
+],
+"trot_se": [
+48,
+8
+],
+"idle_s": [
+56,
+6
+],
+"graze_s": [
+62,
+6
+],
+"walk_s": [
+68,
+8
+],
+"trot_s": [
+76,
+8
+],
+"idle_sw": [
+84,
+6
+],
+"graze_sw": [
+90,
+6
+],
+"walk_sw": [
+96,
+8
+],
+"trot_sw": [
+104,
+8
+],
+"idle_w": [
+112,
+6
+],
+"graze_w": [
+118,
+6
+],
+"walk_w": [
+124,
+8
+],
+"trot_w": [
+132,
+8
+],
+"idle_nw": [
+140,
+6
+],
+"graze_nw": [
+146,
+6
+],
+"walk_nw": [
+152,
+8
+],
+"trot_nw": [
+160,
+8
+],
+"idle_n": [
+168,
+6
+],
+"graze_n": [
+174,
+6
+],
+"walk_n": [
+180,
+8
+],
+"trot_n": [
+188,
+8
+],
+"idle_ne": [
+196,
+6
+],
+"graze_ne": [
+202,
+6
+],
+"walk_ne": [
+208,
+8
+],
+"trot_ne": [
+216,
+8
+]
+},
+"layers": [
+"body"
+],
+"source": "assets/art/aseprite/horses/ranch/quarter_ranch.aseprite"
+},
+"thoroughbred_portrait": {
+"w": 272,
+"h": 224,
+"cols": 6,
+"clips": {
+"idle": [
+0,
+12
+]
+},
+"layers": [
+"body",
+"tack"
+],
+"source": "assets/art/aseprite/horses/portrait/thoroughbred_portrait.aseprite"
+},
+"thoroughbred_race": {
+"w": 160,
+"h": 112,
+"cols": 16,
+"clips": {
+"gallop_l": [
+0,
+16
+],
+"gallop_r": [
+16,
+16
+],
+"canter_l": [
+32,
+12
+],
+"canter_r": [
+44,
+12
+],
+"trot": [
+56,
+12
+],
+"walk": [
+68,
+16
+],
+"idle": [
+84,
+12
+]
+},
+"layers": [
+"body",
+"tack",
+"rider"
+],
+"source": "assets/art/aseprite/horses/race/thoroughbred_race.aseprite"
+},
+"thoroughbred_ranch": {
+"w": 96,
+"h": 90,
+"cols": 28,
+"clips": {
+"idle_e": [
+0,
+6
+],
+"graze_e": [
+6,
+6
+],
+"walk_e": [
+12,
+8
+],
+"trot_e": [
+20,
+8
+],
+"idle_se": [
+28,
+6
+],
+"graze_se": [
+34,
+6
+],
+"walk_se": [
+40,
+8
+],
+"trot_se": [
+48,
+8
+],
+"idle_s": [
+56,
+6
+],
+"graze_s": [
+62,
+6
+],
+"walk_s": [
+68,
+8
+],
+"trot_s": [
+76,
+8
+],
+"idle_sw": [
+84,
+6
+],
+"graze_sw": [
+90,
+6
+],
+"walk_sw": [
+96,
+8
+],
+"trot_sw": [
+104,
+8
+],
+"idle_w": [
+112,
+6
+],
+"graze_w": [
+118,
+6
+],
+"walk_w": [
+124,
+8
+],
+"trot_w": [
+132,
+8
+],
+"idle_nw": [
+140,
+6
+],
+"graze_nw": [
+146,
+6
+],
+"walk_nw": [
+152,
+8
+],
+"trot_nw": [
+160,
+8
+],
+"idle_n": [
+168,
+6
+],
+"graze_n": [
+174,
+6
+],
+"walk_n": [
+180,
+8
+],
+"trot_n": [
+188,
+8
+],
+"idle_ne": [
+196,
+6
+],
+"graze_ne": [
+202,
+6
+],
+"walk_ne": [
+208,
+8
+],
+"trot_ne": [
+216,
+8
+]
+},
+"layers": [
+"body"
+],
+"source": "assets/art/aseprite/horses/ranch/thoroughbred_ranch.aseprite"
+},
+"warmblood_portrait": {
+"w": 272,
+"h": 224,
+"cols": 6,
+"clips": {
+"idle": [
+0,
+12
+]
+},
+"layers": [
+"body",
+"tack"
+],
+"source": "assets/art/aseprite/horses/portrait/warmblood_portrait.aseprite"
+},
+"warmblood_race": {
+"w": 160,
+"h": 112,
+"cols": 16,
+"clips": {
+"gallop_l": [
+0,
+16
+],
+"gallop_r": [
+16,
+16
+],
+"canter_l": [
+32,
+12
+],
+"canter_r": [
+44,
+12
+],
+"trot": [
+56,
+12
+],
+"walk": [
+68,
+16
+],
+"idle": [
+84,
+12
+]
+},
+"layers": [
+"body",
+"tack",
+"rider"
+],
+"source": "assets/art/aseprite/horses/race/warmblood_race.aseprite"
+},
+"warmblood_ranch": {
+"w": 96,
+"h": 90,
+"cols": 28,
+"clips": {
+"idle_e": [
+0,
+6
+],
+"graze_e": [
+6,
+6
+],
+"walk_e": [
+12,
+8
+],
+"trot_e": [
+20,
+8
+],
+"idle_se": [
+28,
+6
+],
+"graze_se": [
+34,
+6
+],
+"walk_se": [
+40,
+8
+],
+"trot_se": [
+48,
+8
+],
+"idle_s": [
+56,
+6
+],
+"graze_s": [
+62,
+6
+],
+"walk_s": [
+68,
+8
+],
+"trot_s": [
+76,
+8
+],
+"idle_sw": [
+84,
+6
+],
+"graze_sw": [
+90,
+6
+],
+"walk_sw": [
+96,
+8
+],
+"trot_sw": [
+104,
+8
+],
+"idle_w": [
+112,
+6
+],
+"graze_w": [
+118,
+6
+],
+"walk_w": [
+124,
+8
+],
+"trot_w": [
+132,
+8
+],
+"idle_nw": [
+140,
+6
+],
+"graze_nw": [
+146,
+6
+],
+"walk_nw": [
+152,
+8
+],
+"trot_nw": [
+160,
+8
+],
+"idle_n": [
+168,
+6
+],
+"graze_n": [
+174,
+6
+],
+"walk_n": [
+180,
+8
+],
+"trot_n": [
+188,
+8
+],
+"idle_ne": [
+196,
+6
+],
+"graze_ne": [
+202,
+6
+],
+"walk_ne": [
+208,
+8
+],
+"trot_ne": [
+216,
+8
+]
+},
+"layers": [
+"body"
+],
+"source": "assets/art/aseprite/horses/ranch/warmblood_ranch.aseprite"
+},
+"player": {
+"w": 32,
+"h": 52,
+"cols": 16,
+"clips": {
+"idle_e": [
+0,
+1
+],
+"idle_n": [
+1,
+1
+],
+"idle_ne": [
+2,
+1
+],
+"idle_nw": [
+3,
+1
+],
+"idle_s": [
+4,
+1
+],
+"idle_se": [
+5,
+1
+],
+"idle_sw": [
+6,
+1
+],
+"idle_w": [
+7,
+1
+],
+"walk_e": [
+8,
+8
+],
+"walk_n": [
+16,
+8
+],
+"walk_ne": [
+24,
+8
+],
+"walk_nw": [
+32,
+8
+],
+"walk_s": [
+40,
+8
+],
+"walk_se": [
+48,
+8
+],
+"walk_sw": [
+56,
+8
+],
+"walk_w": [
+64,
+8
+]
+},
+"layers": [
+"body"
+],
+"source": "assets/art/aseprite/ranch/player.aseprite"
+},
+"hand": {
+"w": 32,
+"h": 52,
+"cols": 16,
+"clips": {
+"idle_e": [
+0,
+1
+],
+"idle_n": [
+1,
+1
+],
+"idle_ne": [
+2,
+1
+],
+"idle_nw": [
+3,
+1
+],
+"idle_s": [
+4,
+1
+],
+"idle_se": [
+5,
+1
+],
+"idle_sw": [
+6,
+1
+],
+"idle_w": [
+7,
+1
+],
+"walk_e": [
+8,
+8
+],
+"walk_n": [
+16,
+8
+],
+"walk_ne": [
+24,
+8
+],
+"walk_nw": [
+32,
+8
+],
+"walk_s": [
+40,
+8
+],
+"walk_se": [
+48,
+8
+],
+"walk_sw": [
+56,
+8
+],
+"walk_w": [
+64,
+8
+]
+},
+"layers": [
+"body"
+],
+"source": "assets/art/aseprite/ranch/hand.aseprite"
+},
+"trainer": {
+"w": 32,
+"h": 52,
+"cols": 16,
+"clips": {
+"idle_e": [
+0,
+1
+],
+"idle_n": [
+1,
+1
+],
+"idle_ne": [
+2,
+1
+],
+"idle_nw": [
+3,
+1
+],
+"idle_s": [
+4,
+1
+],
+"idle_se": [
+5,
+1
+],
+"idle_sw": [
+6,
+1
+],
+"idle_w": [
+7,
+1
+],
+"walk_e": [
+8,
+8
+],
+"walk_n": [
+16,
+8
+],
+"walk_ne": [
+24,
+8
+],
+"walk_nw": [
+32,
+8
+],
+"walk_s": [
+40,
+8
+],
+"walk_se": [
+48,
+8
+],
+"walk_sw": [
+56,
+8
+],
+"walk_w": [
+64,
+8
+]
+},
+"layers": [
+"body"
+],
+"source": "assets/art/aseprite/ranch/trainer.aseprite"
+},
+"vet": {
+"w": 32,
+"h": 52,
+"cols": 16,
+"clips": {
+"idle_e": [
+0,
+1
+],
+"idle_n": [
+1,
+1
+],
+"idle_ne": [
+2,
+1
+],
+"idle_nw": [
+3,
+1
+],
+"idle_s": [
+4,
+1
+],
+"idle_se": [
+5,
+1
+],
+"idle_sw": [
+6,
+1
+],
+"idle_w": [
+7,
+1
+],
+"walk_e": [
+8,
+8
+],
+"walk_n": [
+16,
+8
+],
+"walk_ne": [
+24,
+8
+],
+"walk_nw": [
+32,
+8
+],
+"walk_s": [
+40,
+8
+],
+"walk_se": [
+48,
+8
+],
+"walk_sw": [
+56,
+8
+],
+"walk_w": [
+64,
+8
+]
+},
+"layers": [
+"body"
+],
+"source": "assets/art/aseprite/ranch/vet.aseprite"
+},
+"farrier": {
+"w": 32,
+"h": 52,
+"cols": 16,
+"clips": {
+"idle_e": [
+0,
+1
+],
+"idle_n": [
+1,
+1
+],
+"idle_ne": [
+2,
+1
+],
+"idle_nw": [
+3,
+1
+],
+"idle_s": [
+4,
+1
+],
+"idle_se": [
+5,
+1
+],
+"idle_sw": [
+6,
+1
+],
+"idle_w": [
+7,
+1
+],
+"walk_e": [
+8,
+8
+],
+"walk_n": [
+16,
+8
+],
+"walk_ne": [
+24,
+8
+],
+"walk_nw": [
+32,
+8
+],
+"walk_s": [
+40,
+8
+],
+"walk_se": [
+48,
+8
+],
+"walk_sw": [
+56,
+8
+],
+"walk_w": [
+64,
+8
+]
+},
+"layers": [
+"body"
+],
+"source": "assets/art/aseprite/ranch/farrier.aseprite"
+},
+"breeder": {
+"w": 32,
+"h": 52,
+"cols": 16,
+"clips": {
+"idle_e": [
+0,
+1
+],
+"idle_n": [
+1,
+1
+],
+"idle_ne": [
+2,
+1
+],
+"idle_nw": [
+3,
+1
+],
+"idle_s": [
+4,
+1
+],
+"idle_se": [
+5,
+1
+],
+"idle_sw": [
+6,
+1
+],
+"idle_w": [
+7,
+1
+],
+"walk_e": [
+8,
+8
+],
+"walk_n": [
+16,
+8
+],
+"walk_ne": [
+24,
+8
+],
+"walk_nw": [
+32,
+8
+],
+"walk_s": [
+40,
+8
+],
+"walk_se": [
+48,
+8
+],
+"walk_sw": [
+56,
+8
+],
+"walk_w": [
+64,
+8
+]
+},
+"layers": [
+"body"
+],
+"source": "assets/art/aseprite/ranch/breeder.aseprite"
+},
+"manager": {
+"w": 32,
+"h": 52,
+"cols": 16,
+"clips": {
+"idle_e": [
+0,
+1
+],
+"idle_n": [
+1,
+1
+],
+"idle_ne": [
+2,
+1
+],
+"idle_nw": [
+3,
+1
+],
+"idle_s": [
+4,
+1
+],
+"idle_se": [
+5,
+1
+],
+"idle_sw": [
+6,
+1
+],
+"idle_w": [
+7,
+1
+],
+"walk_e": [
+8,
+8
+],
+"walk_n": [
+16,
+8
+],
+"walk_ne": [
+24,
+8
+],
+"walk_nw": [
+32,
+8
+],
+"walk_s": [
+40,
+8
+],
+"walk_se": [
+48,
+8
+],
+"walk_sw": [
+56,
+8
+],
+"walk_w": [
+64,
+8
+]
+},
+"layers": [
+"body"
+],
+"source": "assets/art/aseprite/ranch/manager.aseprite"
+},
+"rival": {
+"w": 32,
+"h": 52,
+"cols": 16,
+"clips": {
+"idle_e": [
+0,
+1
+],
+"idle_n": [
+1,
+1
+],
+"idle_ne": [
+2,
+1
+],
+"idle_nw": [
+3,
+1
+],
+"idle_s": [
+4,
+1
+],
+"idle_se": [
+5,
+1
+],
+"idle_sw": [
+6,
+1
+],
+"idle_w": [
+7,
+1
+],
+"walk_e": [
+8,
+8
+],
+"walk_n": [
+16,
+8
+],
+"walk_ne": [
+24,
+8
+],
+"walk_nw": [
+32,
+8
+],
+"walk_s": [
+40,
+8
+],
+"walk_se": [
+48,
+8
+],
+"walk_sw": [
+56,
+8
+],
+"walk_w": [
+64,
+8
+]
+},
+"layers": [
+"body"
+],
+"source": "assets/art/aseprite/ranch/rival.aseprite"
+},
+"dog": {
+"w": 36,
+"h": 32,
+"cols": 16,
+"clips": {
+"walk_ne": [
+0,
+6
+],
+"walk_nw": [
+6,
+6
+],
+"walk_se": [
+12,
+6
+],
+"walk_sw": [
+18,
+6
+]
+},
+"layers": [
+"body"
+],
+"source": "assets/art/aseprite/ranch/dog.aseprite"
+},
+"hen": {
+"w": 20,
+"h": 22,
+"cols": 16,
+"clips": {
+"peck_ne": [
+0,
+2
+],
+"peck_nw": [
+2,
+2
+],
+"peck_se": [
+4,
+2
+],
+"peck_sw": [
+6,
+2
+],
+"walk_ne": [
+8,
+4
+],
+"walk_nw": [
+12,
+4
+],
+"walk_se": [
+16,
+4
+],
+"walk_sw": [
+20,
+4
+]
+},
+"layers": [
+"body"
+],
+"source": "assets/art/aseprite/ranch/hen.aseprite"
+},
+"rooster": {
+"w": 20,
+"h": 22,
+"cols": 16,
+"clips": {
+"peck_ne": [
+0,
+2
+],
+"peck_nw": [
+2,
+2
+],
+"peck_se": [
+4,
+2
+],
+"peck_sw": [
+6,
+2
+],
+"walk_ne": [
+8,
+4
+],
+"walk_nw": [
+12,
+4
+],
+"walk_se": [
+16,
+4
+],
+"walk_sw": [
+20,
+4
+]
+},
+"layers": [
+"body"
+],
+"source": "assets/art/aseprite/ranch/rooster.aseprite"
+}
+},
+"sprites": {
+"farmhouse_r0": {
+"w": 286,
+"h": 231,
+"ox": 123,
+"oy": 169,
+"fp": [
+4,
+4
+],
+"layers": [
+"shadow",
+"body",
+"emission"
+]
+},
+"stable1_r0": {
+"w": 265,
+"h": 186,
+"ox": 114,
+"oy": 132,
+"fp": [
+4,
+3
+],
+"layers": [
+"shadow",
+"body",
+"emission"
+]
+},
+"vet_r1": {
+"w": 210,
+"h": 152,
+"ox": 86,
+"oy": 113,
+"fp": [
+3,
+2
+],
+"layers": [
+"shadow",
+"body",
+"emission"
+]
+},
+"pine0": {
+"w": 151,
+"h": 166,
+"ox": 46,
+"oy": 150,
+"fp": [
+1,
+1
+],
+"layers": [
+"shadow",
+"body"
+]
+},
+"trough_r0": {
+"w": 57,
+"h": 39,
+"ox": 23,
+"oy": 28,
+"fp": [
+1,
+1
+],
+"layers": [
+"shadow",
+"body"
+]
+},
+"hay_round": {
+"w": 54,
+"h": 39,
+"ox": 21,
+"oy": 32,
+"fp": [
+1,
+1
+],
+"layers": [
+"shadow",
+"body"
+]
+},
+"lamp": {
+"w": 51,
+"h": 64,
+"ox": 5,
+"oy": 62,
+"fp": [
+1,
+1
+],
+"layers": [
+"shadow",
+"body",
+"emission"
+]
+},
+"oak0": {
+"w": 146,
+"h": 115,
+"ox": 49,
+"oy": 108,
+"fp": [
+1,
+1
+],
+"layers": [
+"shadow",
+"body"
+]
+},
+"fence_r0": {
+"w": 52,
+"h": 42,
+"ox": 19,
+"oy": 37,
+"fp": [
+1,
+1
+],
+"layers": [
+"shadow",
+"body"
+]
+},
+"i_coin": {
+"w": 32,
+"h": 32,
+"ox": 16,
+"oy": 16,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"i_horse": {
+"w": 32,
+"h": 32,
+"ox": 16,
+"oy": 16,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"i_race": {
+"w": 32,
+"h": 32,
+"ox": 16,
+"oy": 16,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"i_market": {
+"w": 32,
+"h": 32,
+"ox": 16,
+"oy": 16,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"i_breeding": {
+"w": 32,
+"h": 32,
+"ox": 16,
+"oy": 16,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"i_finance": {
+"w": 32,
+"h": 32,
+"ox": 16,
+"oy": 16,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"i_staff": {
+"w": 32,
+"h": 32,
+"ox": 16,
+"oy": 16,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"i_build": {
+"w": 32,
+"h": 32,
+"ox": 16,
+"oy": 16,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"i_calendar": {
+"w": 32,
+"h": 32,
+"ox": 16,
+"oy": 16,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"i_settings": {
+"w": 32,
+"h": 32,
+"ox": 16,
+"oy": 16,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"i_hay": {
+"w": 32,
+"h": 32,
+"ox": 16,
+"oy": 16,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"i_oats": {
+"w": 32,
+"h": 32,
+"ox": 16,
+"oy": 16,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"i_water": {
+"w": 32,
+"h": 32,
+"ox": 16,
+"oy": 16,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"i_brush": {
+"w": 32,
+"h": 32,
+"ox": 16,
+"oy": 16,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"i_medkit": {
+"w": 32,
+"h": 32,
+"ox": 16,
+"oy": 16,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"i_apple": {
+"w": 32,
+"h": 32,
+"ox": 16,
+"oy": 16,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"i_carrot": {
+"w": 32,
+"h": 32,
+"ox": 16,
+"oy": 16,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"i_saddle": {
+"w": 32,
+"h": 32,
+"ox": 16,
+"oy": 16,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"i_bridle": {
+"w": 32,
+"h": 32,
+"ox": 16,
+"oy": 16,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"i_cloth": {
+"w": 32,
+"h": 32,
+"ox": 16,
+"oy": 16,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"i_blinkers": {
+"w": 32,
+"h": 32,
+"ox": 16,
+"oy": 16,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"i_bandage": {
+"w": 32,
+"h": 32,
+"ox": 16,
+"oy": 16,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"i_horseshoe": {
+"w": 32,
+"h": 32,
+"ox": 16,
+"oy": 16,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"i_helmet": {
+"w": 32,
+"h": 32,
+"ox": 16,
+"oy": 16,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"i_silks": {
+"w": 32,
+"h": 32,
+"ox": 16,
+"oy": 16,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"i_boots": {
+"w": 32,
+"h": 32,
+"ox": 16,
+"oy": 16,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"i_trophy": {
+"w": 32,
+"h": 32,
+"ox": 16,
+"oy": 29,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"i_bolt": {
+"w": 32,
+"h": 32,
+"ox": 16,
+"oy": 16,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"i_star": {
+"w": 32,
+"h": 32,
+"ox": 16,
+"oy": 16,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"i_hoofcare": {
+"w": 32,
+"h": 32,
+"ox": 16,
+"oy": 16,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"i_ranch": {
+"w": 32,
+"h": 32,
+"ox": 16,
+"oy": 16,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"i_dna": {
+"w": 32,
+"h": 32,
+"ox": 16,
+"oy": 16,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"i_moon": {
+"w": 32,
+"h": 32,
+"ox": 16,
+"oy": 16,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"i_bell": {
+"w": 32,
+"h": 32,
+"ox": 16,
+"oy": 16,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"stable3_r0": {
+"w": 393,
+"h": 248,
+"ox": 178,
+"oy": 162,
+"fp": [
+8,
+3
+],
+"layers": [
+"shadow",
+"body",
+"emission"
+]
+},
+"stable3_r1": {
+"w": 393,
+"h": 248,
+"ox": 178,
+"oy": 163,
+"fp": [
+8,
+3
+],
+"layers": [
+"shadow",
+"body"
+]
+},
+"stable2_r0": {
+"w": 329,
+"h": 224,
+"ox": 146,
+"oy": 154,
+"fp": [
+6,
+3
+],
+"layers": [
+"shadow",
+"body",
+"emission"
+]
+},
+"stable2_r1": {
+"w": 329,
+"h": 224,
+"ox": 146,
+"oy": 155,
+"fp": [
+6,
+3
+],
+"layers": [
+"shadow",
+"body"
+]
+},
+"farmhouse_r1": {
+"w": 263,
+"h": 216,
+"ox": 114,
+"oy": 154,
+"fp": [
+4,
+4
+],
+"layers": [
+"shadow",
+"body",
+"emission"
+]
+},
+"stable1_r1": {
+"w": 265,
+"h": 185,
+"ox": 114,
+"oy": 132,
+"fp": [
+4,
+3
+],
+"layers": [
+"shadow",
+"body"
+]
+},
+"feed_r0": {
+"w": 172,
+"h": 127,
+"ox": 70,
+"oy": 96,
+"fp": [
+2,
+2
+],
+"layers": [
+"shadow",
+"body",
+"emission"
+]
+},
+"tack_r0": {
+"w": 171,
+"h": 127,
+"ox": 69,
+"oy": 96,
+"fp": [
+2,
+2
+],
+"layers": [
+"shadow",
+"body",
+"emission"
+]
+},
+"staff_r0": {
+"w": 205,
+"h": 148,
+"ox": 85,
+"oy": 109,
+"fp": [
+3,
+2
+],
+"layers": [
+"shadow",
+"body",
+"emission"
+]
+},
+"vet_r0": {
+"w": 209,
+"h": 152,
+"ox": 86,
+"oy": 113,
+"fp": [
+3,
+2
+],
+"layers": [
+"shadow",
+"body",
+"emission"
+]
+},
+"breeding_r0": {
+"w": 264,
+"h": 186,
+"ox": 112,
+"oy": 134,
+"fp": [
+4,
+3
+],
+"layers": [
+"shadow",
+"body",
+"emission"
+]
+},
+"feed_r1": {
+"w": 172,
+"h": 127,
+"ox": 70,
+"oy": 96,
+"fp": [
+2,
+2
+],
+"layers": [
+"shadow",
+"body"
+]
+},
+"tack_r1": {
+"w": 171,
+"h": 127,
+"ox": 69,
+"oy": 96,
+"fp": [
+2,
+2
+],
+"layers": [
+"shadow",
+"body"
+]
+},
+"staff_r1": {
+"w": 206,
+"h": 148,
+"ox": 85,
+"oy": 109,
+"fp": [
+3,
+2
+],
+"layers": [
+"shadow",
+"body",
+"emission"
+]
+},
+"breeding_r1": {
+"w": 264,
+"h": 186,
+"ox": 112,
+"oy": 134,
+"fp": [
+4,
+3
+],
+"layers": [
+"shadow",
+"body",
+"emission"
+]
+},
+"pen": {
+"w": 276,
+"h": 158,
+"ox": 128,
+"oy": 93,
+"fp": [
+6,
+6
+],
+"layers": [
+"shadow",
+"body"
+]
+},
+"c_laurel": {
+"w": 274,
+"h": 150,
+"ox": 137,
+"oy": 146,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"windmill": {
+"w": 163,
+"h": 191,
+"ox": 30,
+"oy": 161,
+"fp": [
+2,
+2
+],
+"layers": [
+"shadow",
+"body"
+]
+},
+"c_camtower": {
+"w": 78,
+"h": 216,
+"ox": 39,
+"oy": 214,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"pine1": {
+"w": 131,
+"h": 138,
+"ox": 46,
+"oy": 121,
+"fp": [
+1,
+1
+],
+"layers": [
+"shadow",
+"body"
+]
+},
+"pine2": {
+"w": 149,
+"h": 163,
+"ox": 46,
+"oy": 147,
+"fp": [
+1,
+1
+],
+"layers": [
+"shadow",
+"body"
+]
+},
+"feeder_r0": {
+"w": 78,
+"h": 57,
+"ox": 30,
+"oy": 46,
+"fp": [
+1,
+1
+],
+"layers": [
+"shadow",
+"body"
+]
+},
+"bench_r0": {
+"w": 49,
+"h": 36,
+"ox": 19,
+"oy": 28,
+"fp": [
+1,
+1
+],
+"layers": [
+"shadow",
+"body"
+]
+},
+"wheelbarrow_r0": {
+"w": 45,
+"h": 30,
+"ox": 22,
+"oy": 23,
+"fp": [
+1,
+1
+],
+"layers": [
+"shadow",
+"body"
+]
+},
+"logs_r0": {
+"w": 48,
+"h": 36,
+"ox": 21,
+"oy": 26,
+"fp": [
+1,
+1
+],
+"layers": [
+"shadow",
+"body"
+]
+},
+"sign_r0": {
+"w": 111,
+"h": 93,
+"ox": 34,
+"oy": 79,
+"fp": [
+2,
+1
+],
+"layers": [
+"shadow",
+"body"
+]
+},
+"cart_r0": {
+"w": 72,
+"h": 51,
+"ox": 28,
+"oy": 37,
+"fp": [
+2,
+1
+],
+"layers": [
+"shadow",
+"body"
+]
+},
+"trailer_r0": {
+"w": 123,
+"h": 92,
+"ox": 45,
+"oy": 71,
+"fp": [
+2,
+1
+],
+"layers": [
+"shadow",
+"body"
+]
+},
+"jump_r0": {
+"w": 62,
+"h": 47,
+"ox": 23,
+"oy": 35,
+"fp": [
+1,
+1
+],
+"layers": [
+"shadow",
+"body"
+]
+},
+"saddle_stand_r0": {
+"w": 33,
+"h": 33,
+"ox": 12,
+"oy": 26,
+"fp": [
+1,
+1
+],
+"layers": [
+"shadow",
+"body"
+]
+},
+"podium_r0": {
+"w": 115,
+"h": 96,
+"ox": 38,
+"oy": 77,
+"fp": [
+2,
+1
+],
+"layers": [
+"shadow",
+"body"
+]
+},
+"chicken_coop_r0": {
+"w": 72,
+"h": 55,
+"ox": 28,
+"oy": 45,
+"fp": [
+1,
+1
+],
+"layers": [
+"shadow",
+"body"
+]
+},
+"trough_r1": {
+"w": 57,
+"h": 39,
+"ox": 23,
+"oy": 28,
+"fp": [
+1,
+1
+],
+"layers": [
+"shadow",
+"body"
+]
+},
+"feeder_r1": {
+"w": 78,
+"h": 57,
+"ox": 30,
+"oy": 46,
+"fp": [
+1,
+1
+],
+"layers": [
+"shadow",
+"body"
+]
+},
+"bench_r1": {
+"w": 42,
+"h": 36,
+"ox": 17,
+"oy": 28,
+"fp": [
+1,
+1
+],
+"layers": [
+"shadow",
+"body"
+]
+},
+"wheelbarrow_r1": {
+"w": 45,
+"h": 27,
+"ox": 22,
+"oy": 21,
+"fp": [
+1,
+1
+],
+"layers": [
+"shadow",
+"body"
+]
+},
+"logs_r1": {
+"w": 48,
+"h": 36,
+"ox": 21,
+"oy": 26,
+"fp": [
+1,
+1
+],
+"layers": [
+"shadow",
+"body"
+]
+},
+"sign_r1": {
+"w": 111,
+"h": 93,
+"ox": 34,
+"oy": 79,
+"fp": [
+2,
+1
+],
+"layers": [
+"shadow",
+"body"
+]
+},
+"cart_r1": {
+"w": 72,
+"h": 46,
+"ox": 28,
+"oy": 37,
+"fp": [
+2,
+1
+],
+"layers": [
+"shadow",
+"body"
+]
+},
+"trailer_r1": {
+"w": 123,
+"h": 89,
+"ox": 45,
+"oy": 71,
+"fp": [
+2,
+1
+],
+"layers": [
+"shadow",
+"body"
+]
+},
+"jump_r1": {
+"w": 62,
+"h": 47,
+"ox": 23,
+"oy": 35,
+"fp": [
+1,
+1
+],
+"layers": [
+"shadow",
+"body"
+]
+},
+"saddle_stand_r1": {
+"w": 33,
+"h": 31,
+"ox": 12,
+"oy": 24,
+"fp": [
+1,
+1
+],
+"layers": [
+"shadow",
+"body"
+]
+},
+"podium_r1": {
+"w": 89,
+"h": 96,
+"ox": 38,
+"oy": 77,
+"fp": [
+2,
+1
+],
+"layers": [
+"shadow",
+"body"
+]
+},
+"chicken_coop_r1": {
+"w": 73,
+"h": 55,
+"ox": 28,
+"oy": 45,
+"fp": [
+1,
+1
+],
+"layers": [
+"shadow",
+"body"
+]
+},
+"hay_stack": {
+"w": 47,
+"h": 34,
+"ox": 21,
+"oy": 24,
+"fp": [
+1,
+1
+],
+"layers": [
+"shadow",
+"body"
+]
+},
+"barrel": {
+"w": 29,
+"h": 25,
+"ox": 9,
+"oy": 21,
+"fp": [
+1,
+1
+],
+"layers": [
+"shadow",
+"body"
+]
+},
+"crate": {
+"w": 36,
+"h": 28,
+"ox": 13,
+"oy": 21,
+"fp": [
+1,
+1
+],
+"layers": [
+"shadow",
+"body"
+]
+},
+"well": {
+"w": 88,
+"h": 71,
+"ox": 29,
+"oy": 63,
+"fp": [
+1,
+1
+],
+"layers": [
+"shadow",
+"body"
+]
+},
+"water_tower": {
+"w": 130,
+"h": 133,
+"ox": 29,
+"oy": 118,
+"fp": [
+2,
+2
+],
+"layers": [
+"shadow",
+"body"
+]
+},
+"c_oak1": {
+"w": 95,
+"h": 119,
+"ox": 45,
+"oy": 113,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"c_oak2": {
+"w": 96,
+"h": 117,
+"ox": 46,
+"oy": 111,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"c_pine4": {
+"w": 88,
+"h": 170,
+"ox": 43,
+"oy": 166,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"c_pine5": {
+"w": 88,
+"h": 137,
+"ox": 43,
+"oy": 133,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"c_birch12": {
+"w": 100,
+"h": 112,
+"ox": 46,
+"oy": 106,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"c_maple8": {
+"w": 95,
+"h": 125,
+"ox": 46,
+"oy": 119,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"oak1": {
+"w": 147,
+"h": 111,
+"ox": 52,
+"oy": 104,
+"fp": [
+1,
+1
+],
+"layers": [
+"shadow",
+"body"
+]
+},
+"oak2": {
+"w": 142,
+"h": 118,
+"ox": 50,
+"oy": 111,
+"fp": [
+1,
+1
+],
+"layers": [
+"shadow",
+"body"
+]
+},
+"maple0": {
+"w": 149,
+"h": 122,
+"ox": 48,
+"oy": 115,
+"fp": [
+1,
+1
+],
+"layers": [
+"shadow",
+"body"
+]
+},
+"birch0": {
+"w": 132,
+"h": 107,
+"ox": 39,
+"oy": 100,
+"fp": [
+1,
+1
+],
+"layers": [
+"shadow",
+"body"
+]
+},
+"maple1": {
+"w": 138,
+"h": 110,
+"ox": 49,
+"oy": 103,
+"fp": [
+1,
+1
+],
+"layers": [
+"shadow",
+"body"
+]
+},
+"birch1": {
+"w": 144,
+"h": 121,
+"ox": 45,
+"oy": 114,
+"fp": [
+1,
+1
+],
+"layers": [
+"shadow",
+"body"
+]
+},
+"c_tote": {
+"w": 156,
+"h": 94,
+"ox": 78,
+"oy": 91,
+"fp": [
+1,
+1
+],
+"layers": [
+"body",
+"emission"
+]
+},
+"c_trophy_big": {
+"w": 90,
+"h": 122,
+"ox": 45,
+"oy": 117,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"c_gate": {
+"w": 115,
+"h": 115,
+"ox": 59,
+"oy": 114,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"c_finish": {
+"w": 34,
+"h": 185,
+"ox": 17,
+"oy": 184,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"c_hedge": {
+"w": 149,
+"h": 39,
+"ox": 74,
+"oy": 34,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"c_post": {
+"w": 26,
+"h": 120,
+"ox": 13,
+"oy": 120,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"c_flagpole": {
+"w": 8,
+"h": 198,
+"ox": 4,
+"oy": 196,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"gate_r0": {
+"w": 61,
+"h": 53,
+"ox": 20,
+"oy": 43,
+"fp": [
+1,
+1
+],
+"layers": [
+"shadow",
+"body"
+]
+},
+"gate_r1": {
+"w": 61,
+"h": 53,
+"ox": 20,
+"oy": 43,
+"fp": [
+1,
+1
+],
+"layers": [
+"shadow",
+"body"
+]
+},
+"wheel_0": {
+"w": 46,
+"h": 59,
+"ox": 23,
+"oy": 30,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"wheel_1": {
+"w": 46,
+"h": 58,
+"ox": 23,
+"oy": 29,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"wheel_2": {
+"w": 46,
+"h": 58,
+"ox": 23,
+"oy": 29,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"wheel_3": {
+"w": 45,
+"h": 58,
+"ox": 22,
+"oy": 29,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"wheel_4": {
+"w": 46,
+"h": 59,
+"ox": 23,
+"oy": 29,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"wheel_5": {
+"w": 46,
+"h": 59,
+"ox": 23,
+"oy": 29,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"wheel_6": {
+"w": 46,
+"h": 60,
+"ox": 23,
+"oy": 30,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"wheel_7": {
+"w": 46,
+"h": 59,
+"ox": 23,
+"oy": 30,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"c_trophy": {
+"w": 44,
+"h": 60,
+"ox": 22,
+"oy": 58,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"c_rail": {
+"w": 89,
+"h": 56,
+"ox": 44,
+"oy": 48,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"fence_r1": {
+"w": 52,
+"h": 43,
+"ox": 19,
+"oy": 33,
+"fp": [
+1,
+1
+],
+"layers": [
+"shadow",
+"body"
+]
+},
+"bush0": {
+"w": 43,
+"h": 29,
+"ox": 18,
+"oy": 22,
+"fp": [
+1,
+1
+],
+"layers": [
+"shadow",
+"body"
+]
+},
+"bush1": {
+"w": 44,
+"h": 27,
+"ox": 18,
+"oy": 20,
+"fp": [
+1,
+1
+],
+"layers": [
+"shadow",
+"body"
+]
+},
+"bush2": {
+"w": 43,
+"h": 28,
+"ox": 19,
+"oy": 20,
+"fp": [
+1,
+1
+],
+"layers": [
+"shadow",
+"body"
+]
+},
+"rock0": {
+"w": 25,
+"h": 21,
+"ox": 11,
+"oy": 11,
+"fp": [
+1,
+1
+],
+"layers": [
+"shadow",
+"body"
+]
+},
+"rock1": {
+"w": 24,
+"h": 22,
+"ox": 10,
+"oy": 13,
+"fp": [
+1,
+1
+],
+"layers": [
+"shadow",
+"body"
+]
+},
+"c_gatedoor": {
+"w": 5,
+"h": 59,
+"ox": 2,
+"oy": 77,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"flowers0": {
+"w": 24,
+"h": 24,
+"ox": 11,
+"oy": 18,
+"fp": [
+1,
+1
+],
+"layers": [
+"shadow",
+"body"
+]
+},
+"flowers1": {
+"w": 30,
+"h": 24,
+"ox": 14,
+"oy": 16,
+"fp": [
+1,
+1
+],
+"layers": [
+"shadow",
+"body"
+]
+},
+"flowers2": {
+"w": 32,
+"h": 20,
+"ox": 10,
+"oy": 13,
+"fp": [
+1,
+1
+],
+"layers": [
+"shadow",
+"body"
+]
+},
+"flowers3": {
+"w": 26,
+"h": 20,
+"ox": 8,
+"oy": 13,
+"fp": [
+1,
+1
+],
+"layers": [
+"shadow",
+"body"
+]
+},
+"post": {
+"w": 24,
+"h": 31,
+"ox": 3,
+"oy": 29,
+"fp": [
+1,
+1
+],
+"layers": [
+"shadow",
+"body"
+]
+},
+"grass0": {
+"w": 25,
+"h": 15,
+"ox": 11,
+"oy": 10,
+"fp": [
+1,
+1
+],
+"layers": [
+"shadow",
+"body"
+]
+},
+"grass1": {
+"w": 22,
+"h": 17,
+"ox": 10,
+"oy": 12,
+"fp": [
+1,
+1
+],
+"layers": [
+"shadow",
+"body"
+]
+},
+"grass2": {
+"w": 19,
+"h": 13,
+"ox": 7,
+"oy": 10,
+"fp": [
+1,
+1
+],
+"layers": [
+"shadow",
+"body"
+]
+},
+"grass3": {
+"w": 20,
+"h": 15,
+"ox": 9,
+"oy": 10,
+"fp": [
+1,
+1
+],
+"layers": [
+"shadow",
+"body"
+]
+},
+"c_stand0": {
+"w": 176,
+"h": 224,
+"ox": 88,
+"oy": 200,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"c_stand1": {
+"w": 176,
+"h": 224,
+"ox": 88,
+"oy": 200,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"c_stand2": {
+"w": 176,
+"h": 224,
+"ox": 88,
+"oy": 200,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"c_stand3": {
+"w": 176,
+"h": 224,
+"ox": 88,
+"oy": 200,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"bg_cloud0": {
+"w": 150,
+"h": 44,
+"ox": 0,
+"oy": 0,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"bg_cloud1": {
+"w": 110,
+"h": 34,
+"ox": 0,
+"oy": 0,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"bg_cloud2": {
+"w": 190,
+"h": 50,
+"ox": 0,
+"oy": 0,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"bg_cloud3": {
+"w": 84,
+"h": 26,
+"ox": 0,
+"oy": 0,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"bg_cloud4": {
+"w": 130,
+"h": 36,
+"ox": 0,
+"oy": 0,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"bg_dirt": {
+"w": 512,
+"h": 128,
+"ox": 0,
+"oy": 0,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"bg_fields": {
+"w": 960,
+"h": 60,
+"ox": 0,
+"oy": 0,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"bg_hills": {
+"w": 960,
+"h": 80,
+"ox": 0,
+"oy": 0,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"bg_mount_far": {
+"w": 960,
+"h": 150,
+"ox": 0,
+"oy": 0,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"bg_mount_mid": {
+"w": 960,
+"h": 110,
+"ox": 0,
+"oy": 0,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"bg_trees_far": {
+"w": 960,
+"h": 90,
+"ox": 0,
+"oy": 0,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"bg_trees_near": {
+"w": 960,
+"h": 150,
+"ox": 0,
+"oy": 0,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"bg_turf": {
+"w": 512,
+"h": 128,
+"ox": 0,
+"oy": 0,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+},
+"bg_verge": {
+"w": 512,
+"h": 128,
+"ox": 0,
+"oy": 0,
+"fp": [
+1,
+1
+],
+"layers": [
+"body"
+]
+}
+}
+}

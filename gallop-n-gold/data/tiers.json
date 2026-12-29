@@ -1,0 +1,111 @@
+[
+ {
+  "id": "village",
+  "name": "Village Dash",
+  "rep": 0,
+  "fee": 0,
+  "purse": 320,
+  "rating": [
+   20,
+   31
+  ],
+  "field": [
+   5,
+   6
+  ],
+  "rep_gain": 3,
+  "color": "8cc850",
+  "blurb": "Free to enter. A friendly run on the common."
+ },
+ {
+  "id": "local",
+  "name": "Local Stakes",
+  "rep": 0,
+  "fee": 80,
+  "purse": 900,
+  "rating": [
+   29,
+   42
+  ],
+  "field": [
+   6,
+   7
+  ],
+  "rep_gain": 8,
+  "color": "5cb0dc",
+  "blurb": "County fairgrounds, honest prize money."
+ },
+ {
+  "id": "regional",
+  "name": "Regional Cup",
+  "rep": 60,
+  "fee": 250,
+  "purse": 2600,
+  "rating": [
+   42,
+   55
+  ],
+  "field": [
+   7,
+   8
+  ],
+  "rep_gain": 18,
+  "color": "f4c840",
+  "blurb": "The best stables in three counties."
+ },
+ {
+  "id": "national",
+  "name": "National Classic",
+  "rep": 220,
+  "fee": 700,
+  "purse": 7500,
+  "rating": [
+   56,
+   69
+  ],
+  "field": [
+   8,
+   8
+  ],
+  "rep_gain": 40,
+  "color": "e47c2c",
+  "blurb": "Packed stands and serious horses."
+ },
+ {
+  "id": "elite",
+  "name": "Elite Invitational",
+  "rep": 560,
+  "fee": 1800,
+  "purse": 20000,
+  "rating": [
+   70,
+   82
+  ],
+  "field": [
+   8,
+   8
+  ],
+  "rep_gain": 80,
+  "color": "7850ac",
+  "blurb": "Only proven names get a gate."
+ },
+ {
+  "id": "gold",
+  "name": "The Gold Cup",
+  "rep": 900,
+  "fee": 4000,
+  "purse": 60000,
+  "rating": [
+   80,
+   90
+  ],
+  "field": [
+   8,
+   8
+  ],
+  "rep_gain": 200,
+  "color": "f4c840",
+  "blurb": "The championship. Run once a season.",
+  "championship": true
+ }
+]

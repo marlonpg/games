@@ -1,0 +1,122 @@
+{ "frames": [
+   {
+    "filename": "foal_portrait 0.aseprite",
+    "frame": { "x": 0, "y": 0, "w": 272, "h": 224 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 272, "h": 224 },
+    "sourceSize": { "w": 272, "h": 224 },
+    "duration": 140
+   },
+   {
+    "filename": "foal_portrait 1.aseprite",
+    "frame": { "x": 272, "y": 0, "w": 272, "h": 224 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 272, "h": 224 },
+    "sourceSize": { "w": 272, "h": 224 },
+    "duration": 140
+   },
+   {
+    "filename": "foal_portrait 2.aseprite",
+    "frame": { "x": 544, "y": 0, "w": 272, "h": 224 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 272, "h": 224 },
+    "sourceSize": { "w": 272, "h": 224 },
+    "duration": 140
+   },
+   {
+    "filename": "foal_portrait 3.aseprite",
+    "frame": { "x": 816, "y": 0, "w": 272, "h": 224 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 272, "h": 224 },
+    "sourceSize": { "w": 272, "h": 224 },
+    "duration": 140
+   },
+   {
+    "filename": "foal_portrait 4.aseprite",
+    "frame": { "x": 1088, "y": 0, "w": 272, "h": 224 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 272, "h": 224 },
+    "sourceSize": { "w": 272, "h": 224 },
+    "duration": 140
+   },
+   {
+    "filename": "foal_portrait 5.aseprite",
+    "frame": { "x": 1360, "y": 0, "w": 272, "h": 224 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 272, "h": 224 },
+    "sourceSize": { "w": 272, "h": 224 },
+    "duration": 140
+   },
+   {
+    "filename": "foal_portrait 6.aseprite",
+    "frame": { "x": 0, "y": 224, "w": 272, "h": 224 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 272, "h": 224 },
+    "sourceSize": { "w": 272, "h": 224 },
+    "duration": 140
+   },
+   {
+    "filename": "foal_portrait 7.aseprite",
+    "frame": { "x": 272, "y": 224, "w": 272, "h": 224 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 272, "h": 224 },
+    "sourceSize": { "w": 272, "h": 224 },
+    "duration": 140
+   },
+   {
+    "filename": "foal_portrait 8.aseprite",
+    "frame": { "x": 544, "y": 224, "w": 272, "h": 224 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 272, "h": 224 },
+    "sourceSize": { "w": 272, "h": 224 },
+    "duration": 140
+   },
+   {
+    "filename": "foal_portrait 9.aseprite",
+    "frame": { "x": 816, "y": 224, "w": 272, "h": 224 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 272, "h": 224 },
+    "sourceSize": { "w": 272, "h": 224 },
+    "duration": 140
+   },
+   {
+    "filename": "foal_portrait 10.aseprite",
+    "frame": { "x": 1088, "y": 224, "w": 272, "h": 224 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 272, "h": 224 },
+    "sourceSize": { "w": 272, "h": 224 },
+    "duration": 140
+   },
+   {
+    "filename": "foal_portrait 11.aseprite",
+    "frame": { "x": 1360, "y": 224, "w": 272, "h": 224 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 272, "h": 224 },
+    "sourceSize": { "w": 272, "h": 224 },
+    "duration": 140
+   }
+ ],
+ "meta": {
+  "app": "https://www.aseprite.org/",
+  "version": "1.3.18.7-dev",
+  "image": "foal_portrait_tack.png",
+  "format": "RGBA8888",
+  "size": { "w": 1632, "h": 448 },
+  "scale": "1",
+  "frameTags": [
+   { "name": "idle", "from": 0, "to": 11, "direction": "forward", "color": "#000000ff" }
+  ]
+ }
+}

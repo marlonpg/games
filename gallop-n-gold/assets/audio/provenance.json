@@ -1,0 +1,190 @@
+{
+ "ambience/crowd.wav": {
+  "source": "tools/audio/synth.py",
+  "license": "Original work, generated for this project"
+ },
+ "ambience/crowd_roar.wav": {
+  "source": "tools/audio/synth.py",
+  "license": "Original work, generated for this project"
+ },
+ "ambience/day.wav": {
+  "source": "tools/audio/synth.py",
+  "license": "Original work, generated for this project"
+ },
+ "ambience/night.wav": {
+  "source": "tools/audio/synth.py",
+  "license": "Original work, generated for this project"
+ },
+ "ambience/rain.wav": {
+  "source": "tools/audio/synth.py",
+  "license": "Original work, generated for this project"
+ },
+ "ambience/wind.wav": {
+  "source": "tools/audio/synth.py",
+  "license": "Original work, generated for this project"
+ },
+ "music/foal.wav": {
+  "source": "tools/audio/synth.py",
+  "license": "Original work, generated for this project"
+ },
+ "music/lose.wav": {
+  "source": "tools/audio/synth.py",
+  "license": "Original work, generated for this project"
+ },
+ "music/night.wav": {
+  "source": "tools/audio/synth.py",
+  "license": "Original work, generated for this project"
+ },
+ "music/paddock.wav": {
+  "source": "tools/audio/synth.py",
+  "license": "Original work, generated for this project"
+ },
+ "music/race.wav": {
+  "source": "tools/audio/synth.py",
+  "license": "Original work, generated for this project"
+ },
+ "music/ranch.wav": {
+  "source": "tools/audio/synth.py",
+  "license": "Original work, generated for this project"
+ },
+ "music/reveal.wav": {
+  "source": "tools/audio/synth.py",
+  "license": "Original work, generated for this project"
+ },
+ "music/win.wav": {
+  "source": "tools/audio/synth.py",
+  "license": "Original work, generated for this project"
+ },
+ "sfx/bad.wav": {
+  "source": "tools/audio/synth.py",
+  "license": "Original work, generated for this project"
+ },
+ "sfx/bell.wav": {
+  "source": "tools/audio/synth.py",
+  "license": "Original work, generated for this project"
+ },
+ "sfx/brush.wav": {
+  "source": "tools/audio/synth.py",
+  "license": "Original work, generated for this project"
+ },
+ "sfx/cheer.wav": {
+  "source": "tools/audio/synth.py",
+  "license": "Original work, generated for this project"
+ },
+ "sfx/click.wav": {
+  "source": "tools/audio/synth.py",
+  "license": "Original work, generated for this project"
+ },
+ "sfx/coin.wav": {
+  "source": "tools/audio/synth.py",
+  "license": "Original work, generated for this project"
+ },
+ "sfx/count.wav": {
+  "source": "tools/audio/synth.py",
+  "license": "Original work, generated for this project"
+ },
+ "sfx/gate.wav": {
+  "source": "tools/audio/synth.py",
+  "license": "Original work, generated for this project"
+ },
+ "sfx/go.wav": {
+  "source": "tools/audio/synth.py",
+  "license": "Original work, generated for this project"
+ },
+ "sfx/good.wav": {
+  "source": "tools/audio/synth.py",
+  "license": "Original work, generated for this project"
+ },
+ "sfx/hammer.wav": {
+  "source": "tools/audio/synth.py",
+  "license": "Original work, generated for this project"
+ },
+ "sfx/hoof_dirt0.wav": {
+  "source": "tools/audio/synth.py",
+  "license": "Original work, generated for this project"
+ },
+ "sfx/hoof_dirt1.wav": {
+  "source": "tools/audio/synth.py",
+  "license": "Original work, generated for this project"
+ },
+ "sfx/hoof_dirt2.wav": {
+  "source": "tools/audio/synth.py",
+  "license": "Original work, generated for this project"
+ },
+ "sfx/hoof_dirt3.wav": {
+  "source": "tools/audio/synth.py",
+  "license": "Original work, generated for this project"
+ },
+ "sfx/hoof_hard0.wav": {
+  "source": "tools/audio/synth.py",
+  "license": "Original work, generated for this project"
+ },
+ "sfx/hoof_hard1.wav": {
+  "source": "tools/audio/synth.py",
+  "license": "Original work, generated for this project"
+ },
+ "sfx/hoof_hard2.wav": {
+  "source": "tools/audio/synth.py",
+  "license": "Original work, generated for this project"
+ },
+ "sfx/hoof_hard3.wav": {
+  "source": "tools/audio/synth.py",
+  "license": "Original work, generated for this project"
+ },
+ "sfx/hoof_turf0.wav": {
+  "source": "tools/audio/synth.py",
+  "license": "Original work, generated for this project"
+ },
+ "sfx/hoof_turf1.wav": {
+  "source": "tools/audio/synth.py",
+  "license": "Original work, generated for this project"
+ },
+ "sfx/hoof_turf2.wav": {
+  "source": "tools/audio/synth.py",
+  "license": "Original work, generated for this project"
+ },
+ "sfx/hoof_turf3.wav": {
+  "source": "tools/audio/synth.py",
+  "license": "Original work, generated for this project"
+ },
+ "sfx/hover.wav": {
+  "source": "tools/audio/synth.py",
+  "license": "Original work, generated for this project"
+ },
+ "sfx/munch.wav": {
+  "source": "tools/audio/synth.py",
+  "license": "Original work, generated for this project"
+ },
+ "sfx/notify.wav": {
+  "source": "tools/audio/synth.py",
+  "license": "Original work, generated for this project"
+ },
+ "sfx/open.wav": {
+  "source": "tools/audio/synth.py",
+  "license": "Original work, generated for this project"
+ },
+ "sfx/shutter.wav": {
+  "source": "tools/audio/synth.py",
+  "license": "Original work, generated for this project"
+ },
+ "sfx/snort.wav": {
+  "source": "tools/audio/synth.py",
+  "license": "Original work, generated for this project"
+ },
+ "sfx/splash.wav": {
+  "source": "tools/audio/synth.py",
+  "license": "Original work, generated for this project"
+ },
+ "sfx/star.wav": {
+  "source": "tools/audio/synth.py",
+  "license": "Original work, generated for this project"
+ },
+ "sfx/whinny.wav": {
+  "source": "tools/audio/synth.py",
+  "license": "Original work, generated for this project"
+ },
+ "sfx/whoosh.wav": {
+  "source": "tools/audio/synth.py",
+  "license": "Original work, generated for this project"
+ }
+}
