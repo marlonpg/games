@@ -1,0 +1,16 @@
+"""An Inkling of the Black Library: a drop of ink with hands, eyes that swim. It moves like a Clinker (clinker.py). bash tools/boss.sh inkling"""
+import os, sys, random; HERE_ = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE_)
+SRC = open(os.path.join(HERE_, "clinker.py"), encoding="utf8").read().replace('"clinker', '"inkling'); A = SRC.index("F.bones(pose_of())"); B = SRC.index("def move(a, i, n):")
+exec(compile(SRC[:A], "clinker.py", "exec")); from bookish import *
+F.bones(pose_of()); R = F.rest; mats(F)
+b0, b1, _ = R["body"]; C = b0.lerp(b1, .5); F.ball("core", C, (8.4, 8., 8.6), "ink", "body", detail=20, crumple=(5, 1.6)); F.ball("shine", C + V(2, -5, 4), (3.4, 2.2, 3), "wet", "body", detail=10); F.ball("inside", C, .4, "hole", "fire", detail=6)
+F.spikes("drips", [(C + V(x, y, -5), C + V(x * 1.2, y * 1.2, -13 + z), 2.1) for x, y, z in ((-5, -4, 0), (0, -6, 2), (5, -3, -1), (-3, 4, 1), (3, 4, 0))], "ink", "body"); F.spikes("crown", [(C + V(x, y, 5), C + V(x * 1.7 - 3, y * 1.6, 13 + z), 2.) for x, y, z in ((-4, -2, 0), (-1, 2, 3), (-6, 2, -3))], "ink", "body")
+h0, h1, _ = R["head"]; F.ball("brow", h0.lerp(h1, .5), (6.6, 6.2, 5), "ink", "head", detail=14, crumple=(3, 1.2)); F.ball("maw", h0.lerp(h1, .1) + V(3.4, 0, -.6), (3.8, 4.2, 2.2), "hole", "head", detail=10); F.spikes("teeth", [(h0.lerp(h1, .36) + V(5.2 - abs(y) * .5, y, -.8), h0.lerp(h1, .36) + V(5.8 - abs(y) * .5, y, -3.8), .8) for y in (-3.4, -1.7, 0, 1.7, 3.4)], "page", "head")
+for i, (x, y, z, r_) in enumerate(((4.4, -3.6, .7, 1.8), (5.2, 1.6, .75, 1.4), (1.6, -5.4, .45, 1.1), (2.4, -2.2, 1.05, 1.))): F.ball("white%d" % i, h0.lerp(h1, z) + V(x, y, 0), (r_, r_, r_ * 1.1), "eye", "head", detail=8); F.ball("pupil%d" % i, h0.lerp(h1, z) + V(x + r_ * .7, y - r_ * .5, 0), r_ * .5, "hole", "head", detail=6)
+a, t, _ = R["jaw"]; F.tube("jaw", [(*(a - V(2, 0, 1)), 3.8, 1.8), (*(t - V(0, 0, 1)), 2.8, 1.4)], "ink", "jaw", sides=12)
+for n in ("n", "f"):
+    a, e, _ = R["arm" + n]; _, t, _ = R["fore" + n]; F.tube("limb" + n, [(*a, 3.2), (*a.lerp(e, .6), 1.9), (*e, 2.), (*e.lerp(t, .6), 1.6), (*t, 2.6)], "ink", ["arm" + n, "fore" + n], rings=20, sides=12, crumple=(2.4, .8)); F.ball("gloss" + n, e + V(0, -1.6, 1), (1.2, .8, 1.6), "wet", "fore" + n, detail=8)
+    d = (t - e).normalized(); F.spikes("claws" + n, [(t + V(0, (i - 1.5) * 1.5, 0), t + d * 8 + V(1, (i - 1.5) * 2.8, -1), 1.2) for i in range(4)], "ink", "fist" + n); F.spikes("run" + n, [(e.lerp(t, .3 + i * .3), e.lerp(t, .3 + i * .3) - V(0, 0, 5 + i * 2), 1.) for i in range(2)], "ink", "fore" + n)
+    a, e, _ = R["leg" + n]; _, t, _ = R["shin" + n]; F.tube("leg" + n, [(*a, 2.6), (*e, 1.8), (*t, 2.4)], "ink", ["leg" + n, "shin" + n], sides=10); F.ball("foot" + n, t + V(1.4, 0, -.6), (4.4, 2.8, 1.5), "ink", "shin" + n, detail=8)
+if BIG > 1: F.spikes("back", [(C + V(-5, y, z), C + V(-13, y * 1.6, z * 1.5 + 4), 2.4) for y, z in ((-3, 5), (2, 6), (-4, 0), (1, 1), (-1, -3))], "ink", "body"); [(F.ball("e%d" % i, C + V(-2 + i * 2.6, -7.4, 3 - i * 4), 1.8 - i * .2, "eye", "body", detail=8), F.ball("p%d" % i, C + V(-1.6 + i * 2.6, -8.8, 3 - i * 4), .8, "hole", "body", detail=6)) for i in range(3)]
+exec(compile(SRC[B:], "clinker.py", "exec"))

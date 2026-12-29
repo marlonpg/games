@@ -1,0 +1,7 @@
+.godot/
+*.tmp
+/shots/
+tools/pylib/
+tools/blender_mcp/.venv/
+tools/blender_mcp/headless.log
+art/blender/out/
