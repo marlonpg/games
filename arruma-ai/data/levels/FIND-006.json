@@ -1,0 +1,119 @@
+{
+ "level_id": "FIND-006",
+ "name": {
+  "pt_BR": "Barulho no escuro",
+  "en": "A noise in the dark"
+ },
+ "environment": "bedroom",
+ "mode": "find",
+ "time_of_day": "night",
+ "flashlight": true,
+ "destinations": [],
+ "targets": [
+  "ITEM-05",
+  "ITEM-07",
+  "ITEM-01",
+  "ITEM-03"
+ ],
+ "objects": [
+  {
+   "object_id": "ITEM-01",
+   "item": "plush",
+   "position": [
+    18,
+    267
+   ],
+   "layer": 0,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-02",
+   "item": "book_green",
+   "position": [
+    81,
+    283
+   ],
+   "layer": 1,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-03",
+   "item": "duck",
+   "position": [
+    137,
+    405
+   ],
+   "layer": 2,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-04",
+   "item": "cap",
+   "position": [
+    118,
+    419
+   ],
+   "layer": 3,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-05",
+   "item": "headphones",
+   "position": [
+    129,
+    430
+   ],
+   "layer": 4,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-06",
+   "item": "robot",
+   "position": [
+    91,
+    439
+   ],
+   "layer": 5,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-07",
+   "item": "mug",
+   "position": [
+    157,
+    447
+   ],
+   "layer": 6,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-08",
+   "item": "tshirt",
+   "position": [
+    259,
+    450
+   ],
+   "layer": 7,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-09",
+   "item": "yoyo",
+   "position": [
+    76,
+    471
+   ],
+   "layer": 8,
+   "blockers": [],
+   "valid_destination_ids": []
+  }
+ ]
+}

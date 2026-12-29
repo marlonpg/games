@@ -1,0 +1,146 @@
+{
+ "level_id": "BED-031",
+ "name": {
+  "pt_BR": "Quarto 31",
+  "en": "Bedroom 31"
+ },
+ "environment": "bedroom",
+ "mode": "organize",
+ "time_of_day": "night",
+ "destinations": [
+  "BIN-BOOKS",
+  "BIN-TOYS",
+  "BIN-CLOTHES"
+ ],
+ "locks": {},
+ "tutorial": false,
+ "objects": [
+  {
+   "object_id": "TOY-01",
+   "item": "blocks",
+   "position": [
+    78,
+    438
+   ],
+   "layer": 18,
+   "blockers": [],
+   "valid_destination_ids": [
+    "BIN-TOYS"
+   ]
+  },
+  {
+   "object_id": "CLOTH-01",
+   "item": "cap",
+   "position": [
+    57,
+    450
+   ],
+   "layer": 17,
+   "blockers": [
+    "TOY-01"
+   ],
+   "valid_destination_ids": [
+    "BIN-CLOTHES"
+   ]
+  },
+  {
+   "object_id": "CLOTH-02",
+   "item": "scarf",
+   "position": [
+    66,
+    458
+   ],
+   "layer": 16,
+   "blockers": [
+    "CLOTH-01"
+   ],
+   "valid_destination_ids": [
+    "BIN-CLOTHES"
+   ]
+  },
+  {
+   "object_id": "BOOK-01",
+   "item": "book_red",
+   "position": [
+    297,
+    433
+   ],
+   "layer": 12,
+   "blockers": [],
+   "valid_destination_ids": [
+    "BIN-BOOKS"
+   ]
+  },
+  {
+   "object_id": "TOY-02",
+   "item": "yoyo",
+   "position": [
+    290,
+    440
+   ],
+   "layer": 11,
+   "blockers": [
+    "BOOK-01"
+   ],
+   "valid_destination_ids": [
+    "BIN-TOYS"
+   ]
+  },
+  {
+   "object_id": "BOOK-02",
+   "item": "book_blue",
+   "position": [
+    169,
+    421
+   ],
+   "layer": 7,
+   "blockers": [],
+   "valid_destination_ids": [
+    "BIN-BOOKS"
+   ]
+  },
+  {
+   "object_id": "BOOK-03",
+   "item": "book_green",
+   "position": [
+    180,
+    432
+   ],
+   "layer": 6,
+   "blockers": [
+    "BOOK-02"
+   ],
+   "valid_destination_ids": [
+    "BIN-BOOKS"
+   ]
+  },
+  {
+   "object_id": "CLOTH-03",
+   "item": "shorts",
+   "position": [
+    116,
+    401
+   ],
+   "layer": 2,
+   "blockers": [],
+   "valid_destination_ids": [
+    "BIN-CLOTHES"
+   ]
+  },
+  {
+   "object_id": "TOY-03",
+   "item": "toy_car",
+   "position": [
+    128,
+    412
+   ],
+   "layer": 1,
+   "blockers": [
+    "CLOTH-03"
+   ],
+   "valid_destination_ids": [
+    "BIN-TOYS"
+   ]
+  }
+ ]
+}

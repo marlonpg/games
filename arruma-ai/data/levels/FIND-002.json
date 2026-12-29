@@ -1,0 +1,129 @@
+{
+ "level_id": "FIND-002",
+ "name": {
+  "pt_BR": "Fones perdidos",
+  "en": "Lost headphones"
+ },
+ "environment": "bedroom",
+ "mode": "find",
+ "time_of_day": "evening",
+ "flashlight": false,
+ "destinations": [],
+ "targets": [
+  "ITEM-04",
+  "ITEM-06",
+  "ITEM-01"
+ ],
+ "objects": [
+  {
+   "object_id": "ITEM-01",
+   "item": "book_stack",
+   "position": [
+    173,
+    240
+   ],
+   "layer": 0,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-02",
+   "item": "robot",
+   "position": [
+    126,
+    298
+   ],
+   "layer": 1,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-03",
+   "item": "shorts",
+   "position": [
+    108,
+    303
+   ],
+   "layer": 2,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-04",
+   "item": "watering_can",
+   "position": [
+    302,
+    390
+   ],
+   "layer": 3,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-05",
+   "item": "mug",
+   "position": [
+    184,
+    399
+   ],
+   "layer": 4,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-06",
+   "item": "key",
+   "position": [
+    110,
+    402
+   ],
+   "layer": 5,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-07",
+   "item": "book_blue",
+   "position": [
+    181,
+    422
+   ],
+   "layer": 6,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-08",
+   "item": "ball",
+   "position": [
+    207,
+    430
+   ],
+   "layer": 7,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-09",
+   "item": "toy_car",
+   "position": [
+    224,
+    449
+   ],
+   "layer": 8,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-10",
+   "item": "atlas",
+   "position": [
+    257,
+    469
+   ],
+   "layer": 9,
+   "blockers": [],
+   "valid_destination_ids": []
+  }
+ ]
+}

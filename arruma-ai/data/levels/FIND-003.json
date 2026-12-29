@@ -1,0 +1,96 @@
+{
+ "level_id": "FIND-003",
+ "name": {
+  "pt_BR": "Lanterna na mão",
+  "en": "Flashlight in hand"
+ },
+ "environment": "bedroom",
+ "mode": "find",
+ "time_of_day": "night",
+ "flashlight": true,
+ "destinations": [],
+ "targets": [
+  "ITEM-02",
+  "ITEM-06",
+  "ITEM-04"
+ ],
+ "objects": [
+  {
+   "object_id": "ITEM-01",
+   "item": "top",
+   "position": [
+    135,
+    402
+   ],
+   "layer": 0,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-02",
+   "item": "key",
+   "position": [
+    124,
+    412
+   ],
+   "layer": 1,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-03",
+   "item": "scarf",
+   "position": [
+    122,
+    436
+   ],
+   "layer": 2,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-04",
+   "item": "yoyo",
+   "position": [
+    45,
+    443
+   ],
+   "layer": 3,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-05",
+   "item": "plush",
+   "position": [
+    270,
+    453
+   ],
+   "layer": 4,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-06",
+   "item": "mug",
+   "position": [
+    83,
+    459
+   ],
+   "layer": 5,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-07",
+   "item": "ball",
+   "position": [
+    96,
+    470
+   ],
+   "layer": 6,
+   "blockers": [],
+   "valid_destination_ids": []
+  }
+ ]
+}

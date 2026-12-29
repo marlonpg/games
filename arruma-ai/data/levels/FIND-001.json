@@ -1,0 +1,118 @@
+{
+ "level_id": "FIND-001",
+ "name": {
+  "pt_BR": "Cadê a chave?",
+  "en": "Where is the key?"
+ },
+ "environment": "bedroom",
+ "mode": "find",
+ "time_of_day": "afternoon",
+ "flashlight": false,
+ "destinations": [],
+ "targets": [
+  "ITEM-05",
+  "ITEM-01",
+  "ITEM-08"
+ ],
+ "objects": [
+  {
+   "object_id": "ITEM-01",
+   "item": "camera",
+   "position": [
+    185,
+    239
+   ],
+   "layer": 0,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-02",
+   "item": "tshirt",
+   "position": [
+    18,
+    267
+   ],
+   "layer": 1,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-03",
+   "item": "cap",
+   "position": [
+    112,
+    284
+   ],
+   "layer": 2,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-04",
+   "item": "book_stack",
+   "position": [
+    274,
+    390
+   ],
+   "layer": 3,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-05",
+   "item": "key",
+   "position": [
+    176,
+    407
+   ],
+   "layer": 4,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-06",
+   "item": "glasses",
+   "position": [
+    62,
+    434
+   ],
+   "layer": 5,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-07",
+   "item": "comic",
+   "position": [
+    279,
+    455
+   ],
+   "layer": 6,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-08",
+   "item": "mug",
+   "position": [
+    213,
+    461
+   ],
+   "layer": 7,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-09",
+   "item": "magazine",
+   "position": [
+    65,
+    475
+   ],
+   "layer": 8,
+   "blockers": [],
+   "valid_destination_ids": []
+  }
+ ]
+}

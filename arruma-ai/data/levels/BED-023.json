@@ -1,0 +1,234 @@
+{
+ "level_id": "BED-023",
+ "name": {
+  "pt_BR": "Quarto 23",
+  "en": "Bedroom 23"
+ },
+ "environment": "bedroom",
+ "mode": "organize",
+ "time_of_day": "night",
+ "destinations": [
+  "BIN-BOOKS",
+  "BIN-TOYS",
+  "BIN-CLOTHES"
+ ],
+ "locks": {},
+ "tutorial": false,
+ "objects": [
+  {
+   "object_id": "CLOTH-01",
+   "item": "scarf",
+   "position": [
+    298,
+    420
+   ],
+   "layer": 13,
+   "blockers": [],
+   "valid_destination_ids": [
+    "BIN-CLOTHES"
+   ]
+  },
+  {
+   "object_id": "BOOK-01",
+   "item": "book_red",
+   "position": [
+    277,
+    428
+   ],
+   "layer": 12,
+   "blockers": [
+    "CLOTH-01"
+   ],
+   "valid_destination_ids": [
+    "BIN-BOOKS"
+   ]
+  },
+  {
+   "object_id": "CLOTH-02",
+   "item": "gloves",
+   "position": [
+    290,
+    440
+   ],
+   "layer": 11,
+   "blockers": [
+    "BOOK-01"
+   ],
+   "valid_destination_ids": [
+    "BIN-CLOTHES"
+   ]
+  },
+  {
+   "object_id": "CLOTH-03",
+   "item": "sock",
+   "position": [
+    135,
+    466
+   ],
+   "layer": 23,
+   "blockers": [],
+   "valid_destination_ids": [
+    "BIN-CLOTHES"
+   ]
+  },
+  {
+   "object_id": "TOY-01",
+   "item": "ball",
+   "position": [
+    118,
+    473
+   ],
+   "layer": 22,
+   "blockers": [
+    "CLOTH-03"
+   ],
+   "valid_destination_ids": [
+    "BIN-TOYS"
+   ]
+  },
+  {
+   "object_id": "TOY-02",
+   "item": "yoyo",
+   "position": [
+    122,
+    484
+   ],
+   "layer": 21,
+   "blockers": [
+    "TOY-01"
+   ],
+   "valid_destination_ids": [
+    "BIN-TOYS"
+   ]
+  },
+  {
+   "object_id": "TOY-03",
+   "item": "plush",
+   "position": [
+    225,
+    463
+   ],
+   "layer": 28,
+   "blockers": [],
+   "valid_destination_ids": [
+    "BIN-TOYS"
+   ]
+  },
+  {
+   "object_id": "TOY-04",
+   "item": "robot",
+   "position": [
+    247,
+    475
+   ],
+   "layer": 27,
+   "blockers": [
+    "TOY-03"
+   ],
+   "valid_destination_ids": [
+    "BIN-TOYS"
+   ]
+  },
+  {
+   "object_id": "BOOK-02",
+   "item": "magazine",
+   "position": [
+    238,
+    484
+   ],
+   "layer": 26,
+   "blockers": [
+    "TOY-04"
+   ],
+   "valid_destination_ids": [
+    "BIN-BOOKS"
+   ]
+  },
+  {
+   "object_id": "BOOK-03",
+   "item": "comic",
+   "position": [
+    120,
+    405
+   ],
+   "layer": 7,
+   "blockers": [],
+   "valid_destination_ids": [
+    "BIN-BOOKS"
+   ]
+  },
+  {
+   "object_id": "TOY-05",
+   "item": "toy_car",
+   "position": [
+    128,
+    412
+   ],
+   "layer": 6,
+   "blockers": [
+    "BOOK-03"
+   ],
+   "valid_destination_ids": [
+    "BIN-TOYS"
+   ]
+  },
+  {
+   "object_id": "CLOTH-04",
+   "item": "dress",
+   "position": [
+    79,
+    450
+   ],
+   "layer": 17,
+   "blockers": [
+    "BOOK-03"
+   ],
+   "valid_destination_ids": [
+    "BIN-CLOTHES"
+   ]
+  },
+  {
+   "object_id": "BOOK-04",
+   "item": "book_stack",
+   "position": [
+    66,
+    458
+   ],
+   "layer": 16,
+   "blockers": [
+    "CLOTH-04"
+   ],
+   "valid_destination_ids": [
+    "BIN-BOOKS"
+   ]
+  },
+  {
+   "object_id": "BOOK-05",
+   "item": "book_green",
+   "position": [
+    293,
+    384
+   ],
+   "layer": 2,
+   "blockers": [],
+   "valid_destination_ids": [
+    "BIN-BOOKS"
+   ]
+  },
+  {
+   "object_id": "CLOTH-05",
+   "item": "shorts",
+   "position": [
+    290,
+    392
+   ],
+   "layer": 1,
+   "blockers": [
+    "BOOK-05"
+   ],
+   "valid_destination_ids": [
+    "BIN-CLOTHES"
+   ]
+  }
+ ]
+}

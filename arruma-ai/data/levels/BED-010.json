@@ -1,0 +1,178 @@
+{
+ "level_id": "BED-010",
+ "name": {
+  "pt_BR": "Quem escondeu a chave?",
+  "en": "Who hid the key?"
+ },
+ "environment": "bedroom",
+ "mode": "organize",
+ "time_of_day": "afternoon",
+ "destinations": [
+  "BIN-BOOKS",
+  "BIN-TOYS",
+  "BIN-CLOTHES"
+ ],
+ "locks": {
+  "BIN-TOYS": "KEY-01"
+ },
+ "tutorial": false,
+ "objects": [
+  {
+   "object_id": "BOOK-01",
+   "item": "atlas",
+   "position": [
+    59,
+    438
+   ],
+   "layer": 18,
+   "blockers": [],
+   "valid_destination_ids": [
+    "BIN-BOOKS"
+   ]
+  },
+  {
+   "object_id": "CLOTH-01",
+   "item": "sock",
+   "position": [
+    78,
+    449
+   ],
+   "layer": 17,
+   "blockers": [
+    "BOOK-01"
+   ],
+   "valid_destination_ids": [
+    "BIN-CLOTHES"
+   ]
+  },
+  {
+   "object_id": "KEY-01",
+   "item": "key",
+   "position": [
+    66,
+    458
+   ],
+   "layer": 16,
+   "blockers": [
+    "CLOTH-01"
+   ],
+   "valid_destination_ids": [
+    "BIN-TOYS"
+   ]
+  },
+  {
+   "object_id": "CLOTH-02",
+   "item": "dress",
+   "position": [
+    184,
+    413
+   ],
+   "layer": 8,
+   "blockers": [],
+   "valid_destination_ids": [
+    "BIN-CLOTHES"
+   ]
+  },
+  {
+   "object_id": "BOOK-02",
+   "item": "book_red",
+   "position": [
+    172,
+    421
+   ],
+   "layer": 7,
+   "blockers": [
+    "CLOTH-02"
+   ],
+   "valid_destination_ids": [
+    "BIN-BOOKS"
+   ]
+  },
+  {
+   "object_id": "TOY-01",
+   "item": "robot",
+   "position": [
+    180,
+    432
+   ],
+   "layer": 6,
+   "blockers": [
+    "BOOK-02"
+   ],
+   "valid_destination_ids": [
+    "BIN-TOYS"
+   ]
+  },
+  {
+   "object_id": "BOOK-03",
+   "item": "comic",
+   "position": [
+    302,
+    426
+   ],
+   "layer": 13,
+   "blockers": [],
+   "valid_destination_ids": [
+    "BIN-BOOKS"
+   ]
+  },
+  {
+   "object_id": "CLOTH-03",
+   "item": "shorts",
+   "position": [
+    283,
+    433
+   ],
+   "layer": 12,
+   "blockers": [
+    "BOOK-03"
+   ],
+   "valid_destination_ids": [
+    "BIN-CLOTHES"
+   ]
+  },
+  {
+   "object_id": "TOY-02",
+   "item": "duck",
+   "position": [
+    290,
+    440
+   ],
+   "layer": 11,
+   "blockers": [
+    "CLOTH-03"
+   ],
+   "valid_destination_ids": [
+    "BIN-TOYS"
+   ]
+  },
+  {
+   "object_id": "CLOTH-04",
+   "item": "tshirt",
+   "position": [
+    108,
+    280
+   ],
+   "layer": 2,
+   "blockers": [],
+   "valid_destination_ids": [
+    "BIN-CLOTHES"
+   ]
+  },
+  {
+   "object_id": "TOY-03",
+   "item": "ball",
+   "position": [
+    95,
+    292
+   ],
+   "layer": 1,
+   "blockers": [
+    "CLOTH-04"
+   ],
+   "valid_destination_ids": [
+    "BIN-TOYS"
+   ]
+  }
+ ]
+}

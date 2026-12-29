@@ -1,0 +1,292 @@
+{
+ "level_id": "BED-039",
+ "name": {
+  "pt_BR": "Quarto 39",
+  "en": "Bedroom 39"
+ },
+ "environment": "bedroom",
+ "mode": "organize",
+ "time_of_day": "night",
+ "destinations": [
+  "BIN-BOOKS",
+  "BIN-TOYS",
+  "BIN-CLOTHES"
+ ],
+ "locks": {},
+ "tutorial": false,
+ "objects": [
+  {
+   "object_id": "TOY-01",
+   "item": "yoyo",
+   "position": [
+    115,
+    464
+   ],
+   "layer": 28,
+   "blockers": [],
+   "valid_destination_ids": [
+    "BIN-TOYS"
+   ]
+  },
+  {
+   "object_id": "CLOTH-01",
+   "item": "gloves",
+   "position": [
+    127,
+    475
+   ],
+   "layer": 27,
+   "blockers": [
+    "TOY-01"
+   ],
+   "valid_destination_ids": [
+    "BIN-CLOTHES"
+   ]
+  },
+  {
+   "object_id": "BOOK-01",
+   "item": "book_green",
+   "position": [
+    122,
+    484
+   ],
+   "layer": 26,
+   "blockers": [
+    "CLOTH-01"
+   ],
+   "valid_destination_ids": [
+    "BIN-BOOKS"
+   ]
+  },
+  {
+   "object_id": "CLOTH-02",
+   "item": "dress",
+   "position": [
+    226,
+    461
+   ],
+   "layer": 33,
+   "blockers": [
+    "BOOK-04"
+   ],
+   "valid_destination_ids": [
+    "BIN-CLOTHES"
+   ]
+  },
+  {
+   "object_id": "CLOTH-03",
+   "item": "coat",
+   "position": [
+    250,
+    472
+   ],
+   "layer": 32,
+   "blockers": [
+    "CLOTH-02"
+   ],
+   "valid_destination_ids": [
+    "BIN-CLOTHES"
+   ]
+  },
+  {
+   "object_id": "CLOTH-04",
+   "item": "cap",
+   "position": [
+    238,
+    484
+   ],
+   "layer": 31,
+   "blockers": [
+    "CLOTH-03"
+   ],
+   "valid_destination_ids": [
+    "BIN-CLOTHES"
+   ]
+  },
+  {
+   "object_id": "TOY-02",
+   "item": "blocks",
+   "position": [
+    57,
+    437
+   ],
+   "layer": 23,
+   "blockers": [],
+   "valid_destination_ids": [
+    "BIN-TOYS"
+   ]
+  },
+  {
+   "object_id": "BOOK-02",
+   "item": "book_blue",
+   "position": [
+    78,
+    449
+   ],
+   "layer": 22,
+   "blockers": [
+    "TOY-02"
+   ],
+   "valid_destination_ids": [
+    "BIN-BOOKS"
+   ]
+  },
+  {
+   "object_id": "TOY-03",
+   "item": "toy_car",
+   "position": [
+    66,
+    458
+   ],
+   "layer": 21,
+   "blockers": [
+    "BOOK-02"
+   ],
+   "valid_destination_ids": [
+    "BIN-TOYS"
+   ]
+  },
+  {
+   "object_id": "CLOTH-05",
+   "item": "sock",
+   "position": [
+    137,
+    390
+   ],
+   "layer": 8,
+   "blockers": [],
+   "valid_destination_ids": [
+    "BIN-CLOTHES"
+   ]
+  },
+  {
+   "object_id": "CLOTH-06",
+   "item": "shorts",
+   "position": [
+    120,
+    401
+   ],
+   "layer": 7,
+   "blockers": [
+    "CLOTH-05"
+   ],
+   "valid_destination_ids": [
+    "BIN-CLOTHES"
+   ]
+  },
+  {
+   "object_id": "BOOK-03",
+   "item": "magazine",
+   "position": [
+    128,
+    412
+   ],
+   "layer": 6,
+   "blockers": [
+    "CLOTH-06"
+   ],
+   "valid_destination_ids": [
+    "BIN-BOOKS"
+   ]
+  },
+  {
+   "object_id": "BOOK-04",
+   "item": "notebook",
+   "position": [
+    98,
+    274
+   ],
+   "layer": 3,
+   "blockers": [],
+   "valid_destination_ids": [
+    "BIN-BOOKS"
+   ]
+  },
+  {
+   "object_id": "TOY-04",
+   "item": "plush",
+   "position": [
+    84,
+    283
+   ],
+   "layer": 2,
+   "blockers": [
+    "BOOK-04"
+   ],
+   "valid_destination_ids": [
+    "BIN-TOYS"
+   ]
+  },
+  {
+   "object_id": "BOOK-05",
+   "item": "atlas",
+   "position": [
+    95,
+    292
+   ],
+   "layer": 1,
+   "blockers": [
+    "TOY-04"
+   ],
+   "valid_destination_ids": [
+    "BIN-BOOKS"
+   ]
+  },
+  {
+   "object_id": "BOOK-06",
+   "item": "comic",
+   "position": [
+    190,
+    423
+   ],
+   "layer": 12,
+   "blockers": [],
+   "valid_destination_ids": [
+    "BIN-BOOKS"
+   ]
+  },
+  {
+   "object_id": "BOOK-07",
+   "item": "book_stack",
+   "position": [
+    180,
+    432
+   ],
+   "layer": 11,
+   "blockers": [
+    "BOOK-06"
+   ],
+   "valid_destination_ids": [
+    "BIN-BOOKS"
+   ]
+  },
+  {
+   "object_id": "TOY-05",
+   "item": "top",
+   "position": [
+    295,
+    428
+   ],
+   "layer": 17,
+   "blockers": [],
+   "valid_destination_ids": [
+    "BIN-TOYS"
+   ]
+  },
+  {
+   "object_id": "TOY-06",
+   "item": "duck",
+   "position": [
+    290,
+    440
+   ],
+   "layer": 16,
+   "blockers": [
+    "TOY-05"
+   ],
+   "valid_destination_ids": [
+    "BIN-TOYS"
+   ]
+  }
+ ]
+}

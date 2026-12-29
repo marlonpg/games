@@ -1,0 +1,148 @@
+{
+ "level_id": "BED-001",
+ "name": {
+  "pt_BR": "Primeiro dia de organização",
+  "en": "First tidy day"
+ },
+ "environment": "bedroom",
+ "mode": "organize",
+ "time_of_day": "afternoon",
+ "destinations": [
+  "BIN-BOOKS",
+  "BIN-TOYS",
+  "BIN-CLOTHES"
+ ],
+ "locks": {},
+ "tutorial": true,
+ "objects": [
+  {
+   "object_id": "BOOK-01",
+   "item": "book_red",
+   "position": [
+    72,
+    440
+   ],
+   "layer": 13,
+   "blockers": [],
+   "valid_destination_ids": [
+    "BIN-BOOKS"
+   ]
+  },
+  {
+   "object_id": "CLOTH-01",
+   "item": "tshirt",
+   "position": [
+    55,
+    447
+   ],
+   "layer": 12,
+   "blockers": [
+    "BOOK-01"
+   ],
+   "valid_destination_ids": [
+    "BIN-CLOTHES"
+   ]
+  },
+  {
+   "object_id": "TOY-01",
+   "item": "toy_car",
+   "position": [
+    66,
+    458
+   ],
+   "layer": 11,
+   "blockers": [
+    "CLOTH-01"
+   ],
+   "valid_destination_ids": [
+    "BIN-TOYS"
+   ]
+  },
+  {
+   "object_id": "TOY-02",
+   "item": "plush",
+   "position": [
+    188,
+    410
+   ],
+   "layer": 3,
+   "blockers": [],
+   "valid_destination_ids": [
+    "BIN-TOYS"
+   ]
+  },
+  {
+   "object_id": "BOOK-02",
+   "item": "book_green",
+   "position": [
+    176,
+    420
+   ],
+   "layer": 2,
+   "blockers": [
+    "TOY-02"
+   ],
+   "valid_destination_ids": [
+    "BIN-BOOKS"
+   ]
+  },
+  {
+   "object_id": "CLOTH-02",
+   "item": "sock",
+   "position": [
+    180,
+    432
+   ],
+   "layer": 1,
+   "blockers": [
+    "BOOK-02"
+   ],
+   "valid_destination_ids": [
+    "BIN-CLOTHES"
+   ]
+  },
+  {
+   "object_id": "CLOTH-03",
+   "item": "coat",
+   "position": [
+    284,
+    421
+   ],
+   "layer": 8,
+   "blockers": [],
+   "valid_destination_ids": [
+    "BIN-CLOTHES"
+   ]
+  },
+  {
+   "object_id": "TOY-03",
+   "item": "yoyo",
+   "position": [
+    303,
+    431
+   ],
+   "layer": 7,
+   "blockers": [
+    "CLOTH-03"
+   ],
+   "valid_destination_ids": [
+    "BIN-TOYS"
+   ]
+  },
+  {
+   "object_id": "BOOK-03",
+   "item": "notebook",
+   "position": [
+    290,
+    440
+   ],
+   "layer": 6,
+   "blockers": [
+    "TOY-03"
+   ],
+   "valid_destination_ids": [
+    "BIN-BOOKS"
+   ]
+  }
+ ]
+}

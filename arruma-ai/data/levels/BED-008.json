@@ -1,0 +1,180 @@
+{
+ "level_id": "BED-008",
+ "name": {
+  "pt_BR": "Um puxa o outro",
+  "en": "One leads to another"
+ },
+ "environment": "bedroom",
+ "mode": "organize",
+ "time_of_day": "night",
+ "destinations": [
+  "BIN-BOOKS",
+  "BIN-TOYS",
+  "BIN-CLOTHES"
+ ],
+ "locks": {},
+ "tutorial": false,
+ "objects": [
+  {
+   "object_id": "TOY-01",
+   "item": "plush",
+   "position": [
+    69,
+    437
+   ],
+   "layer": 13,
+   "blockers": [],
+   "valid_destination_ids": [
+    "BIN-TOYS"
+   ]
+  },
+  {
+   "object_id": "BOOK-01",
+   "item": "notebook",
+   "position": [
+    53,
+    448
+   ],
+   "layer": 12,
+   "blockers": [
+    "TOY-01"
+   ],
+   "valid_destination_ids": [
+    "BIN-BOOKS"
+   ]
+  },
+  {
+   "object_id": "CLOTH-01",
+   "item": "gloves",
+   "position": [
+    66,
+    458
+   ],
+   "layer": 11,
+   "blockers": [
+    "BOOK-01"
+   ],
+   "valid_destination_ids": [
+    "BIN-CLOTHES"
+   ]
+  },
+  {
+   "object_id": "CLOTH-02",
+   "item": "cap",
+   "position": [
+    188,
+    413
+   ],
+   "layer": 3,
+   "blockers": [],
+   "valid_destination_ids": [
+    "BIN-CLOTHES"
+   ]
+  },
+  {
+   "object_id": "BOOK-02",
+   "item": "book_stack",
+   "position": [
+    168,
+    425
+   ],
+   "layer": 2,
+   "blockers": [
+    "CLOTH-02"
+   ],
+   "valid_destination_ids": [
+    "BIN-BOOKS"
+   ]
+  },
+  {
+   "object_id": "TOY-02",
+   "item": "toy_car",
+   "position": [
+    180,
+    432
+   ],
+   "layer": 1,
+   "blockers": [
+    "BOOK-02"
+   ],
+   "valid_destination_ids": [
+    "BIN-TOYS"
+   ]
+  },
+  {
+   "object_id": "TOY-03",
+   "item": "yoyo",
+   "position": [
+    130,
+    475
+   ],
+   "layer": 17,
+   "blockers": [
+    "CLOTH-02"
+   ],
+   "valid_destination_ids": [
+    "BIN-TOYS"
+   ]
+  },
+  {
+   "object_id": "BOOK-03",
+   "item": "book_red",
+   "position": [
+    122,
+    484
+   ],
+   "layer": 16,
+   "blockers": [
+    "TOY-03"
+   ],
+   "valid_destination_ids": [
+    "BIN-BOOKS"
+   ]
+  },
+  {
+   "object_id": "TOY-04",
+   "item": "ball",
+   "position": [
+    303,
+    422
+   ],
+   "layer": 8,
+   "blockers": [
+    "CLOTH-02"
+   ],
+   "valid_destination_ids": [
+    "BIN-TOYS"
+   ]
+  },
+  {
+   "object_id": "CLOTH-03",
+   "item": "scarf",
+   "position": [
+    281,
+    429
+   ],
+   "layer": 7,
+   "blockers": [
+    "TOY-04"
+   ],
+   "valid_destination_ids": [
+    "BIN-CLOTHES"
+   ]
+  },
+  {
+   "object_id": "BOOK-04",
+   "item": "magazine",
+   "position": [
+    290,
+    440
+   ],
+   "layer": 6,
+   "blockers": [
+    "CLOTH-03"
+   ],
+   "valid_destination_ids": [
+    "BIN-BOOKS"
+   ]
+  }
+ ]
+}

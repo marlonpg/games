@@ -1,0 +1,141 @@
+{
+ "level_id": "FIND-005",
+ "name": {
+  "pt_BR": "Leitura da tarde",
+  "en": "Afternoon reading"
+ },
+ "environment": "bedroom",
+ "mode": "find",
+ "time_of_day": "evening",
+ "flashlight": false,
+ "destinations": [],
+ "targets": [
+  "ITEM-09",
+  "ITEM-04",
+  "ITEM-07",
+  "ITEM-05"
+ ],
+ "objects": [
+  {
+   "object_id": "ITEM-01",
+   "item": "scarf",
+   "position": [
+    182,
+    239
+   ],
+   "layer": 0,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-02",
+   "item": "book_green",
+   "position": [
+    20,
+    266
+   ],
+   "layer": 1,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-03",
+   "item": "toy_car",
+   "position": [
+    80,
+    284
+   ],
+   "layer": 2,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-04",
+   "item": "glasses",
+   "position": [
+    144,
+    404
+   ],
+   "layer": 3,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-05",
+   "item": "comic",
+   "position": [
+    194,
+    444
+   ],
+   "layer": 4,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-06",
+   "item": "watering_can",
+   "position": [
+    95,
+    445
+   ],
+   "layer": 5,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-07",
+   "item": "plush",
+   "position": [
+    284,
+    458
+   ],
+   "layer": 6,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-08",
+   "item": "book_blue",
+   "position": [
+    87,
+    475
+   ],
+   "layer": 7,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-09",
+   "item": "mug",
+   "position": [
+    218,
+    478
+   ],
+   "layer": 8,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-10",
+   "item": "book_red",
+   "position": [
+    195,
+    480
+   ],
+   "layer": 9,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-11",
+   "item": "atlas",
+   "position": [
+    109,
+    485
+   ],
+   "layer": 10,
+   "blockers": [],
+   "valid_destination_ids": []
+  }
+ ]
+}

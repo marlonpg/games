@@ -1,0 +1,163 @@
+{
+ "level_id": "FIND-008",
+ "name": {
+  "pt_BR": "Procura 8",
+  "en": "Search 8"
+ },
+ "environment": "bedroom",
+ "mode": "find",
+ "time_of_day": "evening",
+ "flashlight": false,
+ "destinations": [],
+ "targets": [
+  "ITEM-08",
+  "ITEM-06",
+  "ITEM-04",
+  "ITEM-03"
+ ],
+ "objects": [
+  {
+   "object_id": "ITEM-01",
+   "item": "book_green",
+   "position": [
+    179,
+    242
+   ],
+   "layer": 0,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-02",
+   "item": "blocks",
+   "position": [
+    21,
+    266
+   ],
+   "layer": 1,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-03",
+   "item": "notebook",
+   "position": [
+    110,
+    284
+   ],
+   "layer": 2,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-04",
+   "item": "dress",
+   "position": [
+    284,
+    395
+   ],
+   "layer": 3,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-05",
+   "item": "duck",
+   "position": [
+    147,
+    402
+   ],
+   "layer": 4,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-06",
+   "item": "glasses",
+   "position": [
+    183,
+    420
+   ],
+   "layer": 5,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-07",
+   "item": "ball",
+   "position": [
+    162,
+    432
+   ],
+   "layer": 6,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-08",
+   "item": "key",
+   "position": [
+    203,
+    432
+   ],
+   "layer": 7,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-09",
+   "item": "scarf",
+   "position": [
+    54,
+    450
+   ],
+   "layer": 8,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-10",
+   "item": "headphones",
+   "position": [
+    214,
+    459
+   ],
+   "layer": 9,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-11",
+   "item": "cap",
+   "position": [
+    79,
+    465
+   ],
+   "layer": 10,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-12",
+   "item": "coat",
+   "position": [
+    123,
+    467
+   ],
+   "layer": 11,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-13",
+   "item": "shorts",
+   "position": [
+    132,
+    485
+   ],
+   "layer": 12,
+   "blockers": [],
+   "valid_destination_ids": []
+  }
+ ]
+}

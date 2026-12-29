@@ -1,0 +1,161 @@
+{
+ "level_id": "BED-003",
+ "name": {
+  "pt_BR": "Depois da escola",
+  "en": "After school"
+ },
+ "environment": "bedroom",
+ "mode": "organize",
+ "time_of_day": "evening",
+ "destinations": [
+  "BIN-BOOKS",
+  "BIN-TOYS",
+  "BIN-CLOTHES"
+ ],
+ "locks": {},
+ "tutorial": false,
+ "objects": [
+  {
+   "object_id": "BOOK-01",
+   "item": "notebook",
+   "position": [
+    54,
+    435
+   ],
+   "layer": 13,
+   "blockers": [],
+   "valid_destination_ids": [
+    "BIN-BOOKS"
+   ]
+  },
+  {
+   "object_id": "CLOTH-01",
+   "item": "coat",
+   "position": [
+    79,
+    446
+   ],
+   "layer": 12,
+   "blockers": [
+    "BOOK-01"
+   ],
+   "valid_destination_ids": [
+    "BIN-CLOTHES"
+   ]
+  },
+  {
+   "object_id": "TOY-01",
+   "item": "yoyo",
+   "position": [
+    66,
+    458
+   ],
+   "layer": 11,
+   "blockers": [
+    "CLOTH-01"
+   ],
+   "valid_destination_ids": [
+    "BIN-TOYS"
+   ]
+  },
+  {
+   "object_id": "CLOTH-02",
+   "item": "tshirt",
+   "position": [
+    168,
+    424
+   ],
+   "layer": 2,
+   "blockers": [],
+   "valid_destination_ids": [
+    "BIN-CLOTHES"
+   ]
+  },
+  {
+   "object_id": "TOY-02",
+   "item": "toy_car",
+   "position": [
+    180,
+    432
+   ],
+   "layer": 1,
+   "blockers": [
+    "CLOTH-02"
+   ],
+   "valid_destination_ids": [
+    "BIN-TOYS"
+   ]
+  },
+  {
+   "object_id": "BOOK-02",
+   "item": "comic",
+   "position": [
+    109,
+    476
+   ],
+   "layer": 17,
+   "blockers": [],
+   "valid_destination_ids": [
+    "BIN-BOOKS"
+   ]
+  },
+  {
+   "object_id": "CLOTH-03",
+   "item": "sock",
+   "position": [
+    122,
+    484
+   ],
+   "layer": 16,
+   "blockers": [
+    "BOOK-02"
+   ],
+   "valid_destination_ids": [
+    "BIN-CLOTHES"
+   ]
+  },
+  {
+   "object_id": "TOY-03",
+   "item": "duck",
+   "position": [
+    301,
+    423
+   ],
+   "layer": 8,
+   "blockers": [],
+   "valid_destination_ids": [
+    "BIN-TOYS"
+   ]
+  },
+  {
+   "object_id": "BOOK-03",
+   "item": "magazine",
+   "position": [
+    284,
+    431
+   ],
+   "layer": 7,
+   "blockers": [
+    "TOY-03"
+   ],
+   "valid_destination_ids": [
+    "BIN-BOOKS"
+   ]
+  },
+  {
+   "object_id": "CLOTH-04",
+   "item": "cap",
+   "position": [
+    290,
+    440
+   ],
+   "layer": 6,
+   "blockers": [
+    "BOOK-03"
+   ],
+   "valid_destination_ids": [
+    "BIN-CLOTHES"
+   ]
+  }
+ ]
+}

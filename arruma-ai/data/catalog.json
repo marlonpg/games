@@ -1,0 +1,294 @@
+{
+ "categories": {
+  "books": {
+   "pt_BR": "Livros",
+   "en": "Books"
+  },
+  "toys": {
+   "pt_BR": "Brinquedos",
+   "en": "Toys"
+  },
+  "clothes": {
+   "pt_BR": "Roupas",
+   "en": "Clothes"
+  },
+  "misc": {
+   "pt_BR": "Achados",
+   "en": "Finds"
+  }
+ },
+ "destinations": {
+  "BIN-BOOKS": {
+   "sprite": "books",
+   "accepts": [
+    "books"
+   ],
+   "name": {
+    "pt_BR": "Estante",
+    "en": "Bookcase"
+   }
+  },
+  "BIN-TOYS": {
+   "sprite": "toys",
+   "accepts": [
+    "toys"
+   ],
+   "name": {
+    "pt_BR": "Baú",
+    "en": "Toy chest"
+   }
+  },
+  "BIN-CLOTHES": {
+   "sprite": "clothes",
+   "accepts": [
+    "clothes"
+   ],
+   "name": {
+    "pt_BR": "Cesto",
+    "en": "Basket"
+   }
+  }
+ },
+ "items": {
+  "book_red": {
+   "category": "books",
+   "sprite": "book_red",
+   "name": {
+    "pt_BR": "Livro vermelho",
+    "en": "Red book"
+   }
+  },
+  "book_green": {
+   "category": "books",
+   "sprite": "book_green",
+   "name": {
+    "pt_BR": "Livro verde",
+    "en": "Green book"
+   }
+  },
+  "book_blue": {
+   "category": "books",
+   "sprite": "book_blue",
+   "name": {
+    "pt_BR": "Livro azul",
+    "en": "Blue book"
+   }
+  },
+  "notebook": {
+   "category": "books",
+   "sprite": "notebook",
+   "name": {
+    "pt_BR": "Caderno",
+    "en": "Notebook"
+   }
+  },
+  "magazine": {
+   "category": "books",
+   "sprite": "magazine",
+   "name": {
+    "pt_BR": "Revista",
+    "en": "Magazine"
+   }
+  },
+  "book_stack": {
+   "category": "books",
+   "sprite": "book_stack",
+   "name": {
+    "pt_BR": "Livros empilhados",
+    "en": "Stacked books"
+   }
+  },
+  "comic": {
+   "category": "books",
+   "sprite": "comic",
+   "name": {
+    "pt_BR": "Gibi",
+    "en": "Comic"
+   }
+  },
+  "atlas": {
+   "category": "books",
+   "sprite": "atlas",
+   "name": {
+    "pt_BR": "Atlas",
+    "en": "Atlas"
+   }
+  },
+  "toy_car": {
+   "category": "toys",
+   "sprite": "toy_car",
+   "name": {
+    "pt_BR": "Carrinho",
+    "en": "Toy car"
+   }
+  },
+  "plush": {
+   "category": "toys",
+   "sprite": "plush",
+   "name": {
+    "pt_BR": "Pelúcia",
+    "en": "Plush lamb"
+   }
+  },
+  "yoyo": {
+   "category": "toys",
+   "sprite": "yoyo",
+   "name": {
+    "pt_BR": "Ioiô",
+    "en": "Yo-yo"
+   }
+  },
+  "ball": {
+   "category": "toys",
+   "sprite": "ball",
+   "name": {
+    "pt_BR": "Bola",
+    "en": "Ball"
+   }
+  },
+  "blocks": {
+   "category": "toys",
+   "sprite": "blocks",
+   "name": {
+    "pt_BR": "Blocos",
+    "en": "Blocks"
+   }
+  },
+  "robot": {
+   "category": "toys",
+   "sprite": "robot",
+   "name": {
+    "pt_BR": "Robô",
+    "en": "Robot"
+   }
+  },
+  "duck": {
+   "category": "toys",
+   "sprite": "duck",
+   "name": {
+    "pt_BR": "Patinho",
+    "en": "Duck"
+   }
+  },
+  "top": {
+   "category": "toys",
+   "sprite": "top",
+   "name": {
+    "pt_BR": "Pião",
+    "en": "Spinning top"
+   }
+  },
+  "tshirt": {
+   "category": "clothes",
+   "sprite": "tshirt",
+   "name": {
+    "pt_BR": "Camiseta azul",
+    "en": "Blue T-shirt"
+   }
+  },
+  "sock": {
+   "category": "clothes",
+   "sprite": "sock",
+   "name": {
+    "pt_BR": "Meia listrada",
+    "en": "Striped sock"
+   }
+  },
+  "coat": {
+   "category": "clothes",
+   "sprite": "coat",
+   "name": {
+    "pt_BR": "Casaco",
+    "en": "Coat"
+   }
+  },
+  "cap": {
+   "category": "clothes",
+   "sprite": "cap",
+   "name": {
+    "pt_BR": "Gorro",
+    "en": "Beanie"
+   }
+  },
+  "scarf": {
+   "category": "clothes",
+   "sprite": "scarf",
+   "name": {
+    "pt_BR": "Cachecol",
+    "en": "Scarf"
+   }
+  },
+  "shorts": {
+   "category": "clothes",
+   "sprite": "shorts",
+   "name": {
+    "pt_BR": "Shorts",
+    "en": "Shorts"
+   }
+  },
+  "dress": {
+   "category": "clothes",
+   "sprite": "dress",
+   "name": {
+    "pt_BR": "Vestido",
+    "en": "Dress"
+   }
+  },
+  "gloves": {
+   "category": "clothes",
+   "sprite": "gloves",
+   "name": {
+    "pt_BR": "Luvas",
+    "en": "Gloves"
+   }
+  },
+  "camera": {
+   "category": "misc",
+   "sprite": "camera",
+   "name": {
+    "pt_BR": "Câmera",
+    "en": "Camera"
+   }
+  },
+  "mug": {
+   "category": "misc",
+   "sprite": "mug",
+   "name": {
+    "pt_BR": "Caneca",
+    "en": "Mug"
+   }
+  },
+  "key": {
+   "category": "misc",
+   "sprite": "key",
+   "name": {
+    "pt_BR": "Chave",
+    "en": "Key"
+   }
+  },
+  "headphones": {
+   "category": "misc",
+   "sprite": "headphones",
+   "name": {
+    "pt_BR": "Fones",
+    "en": "Headphones"
+   }
+  },
+  "glasses": {
+   "category": "misc",
+   "sprite": "glasses",
+   "name": {
+    "pt_BR": "Óculos",
+    "en": "Glasses"
+   }
+  },
+  "watering_can": {
+   "category": "misc",
+   "sprite": "watering_can",
+   "name": {
+    "pt_BR": "Regador",
+    "en": "Watering can"
+   }
+  }
+ }
+}

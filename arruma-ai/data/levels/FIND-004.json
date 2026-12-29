@@ -1,0 +1,140 @@
+{
+ "level_id": "FIND-004",
+ "name": {
+  "pt_BR": "O fotógrafo",
+  "en": "The photographer"
+ },
+ "environment": "bedroom",
+ "mode": "find",
+ "time_of_day": "afternoon",
+ "flashlight": false,
+ "destinations": [],
+ "targets": [
+  "ITEM-03",
+  "ITEM-06",
+  "ITEM-09"
+ ],
+ "objects": [
+  {
+   "object_id": "ITEM-01",
+   "item": "book_red",
+   "position": [
+    19,
+    268
+   ],
+   "layer": 0,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-02",
+   "item": "scarf",
+   "position": [
+    76,
+    299
+   ],
+   "layer": 1,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-03",
+   "item": "key",
+   "position": [
+    121,
+    304
+   ],
+   "layer": 2,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-04",
+   "item": "atlas",
+   "position": [
+    109,
+    418
+   ],
+   "layer": 3,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-05",
+   "item": "blocks",
+   "position": [
+    70,
+    432
+   ],
+   "layer": 4,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-06",
+   "item": "glasses",
+   "position": [
+    113,
+    438
+   ],
+   "layer": 5,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-07",
+   "item": "watering_can",
+   "position": [
+    103,
+    455
+   ],
+   "layer": 6,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-08",
+   "item": "comic",
+   "position": [
+    139,
+    462
+   ],
+   "layer": 7,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-09",
+   "item": "plush",
+   "position": [
+    225,
+    476
+   ],
+   "layer": 8,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-10",
+   "item": "toy_car",
+   "position": [
+    264,
+    482
+   ],
+   "layer": 9,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-11",
+   "item": "gloves",
+   "position": [
+    188,
+    482
+   ],
+   "layer": 10,
+   "blockers": [],
+   "valid_destination_ids": []
+  }
+ ]
+}

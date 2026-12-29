@@ -1,0 +1,220 @@
+{
+ "level_id": "FIND-019",
+ "name": {
+  "pt_BR": "Procura 19",
+  "en": "Search 19"
+ },
+ "environment": "bedroom",
+ "mode": "find",
+ "time_of_day": "afternoon",
+ "flashlight": false,
+ "destinations": [],
+ "targets": [
+  "ITEM-16",
+  "ITEM-09",
+  "ITEM-14",
+  "ITEM-04",
+  "ITEM-02",
+  "ITEM-01"
+ ],
+ "objects": [
+  {
+   "object_id": "ITEM-01",
+   "item": "notebook",
+   "position": [
+    20,
+    266
+   ],
+   "layer": 0,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-02",
+   "item": "dress",
+   "position": [
+    111,
+    281
+   ],
+   "layer": 1,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-03",
+   "item": "headphones",
+   "position": [
+    92,
+    301
+   ],
+   "layer": 2,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-04",
+   "item": "comic",
+   "position": [
+    122,
+    406
+   ],
+   "layer": 3,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-05",
+   "item": "shorts",
+   "position": [
+    142,
+    424
+   ],
+   "layer": 4,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-06",
+   "item": "ball",
+   "position": [
+    109,
+    425
+   ],
+   "layer": 5,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-07",
+   "item": "gloves",
+   "position": [
+    130,
+    431
+   ],
+   "layer": 6,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-08",
+   "item": "robot",
+   "position": [
+    55,
+    439
+   ],
+   "layer": 7,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-09",
+   "item": "key",
+   "position": [
+    103,
+    443
+   ],
+   "layer": 8,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-10",
+   "item": "scarf",
+   "position": [
+    282,
+    444
+   ],
+   "layer": 9,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-11",
+   "item": "sock",
+   "position": [
+    208,
+    458
+   ],
+   "layer": 10,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-12",
+   "item": "book_blue",
+   "position": [
+    108,
+    459
+   ],
+   "layer": 11,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-13",
+   "item": "plush",
+   "position": [
+    250,
+    459
+   ],
+   "layer": 12,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-14",
+   "item": "mug",
+   "position": [
+    190,
+    466
+   ],
+   "layer": 13,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-15",
+   "item": "magazine",
+   "position": [
+    88,
+    471
+   ],
+   "layer": 14,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-16",
+   "item": "glasses",
+   "position": [
+    241,
+    473
+   ],
+   "layer": 15,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-17",
+   "item": "book_stack",
+   "position": [
+    118,
+    475
+   ],
+   "layer": 16,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-18",
+   "item": "tshirt",
+   "position": [
+    279,
+    477
+   ],
+   "layer": 17,
+   "blockers": [],
+   "valid_destination_ids": []
+  }
+ ]
+}

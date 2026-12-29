@@ -1,0 +1,153 @@
+{
+ "level_id": "FIND-012",
+ "name": {
+  "pt_BR": "Procura 12",
+  "en": "Search 12"
+ },
+ "environment": "bedroom",
+ "mode": "find",
+ "time_of_day": "night",
+ "flashlight": true,
+ "destinations": [],
+ "targets": [
+  "ITEM-07",
+  "ITEM-12",
+  "ITEM-05",
+  "ITEM-02",
+  "ITEM-10"
+ ],
+ "objects": [
+  {
+   "object_id": "ITEM-01",
+   "item": "robot",
+   "position": [
+    182,
+    242
+   ],
+   "layer": 0,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-02",
+   "item": "tshirt",
+   "position": [
+    23,
+    268
+   ],
+   "layer": 1,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-03",
+   "item": "blocks",
+   "position": [
+    102,
+    280
+   ],
+   "layer": 2,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-04",
+   "item": "scarf",
+   "position": [
+    78,
+    285
+   ],
+   "layer": 3,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-05",
+   "item": "headphones",
+   "position": [
+    154,
+    418
+   ],
+   "layer": 4,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-06",
+   "item": "top",
+   "position": [
+    91,
+    440
+   ],
+   "layer": 5,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-07",
+   "item": "key",
+   "position": [
+    224,
+    449
+   ],
+   "layer": 6,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-08",
+   "item": "toy_car",
+   "position": [
+    70,
+    458
+   ],
+   "layer": 7,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-09",
+   "item": "gloves",
+   "position": [
+    289,
+    467
+   ],
+   "layer": 8,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-10",
+   "item": "cap",
+   "position": [
+    222,
+    470
+   ],
+   "layer": 9,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-11",
+   "item": "dress",
+   "position": [
+    200,
+    472
+   ],
+   "layer": 10,
+   "blockers": [],
+   "valid_destination_ids": []
+  },
+  {
+   "object_id": "ITEM-12",
+   "item": "mug",
+   "position": [
+    108,
+    479
+   ],
+   "layer": 11,
+   "blockers": [],
+   "valid_destination_ids": []
+  }
+ ]
+}
