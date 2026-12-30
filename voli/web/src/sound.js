@@ -1,0 +1,8 @@
+const F = ['spike', 'serve', 'pass', 'set', 'block', 'tip', 'floor', 'net', 'step', 'land', 'squeak0', 'squeak1', 'squeak2', 'whistle', 'crowd', 'cheer', 'ooh'];
+export class Sound {
+  constructor() { this.b = {}; this.vol = 0.8; this.data = Promise.all(F.map(async n => [n, await (await fetch(`./assets/audio/${n}.wav`)).arrayBuffer()])); }
+  async start() { if (this.c) return this.c.resume(); const c = this.c = new AudioContext(); this.out = c.createGain(); this.out.gain.value = this.vol; this.out.connect(c.destination); const n = c.sampleRate * 1.7, ir = c.createBuffer(2, n, c.sampleRate); for (const k of [0, 1]) { const d = ir.getChannelData(k); for (let i = 0; i < n; i++) d[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / n, 3.2); } this.rev = c.createConvolver(); this.rev.buffer = ir; const g = c.createGain(); g.gain.value = 0.22; this.rev.connect(g).connect(this.out); for (const [k, a] of await this.data) this.b[k] = await c.decodeAudioData(a); const s = c.createBufferSource(); s.buffer = this.b.crowd; s.loop = true; this.bed = c.createGain(); this.bed.gain.value = 0.05; s.connect(this.bed).connect(this.out); s.start(); }
+  play(n, v = 1, x = 0, rate = 1) { if (!this.b[n]) return; const c = this.c, s = c.createBufferSource(), g = c.createGain(), p = c.createStereoPanner(); s.buffer = this.b[n]; s.playbackRate.value = rate * (0.94 + Math.random() * 0.12); g.gain.value = v; p.pan.value = Math.max(-0.7, Math.min(0.7, x / 9)); s.connect(g).connect(p); p.connect(this.out); p.connect(this.rev); s.start(); }
+  level(v) { if (this.bed) this.bed.gain.setTargetAtTime(v, this.c.currentTime, 0.5); }
+  mute(m) { this.vol = m ? 0 : 0.8; if (this.out) this.out.gain.value = this.vol; }
+}
